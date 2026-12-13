@@ -1,4 +1,28 @@
 {
   "day": "2026-12-13",
-  "slots": 72
+  "slots": 72,
+  "pages": {
+    "ai": 322,
+    "educational": 1661,
+    "developer-tools": 967,
+    "reading": 850,
+    "video": 980,
+    "audio": 890,
+    "gaming": 990,
+    "privacy": 328,
+    "mobile": 1151,
+    "linux-macos": 716,
+    "downloading": 141,
+    "torrenting": 101,
+    "non-english": 1400,
+    "misc": 1578,
+    "system-tools": 377,
+    "file-tools": 361,
+    "internet-tools": 745,
+    "social-media-tools": 549,
+    "text-tools": 502,
+    "gaming-tools": 994,
+    "image-tools": 694,
+    "video-tools": 409
+  }
 }
