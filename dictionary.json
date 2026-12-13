@@ -123670,5 +123670,325 @@
   "Se eliminó free-mp3-download ya que han cerrado.",
   "Suppression de free-mp3-download car ils ont fermé.",
   "free-mp3-download wurde entfernt, da sie den Betrieb eingestellt haben."
+ ],
+ "Removed HolyUnblocker as they've": [
+  "已移除 HolyUnblocker，因为他们已经",
+  "HolyUnblockerを削除しました。理由は、彼らが",
+  "HolyUnblocker를 제거했습니다. 그들이",
+  "Se eliminó HolyUnblocker porque han",
+  "Suppression de HolyUnblocker car ils ont",
+  "HolyUnblocker wurde entfernt, da sie"
+ ],
+ "Removed WSA as support for it has been": [
+  "已移除 WSA，因为对其支持已",
+  "WSAを削除しました。サポートが",
+  "WSA를 제거했습니다. 지원이",
+  "Se eliminó WSA ya que el soporte para ello ha sido",
+  "Suppression de WSA car le support pour celui-ci a été",
+  "WSA wurde entfernt, da der Support dafür"
+ ],
+ "Unstarred FlixHQ in Streaming. This used to be good but seems to be a lot slower recently.": [
+  "在 Streaming 中取消了 FlixHQ 的收藏。这以前很好用，但最近似乎变慢了很多。",
+  "Streaming で FlixHQ のスターを外しました。以前は良かったのですが、最近はかなり遅くなっているようです。",
+  "Streaming에서 FlixHQ의 즐겨찾기를 해제했습니다. 예전에는 좋았지만 최근에는 훨씬 느려진 것 같습니다.",
+  "Se desmarcó FlixHQ en Streaming. Antes era bueno, pero parece que últimamente es mucho más lento.",
+  "Retrait de la mise en étoiles de FlixHQ dans Streaming. C'était bien auparavant, mais semble être beaucoup plus lent récemment.",
+  "FlixHQ wurde in Streaming aus den Favoriten entfernt. Früher war es gut, aber in letzter Zeit scheint es viel langsamer zu sein."
+ ],
+ "April 2025 updates • Apr 1": [
+  "2025年4月更新 • 4月1日",
+  "2025年4月のアップデート • 4月1日",
+  "2025년 4월 업데이트 • 4월 1일",
+  "Actualizaciones de abril de 2025 • 1 de abr.",
+  "Mises à jour d'avril 2025 • 1 avr.",
+  "Updates im April 2025 • 1. Apr."
+ ],
+ "to set up and run your own instance of FMHY locally.": [
+  "在本地设置并运行您自己的 FMHY 实例。",
+  "ローカルに独自の FMHY インスタンスをセットアップして実行するため。",
+  "로컬에 자신만의 FMHY 인스턴스를 설정하고 실행하기 위해.",
+  "para configurar y ejecutar su propia instancia de FMHY localmente.",
+  "pour configurer et exécuter votre propre instance de FMHY localement.",
+  "um Ihre eigene FMHY-Instanz lokal einzurichten und auszuführen."
+ ],
+ "version of the FMHY Safeguard.": [
+  "FMHY Safeguard 版本。",
+  "FMHY Safeguard のバージョン。",
+  "FMHY Safeguard 버전.",
+  "versión de el FMHY Safeguard.",
+  "version de le FMHY Safeguard.",
+  "Version von FMHY Safeguard."
+ ],
+ "You can now choose": [
+  "您现在可以选择",
+  " 이제 선택할 수 있습니다",
+  "이제 선택할 수 있습니다",
+  "Ahora puedes elegir",
+  "Vous pouvez maintenant choisir",
+  "Sie können jetzt wählen"
+ ],
+ "for the site using the icons in the sidebar + updated the feedback system to be more prominent.": [
+  "使用侧边栏中的图标为网站进行设置 + 更新了反馈系统使其更加显著。",
+  "サイドバーのアイコンを使用してサイトの設定を行い、フィードバックシステムをより目立つように更新しました。",
+  "사이드바의 아이콘을 사용하여 사이트를 설정 + 피드백 시스템을 더 눈에 띄게 업데이트했습니다.",
+  "para el sitio usando los iconos en la barra lateral + se actualizó el sistema de comentarios para que sea más prominente.",
+  "pour le site en utilisant les icônes dans la barre latérale + mise à jour du système de commentaires pour le rendre plus visible.",
+  "für die Website unter Verwendung der Symbole in der Seitenleiste + das Feedback-System wurde aktualisiert, um es prominenter zu machen."
+ ],
+ "Cleaned up Drama Streaming section, removed dead / bad sites, and starred a few that seemed to work the best": [
+  "清理了剧集流媒体板块，移除了失效/不良网站，并收藏了几个看起来效果最好的网站",
+  "ドラマストリーミングセクションを整理し、機能していない/質の悪いサイトを削除し、最も動作が良さそうなものをいくつかスター付きにしました",
+  "드라마 스트리밍 섹션을 정리했습니다. 작동하지 않거나 상태가 좋지 않은 사이트를 제거하고, 가장 잘 작동하는 것으로 보이는 사이트 몇 개를 즐겨찾기에 추가했습니다",
+  "Se limpió la sección de streaming de dramas, se eliminaron sitios muertos/malos y se marcaron con estrella algunos que parecían funcionar mejor",
+  "Nettoyage de la section streaming de dramas, suppression des sites morts/mauvais et mise en favori de quelques-uns qui semblaient le mieux fonctionner",
+  "Bereinigter Bereich für Drama-Streaming, tote/schlechte Seiten wurden entfernt und einige, die am besten zu funktionieren schienen, wurden markiert"
+ ],
+ "Cleaned up Japanese Learning section, note that no sites were removed, just moved": [
+  "清理了日语学习板块，请注意没有删除任何网站，只是移动了位置",
+  "日本語学習セクションを整理しました。サイトは削除しておらず、移動のみを行っていますのでご注意ください",
+  "일본어 학습 섹션을 정리했습니다. 사이트가 삭제된 것은 아니며, 위치만 이동되었음을 참고해 주세요",
+  "Se limpió la sección de aprendizaje de japonés; tenga en cuenta que no se eliminaron sitios, solo se movieron",
+  "Nettoyage de la section apprentissage du japonais ; notez qu'aucun site n'a été supprimé, ils ont juste été déplacés",
+  "Bereinigter Bereich für Japanisch-Lernen; beachten Sie, dass keine Seiten gelöscht, sondern nur verschoben wurden"
+ ],
+ "Added usage limit tags to the": [
+  "向...添加了使用限制标签",
+  "「」に利用制限タグを追加しました",
+  "「」에 사용 제한 태그를 추가했습니다",
+  "Se agregaron etiquetas de límite de uso a",
+  "Ajout de balises de limite d'utilisation à",
+  "Nutzungslimits-Tags zu wurden hinzugefügt"
+ ],
+ "Better organized font section + split into": [
+  "更好的字体板块组织 + 分割为",
+  "フォントセクションをより整理し、「」に分割しました",
+  "폰트 섹션을 더 잘 정리함 + ...로 분할",
+  "Sección de fuentes mejor organizada + dividida en",
+  "Section de polices mieux organisée + divisée en",
+  "Besser organisierter Font-Bereich + aufgeteilt in"
+ ],
+ "Added a few": [
+  "添加了一些",
+  "「」をいくつか追加しました",
+  "몇 가지를 추가했습니다",
+  "Se agregaron algunos",
+  "Ajout de quelques",
+  "Einige wurden hinzugefügt"
+ ],
+ "to our streaming site grading system.": [
+  "到我们的流媒体网站评分系统中。",
+  "私たちのストリーミングサイト格付けシステムに。",
+  "우리의 스트리밍 사이트 등급 시스템에.",
+  "a nuestro sistema de calificación de sitios de streaming.",
+  "à notre système de notation des sites de streaming.",
+  "zu unserem Streaming-Website-Bewertungssystem."
+ ],
+ "in Audio DDL. Single-click FLAC album downloads, has web app + desktop apps for Windows, Mac, and Linux, with Android support coming soon.": [
+  "在 Audio DDL 中。支持单击 FLAC 专辑下载，拥有 Windows、Mac 和 Linux 的 Web 应用 + 桌面应用，Android 支持即将推出。",
+  "Audio DDL 内。ワンクリックでのFLACアルバムダウンロードが可能で、Windows、Mac、Linux用のWebアプリとデスクトップアプリがあり、Androidサポートも近日公開予定です。",
+  "Audio DDL에 포함됨. 클릭 한 번으로 FLAC 앨범 다운로드 가능, Windows, Mac, Linux용 웹 앱 + 데스크톱 앱 제공, Android 지원 예정.",
+  "en Audio DDL. Descargas de álbumes FLAC con un solo clic, cuenta con aplicación web + aplicaciones de escritorio para Windows, Mac y Linux, con soporte para Android próximamente.",
+  "dans Audio DDL. Téléchargements d'albums FLAC en un clic, dispose d'une application web + d'applications de bureau pour Windows, Mac et Linux, avec un support Android prochainement disponible.",
+  "in Audio DDL. Ein-Klick-FLAC-Album-Downloads, verfügt über Web-App + Desktop-Apps für Windows, Mac und Linux, Android-Unterstützung folgt in Kürze."
+ ],
+ "in Android Privacy Browsers. Firefox-based browser with a focus on privacy / security. Feature-rich, recommended by the LibreWolf dev team, and our community seems to really like it.": [
+  "在 Android 隐私浏览器中。基于 Firefox 的浏览器，专注于隐私/安全。功能丰富，由 LibreWolf 开发团队推荐，且我们的社区似乎非常喜欢它。",
+  "Androidプライバシーブラウザ内。プライバシー/セキュリティに重点を置いたFirefoxベースのブラウザ。機能が豊富で、LibreWolf開発チームが推奨しており、私たちのコミュニティでも非常に人気があります。",
+  "Android 개인정보 보호 브라우저에서. 개인정보 보호/보안에 중점을 둔 Firefox 기반 브라우저입니다. 기능이 풍부하며, LibreWolf 개발 팀이 추천하며, 우리 커뮤니티에서도 매우 좋아합니다.",
+  "en navegadores de privacidad de Android. Navegador basado en Firefox con un enfoque en la privacidad/seguridad. Rico en funciones, recomendado por el equipo de desarrollo de LibreWolf, y a nuestra comunidad parece gustarle mucho.",
+  "dans les navigateurs de confidentialité Android. Navigateur basé sur Firefox axé sur la confidentialité/sécurité. Riche en fonctionnalités, recommandé par l'équipe de développement de LibreWolf, et notre communauté semble beaucoup l'apprécier.",
+  "in Android Privacy Browsers. Firefox-basierter Browser mit Fokus auf Privatsphäre/Sicherheit. Funktionsreich, vom LibreWolf-Entwicklerteam empfohlen, und unsere Community scheint ihn wirklich zu mögen."
+ ],
+ "in Twitch Adblockers. This seems to be the best way to block them now.": [
+  "在 Twitch Adblockers 中。这似乎是目前拦截它们的最佳方式。",
+  "Twitch Adblockers 内。これが現在、それらをブロックする最善の方法のようです。",
+  "Twitch Adblockers 에서. 이것이 현재 그것들을 차단하는 가장 좋은 방법인 것 같습니다.",
+  "en Twitch Adblockers. Esta parece ser la mejor manera de bloquearlos ahora.",
+  "dans les Twitch Adblockers. Cela semble être la meilleure façon de les bloquer maintenant.",
+  "in Twitch Adblockers. Dies scheint derzeit der beste Weg zu sein, sie zu blockieren."
+ ],
+ "in YouTube Video Downloaders, ad-free, supports playlists and 3-hour long videos.": [
+  "在 YouTube Video Downloaders 中，无广告，支持播放列表和 3 小时长的视频。",
+  "YouTube Video Downloaders 内，広告なし、プレイリストと3時間の長時間動画に対応。",
+  "YouTube Video Downloaders 에서, 광고 없음, 플레이리스트 및 3시간 길이의 비디오 지원.",
+  "en YouTube Video Downloaders, sin anuncios, admite listas de reproducción y videos de 3 horas de duración.",
+  "dans les YouTube Video Downloaders, sans publicité, prend en charge les playlists et les vidéos de 3 heures.",
+  "in YouTube Video Downloaders, werbefrei, unterstützt Playlists und 3 Stunden lange Videos."
+ ],
+ "in Web Privacy. Directory of links to more easily delete your accounts from web services.": [
+  "在 Web Privacy 中。提供更轻松地从网络服务中删除账户的链接目录。",
+  "Web Privacy 内。ウェブサービスからアカウントをより簡単に削除するためのリンクディレクトリ。",
+  "Web Privacy 에서. 웹 서비스에서 계정을 더 쉽게 삭제할 수 있는 링크 디렉토리.",
+  "en Web Privacy. Directorio de enlaces para eliminar más fácilmente tus cuentas de servicios web.",
+  "dans Web Privacy. Répertoire de liens pour supprimer plus facilement vos comptes des services web.",
+  "in Web Privacy. Verzeichnis von Links, um Ihre Konten bei Webdiensten einfacher zu löschen."
+ ],
+ "in Podcast Streaming. Popular iOS podcast player that recently added both desktop + web apps.": [
+  "在 Podcast Streaming 中。受欢迎的 iOS 播客播放器，最近新增了桌面版 + Web 版应用。",
+  "Podcast Streaming 内。人気のiOSポッドキャストプレーヤーで、最近デスクトップ版とWebアプリの両方が追加されました。",
+  "Podcast Streaming 에서. 최근 데스크톱 + 웹 앱이 모두 추가된 인기 있는 iOS 팟캐스트 플레이어.",
+  "en Podcast Streaming. Popular reproductor de podcasts para iOS que recientemente añadió aplicaciones de escritorio y web.",
+  "dans les Podcast Streaming. Lecteur de podcasts iOS populaire qui a récemment ajouté des applications de bureau et web.",
+  "in Podcast Streaming. Beliebter iOS-Podcast-Player, der kürzlich sowohl Desktop- als auch Web-Apps hinzugefügt hat."
+ ],
+ "in Flights section, one of the only sites that doesn't lock features behind paywalls.": [
+  "在 Flights 部分，是仅有的几个不将功能锁定在付费墙之后的网站之一。",
+  "Flights セクション内。機能をペイウォールの背後に隠さない数少ないサイトの一つ。",
+  "Flights 섹션에서, 기능을 유료 결제 뒤에 숨기지 않는 몇 안 되는 사이트 중 하나.",
+  "en la sección de Flights, uno de los pocos sitios que no bloquea funciones tras muros de pago.",
+  "dans la section Flights, l'un des seuls sites qui ne verrouille pas les fonctionnalités derrière des paywalls.",
+  "im Flights-Bereich, eine der wenigen Seiten, die Funktionen nicht hinter Paywalls sperrt."
+ ],
+ "Replaced star for xManager with": [
+  "用 ★ 替换了 xManager 的 ★",
+  "xManager の ★ を ★ に置き換え",
+  "xManager의 ★를 ★로 교체",
+  "Reemplazó la estrella de xManager con",
+  "A remplacé l'étoile de xManager par",
+  "Ersetzte den Stern für xManager durch"
+ ],
+ "in Ad-Free Spotify as it has more features, fewer issues, and xManager itself recommends it.": [
+  "在 Ad-Free Spotify 中，因为它功能更多、问题更少，且 xManager 本身也推荐它。",
+  "Ad-Free Spotify 内。機能が多く、問題が少なく、xManager自体も推奨しているため。",
+  "Ad-Free Spotify 에서, 기능이 더 많고, 문제가 더 적으며, xManager 자체가 이를 추천하기 때문.",
+  "en Ad-Free Spotify, ya que tiene más funciones, menos problemas y el propio xManager lo recomienda.",
+  "dans Ad-Free Spotify car il possède plus de fonctionnalités, moins de problèmes, et xManager lui-même le recommande.",
+  "in Ad-Free Spotify, da es mehr Funktionen und weniger Probleme hat und xManager selbst es empfiehlt."
+ ],
+ "Removed star for Bark as it's limited, and star for Tortoise TTS as it doesn't sound good, and instead starred": [
+  "取消了 Bark 的星级，因为它功能有限；取消了 Tortoise TTS 的星级，因为它听起来不好，并改为星级标记了",
+  "Bark の星を（機能が限定的なため）削除、Tortoise TTS の星を（音が良くないため）削除し、代わりに ★ を付けた",
+  "Bark의 별점을 제거했습니다(기능이 제한적임), Tortoise TTS의 별점을 제거했습니다(소리가 좋지 않음), 대신 ★를 부여했습니다",
+  "Se eliminó la estrella para Bark porque es limitado, y la estrella para Tortoise TTS porque no suena bien, y en su lugar se marcó con una estrella",
+  "Retrait de l'étoile pour Bark car il est limité, et de l'étoile pour Tortoise TTS car il ne sonne pas bien, et à la place, ajout de l'étoile pour",
+  "Stern für Bark entfernt, da es eingeschränkt ist, und Stern für Tortoise TTS entfernt, da es nicht gut klingt, und stattdessen mit einem Stern markiert"
+ ],
+ "April 2026 updates • Apr 1": [
+  "2026年4月更新 • 4月1日",
+  "2026年4月更新 • 4月1日",
+  "2026年4月更新 • 4月1日",
+  "Actualizaciones de abril de 2026 • 1 de abr",
+  "Mises à jour d'avril 2026 • 1 avr",
+  "Updates im April 2026 • 1. Apr"
+ ],
+ "Added a new": [
+  "在我们的备份页面添加了一个新的",
+  "バックアップページに新しい",
+  "백업 페이지에 새로운",
+  "Se agregó una nueva",
+  "Ajout d'une nouvelle",
+  "Ein neuer wurde zur Seite unserer Backups hinzugefügt"
+ ],
+ "instance to our backups page. Thank you to ROI for making this.": [
+  "实例。感谢 ROI 的制作。",
+  "インスタンス。制作してくれた ROI に感謝します。",
+  "인스턴스를 추가했습니다. 제작해 준 ROI에게 감사드립니다.",
+  "instancia a nuestra página de copias de seguridad. Gracias a ROI por crear esto.",
+  "instance à notre page de sauvegardes. Merci à ROI pour avoir créé ceci.",
+  "Instanz zu unserer Backups-Seite hinzugefügt. Vielen Dank an ROI für die Erstellung."
+ ],
+ "section to Audio. Thank you to Samidy for the idea.": [
+  "部分到 Audio。感谢 Samidy 提供的想法。",
+  "Audio セクションを追加。アイデアをくれた Samidy に感謝します。",
+  "Audio 섹션에 추가되었습니다. 아이디어를 준 Samidy에게 감사드립니다.",
+  "sección a Audio. Gracias a Samidy por la idea.",
+  "section à Audio. Merci à Samidy pour l'idée.",
+  "Abschnitt zu Audio hinzugefügt. Danke an Samidy für die Idee."
+ ],
+ "section to Social Media. Thank you to Waflenoob for the idea.": [
+  "部分到 Social Media。感谢 Waflenoob 提供的想法。",
+  "Social Media セクションを追加。アイデアをくれた Waflenoob に感謝します。",
+  "Social Media 섹션에 추가되었습니다. 아이디어를 준 Waflenoob에게 감사드립니다.",
+  "sección a Social Media. Gracias a Waflenoob por la idea.",
+  "section à Social Media. Merci à Waflenoob pour l'idée.",
+  "Abschnitt zu Social Media hinzugefügt. Danke an Waflenoob für die Idee."
+ ],
+ "section to Android. Thank you to SyntaX for the idea.": [
+  "部分到 Android。感谢 SyntaX 提供的想法。",
+  "Android セクションを追加。アイデアをくれた SyntaX に感謝します。",
+  "Android 섹션에 추가되었습니다. 아이디어를 준 SyntaX에게 감사드립니다.",
+  "sección a Android. Gracias a SyntaX por la idea.",
+  "section à Android. Merci à SyntaX pour l'idée.",
+  "Abschnitt zu Android hinzugefügt. Danke an SyntaX für die Idee."
+ ],
+ "section to Gaming Tools.": [
+  "部分到 Gaming Tools。",
+  "Gaming Tools セクションを追加。",
+  "Gaming Tools 섹션에 추가되었습니다.",
+  "sección a Gaming Tools.",
+  "section à Gaming Tools.",
+  "Abschnitt zu Gaming Tools hinzugefügt."
+ ],
+ "section to Hobbies.": [
+  "部分到 Hobbies。",
+  "Hobbies セクションを追加。",
+  "Hobbies 섹션에 추가되었습니다.",
+  "sección a Hobbies.",
+  "section à Hobbies.",
+  "Abschnitt zu Hobbies hinzugefügt."
+ ],
+ "section to Audio.": [
+  "section to Audio.",
+  "Audioセクションへ。",
+  "오디오 섹션으로.",
+  "sección a Audio.",
+  "section vers Audio.",
+  "Abschnitt zu Audio."
+ ],
+ "section to Educational.": [
+  "section to Educational.",
+  "Educationalセクションへ。",
+  "Educational 섹션으로.",
+  "sección a Educational.",
+  "section vers Educational.",
+  "Abschnitt zu Educational."
+ ],
+ "section to History.": [
+  "section to History.",
+  "Historyセクションへ。",
+  "History 섹션으로.",
+  "sección a History.",
+  "section vers History.",
+  "Abschnitt zu History."
+ ],
+ "section to Reading.": [
+  "section to Reading.",
+  "Readingセクションへ。",
+  "Reading 섹션으로.",
+  "sección a Reading.",
+  "section vers Reading.",
+  "Abschnitt zu Reading."
+ ],
+ "Updated descriptions + added platform icons to": [
+  "Updated descriptions + added platform icons to",
+  "説明文を更新 + プラットフォームアイコンを追加しました",
+  "설명 업데이트 + 플랫폼 아이콘 추가됨",
+  "Descripciones actualizadas + se agregaron iconos de plataforma a",
+  "Descriptions mises à jour + ajout d'icônes de plateforme à",
+  "Beschreibungen aktualisiert + Plattform-Icons hinzugefügt zu"
+ ],
+ "Thank you to znarfm for doing this.": [
+  "Thank you to znarfm for doing this.",
+  "これを行ってくれたznarfmに感謝します。",
+  "이 작업을 해준 znarfm에게 감사드립니다.",
+  "Gracias a znarfm por hacer esto.",
+  "Merci à znarfm d'avoir fait cela.",
+  "Danke an znarfm für die Durchführung."
+ ],
+ "Added platform icons to": [
+  "Added platform icons to",
+  "プラットフォームアイコンを追加しました",
+  "플랫폼 아이콘 추가됨",
+  "Se agregaron iconos de plataforma a",
+  "Ajout d'icônes de plateforme à",
+  "Plattform-Icons hinzugefügt zu"
+ ],
+ "section. Thank you to RansomQ for doing this.": [
+  "section. Thank you to RansomQ for doing this.",
+  "セクション。これを行ってくれたRansomQに感謝します。",
+  "섹션. 이 작업을 해준 RansomQ에게 감사드립니다.",
+  "sección. Gracias a RansomQ por hacer esto.",
+  "section. Merci à RansomQ d'avoir fait cela.",
+  "Abschnitt. Danke an RansomQ für die Durchführung."
  ]
 }
