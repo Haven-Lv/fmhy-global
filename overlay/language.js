@@ -157,9 +157,15 @@ document.addEventListener("change", (e) => {
   localStorage.setItem("fmhy-global-language", language);
   refresh();
 });
+// A cached dictionary can load faster than the route bundle on reload.
+// Keep the server-rendered English DOM intact until Vue has hydrated it.
 async function init() {
-  if (pick()) pick().value = language;
   const labels = await fetch("/translations.json").then((r) => r.json());
+  const root = document.getElementById("app");
+  const deadline = performance.now() + 20000;
+  while (root && !root.__vue_app__ && performance.now() < deadline) {
+    await new Promise((resolve) => setTimeout(resolve, 40));
+  }
   extend(labels);
 
   refresh();
