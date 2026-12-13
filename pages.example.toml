@@ -1,5 +1,5 @@
 name = "fmhy-global"
-pages_build_output_dir = "./dist"
+pages_build_output_dir = "./release"
 compatibility_date = "2026-06-01"
 [[kv_namespaces]]
 binding = "DATA"

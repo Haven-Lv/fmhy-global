@@ -92,3 +92,30 @@ test(
     }
   },
 );
+
+test(
+  "FMHY layout, credit and translation selector",
+  { skip: !process.env.CHECK_BUILD },
+  () => {
+    const html = (path) => readFileSync("release/" + path + ".html", "utf8");
+    const home = html("index");
+    assert.match(home, /class="VPHero /);
+    assert.equal((home.match(/\bVPFeature\b/g) || []).length, 13);
+    assert(home.includes('href="https://github.com/fmhy/edit"'));
+    assert(home.includes('href="https://github.com/Haven-Lv/fmhy-global"'));
+    for (const page of ["index", "beginners-guide", ...Object.keys(cats)]) {
+      const source = html(page);
+      assert.equal(source.split('id="fmhy-language"').length, 2, page);
+      assert(source.includes('src="/language.js"'));
+      if (page !== "index")
+        assert(source.includes("VPSidebar") && source.includes("VPDocAside"));
+      const upstream = readFileSync(
+        "../upstream/docs/.vitepress/dist/" + page + ".html",
+        "utf8",
+      );
+      const hrefs = (t) =>
+        [...t.matchAll(/<a [^>]*?href="([^"]+)"/g)].map((m) => m[1]);
+      assert.deepEqual(hrefs(source), hrefs(upstream), page);
+    }
+  },
+);

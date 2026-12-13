@@ -8,7 +8,7 @@ import os
 
 if not os.environ.get("MAGPIE_KEY"):
     raise SystemExit("Set MAGPIE_KEY locally before running.")
-items = json.load(open("../words.json", encoding="utf8"))
+items = json.load(open(os.getenv("INPUT_WORDS", "../words.json"), encoding="utf8"))
 path = pathlib.Path("../cache.jsonl")
 db = {}
 if path.exists():
@@ -58,7 +58,7 @@ def do(batch, attempt=0):
                 continue
             i = int(fields[0])
             if i >= len(batch) or not all(
-                0 < len(x) < 420 and "://" not in x for x in fields[1:]
+                0 < len(x) < 1600 and "://" not in x for x in fields[1:]
             ):
                 continue
             found[batch[i]] = fields[1:]
@@ -78,8 +78,17 @@ def do(batch, attempt=0):
 
 
 todo = [x for x in items if x not in db]
-with cf.ThreadPoolExecutor(4) as pool:
-    list(pool.map(do, [todo[i : i + 24] for i in range(0, len(todo), 24)]))
+batches = []
+batch = []
+for item in todo:
+    if batch and (len(batch) >= 24 or sum(map(len, batch)) + len(item) > 1000):
+        batches.append(batch)
+        batch = []
+    batch.append(item)
+if batch:
+    batches.append(batch)
+with cf.ThreadPoolExecutor(5) as pool:
+    list(pool.map(do, batches))
 
 if set(todo) - set(db):
     raise SystemExit("Partial translation cache. Rerun to resume.")
