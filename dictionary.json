@@ -124246,5 +124246,325 @@
   "Se eliminó Bromite porque han",
   "Bromite a été supprimé car ils ont",
   "Bromite wurde entfernt, da sie"
+ ],
+ "Removed DeepFloyd from Image Generators as it's been paused for over a month.": [
+  "已从图像生成器中移除 DeepFloyd，因为它已暂停超过一个月。",
+  "DeepFloydを画像生成器から削除しました。1ヶ月以上停止しているためです。",
+  "DeepFloyd가 한 달 이상 중단되어 이미지 생성기에서 제거되었습니다.",
+  "Se eliminó DeepFloyd de los Generadores de Imágenes ya que ha estado pausado por más de un mes.",
+  "Suppression de DeepFloyd des générateurs d'images car il est en pause depuis plus d'un mois.",
+  "DeepFloyd wurde aus den Bildgeneratoren entfernt, da es seit über einem Monat pausiert wird."
+ ],
+ "Removed Appnee from Software Sites. The MAS team found that they host many": [
+  "已从软件站点中移除 Appnee。MAS 团队发现他们托管了许多",
+  "ソフトウェアサイトから Appnee を削除しました。MAS チームは、彼らが多くのものをホストしていることを発見しました。",
+  "소프트웨어 사이트에서 Appnee를 제거했습니다. MAS 팀은 그들이 많은 것을 호스팅하고 있음을 발견했습니다.",
+  "Se eliminó Appnee de los sitios de software. El equipo MAS descubrió que alojan muchos",
+  "Suppression d'Appnee des sites de logiciels. L'équipe MAS a découvert qu'ils hébergent de nombreux",
+  "Appnee wurde von den Software-Seiten entfernt. Das MAS-Team hat festgestellt, dass sie viele hosten"
+ ],
+ "We don't think Appnee is purposefully malicious; they just need to be more careful and clean things up before we can add them again.": [
+  "我们认为 Appnee 并非故意恶意；他们只是需要更加小心，并在我们再次添加他们之前清理一下。",
+  "Appnee が意図的に悪意を持っているとは考えていません。単に、再追加する前に、より注意深く整理整頓する必要があるだけです。",
+  "Appnee가 의도적으로 악의적이라고 생각하지 않습니다. 단지 우리가 다시 추가하기 전에 더 주의를 기울이고 정리할 필요가 있을 뿐입니다.",
+  "No creemos que Appnee sea malintencionado a propósito; solo necesitan tener más cuidado y limpiar las cosas antes de que podamos agregarlos de nuevo.",
+  "Nous ne pensons pas qu'Appnee soit intentionnellement malveillant ; ils doivent juste être plus prudents et faire le ménage avant que nous puissions les ajouter à nouveau.",
+  "Wir glauben nicht, dass Appnee absichtlich bösartig ist; sie müssen nur vorsichtiger sein und aufräumen, bevor wir sie wieder hinzufügen können."
+ ],
+ "August 2024 updates • Aug 1": [
+  "2024年8月更新 • 8月1日",
+  "2024年8月のアップデート • 8月1日",
+  "2024년 8월 업데이트 • 8월 1일",
+  "Actualizaciones de agosto de 2024 • 1 de agosto",
+  "Mises à jour d'août 2024 • 1 août",
+  "Updates August 2024 • 1. Aug."
+ ],
+ "section with subsections:": [
+  "包含子章节的章节：",
+  "サブセクションを含むセクション：",
+  "하위 섹션이 포함된 섹션:",
+  "Sección con subsecciones:",
+  "Section avec sous-sections :",
+  "Abschnitt mit Unterabschnitten:"
+ ],
+ "Split Search Tools into subsections:": [
+  "将搜索工具拆分为子章节：",
+  "検索ツールをサブセクションに分割：",
+  "검색 도구를 하위 섹션으로 분할:",
+  "Dividir Herramientas de Búsqueda en subsecciones:",
+  "Diviser les outils de recherche en sous-sections :",
+  "Suchwerkzeuge in Unterabschnitte aufteilen:"
+ ],
+ "Split Multiplayer Tools into subsections:": [
+  "将多人游戏工具拆分为子章节：",
+  "マルチプレイヤーツールをサブセクションに分割：",
+  "멀티플레이어 도구를 하위 섹션으로 분할:",
+  "Dividir Herramientas Multijugador en subsecciones:",
+  "Diviser les outils multijoueurs en sous-sections :",
+  "Multiplayer-Tools in Unterabschnitte aufteilen:"
+ ],
+ "Split Game Dev Tools into subsections:": [
+  "将游戏开发工具拆分为子章节：",
+  "ゲーム開発ツールをサブセクションに分割：",
+  "게임 개발 도구를 하위 섹션으로 분할:",
+  "Dividir Herramientas de Desarrollo de Juegos en subsecciones:",
+  "Diviser les outils de développement de jeux en sous-sections :",
+  "Game Dev Tools in Unterabschnitte aufteilen:"
+ ],
+ "section to Text Tools.": [
+  "section to Text Tools.",
+  "テキストツールセクションへ。",
+  "텍스트 도구 섹션으로.",
+  "sección a Herramientas de texto.",
+  "section vers les outils de texte.",
+  "Abschnitt zu Textwerkzeugen."
+ ],
+ "section to Customization.": [
+  "section to Customization.",
+  "カスタマイズセクションへ。",
+  "사용자 지정 섹션으로.",
+  "sección a Personalización.",
+  "section vers la personnalisation.",
+  "Abschnitt zu Anpassung."
+ ],
+ "section to Internet Tools.": [
+  "section to Internet Tools.",
+  "インターネットツールセクションへ。",
+  "인터넷 도구 섹션으로.",
+  "sección a Herramientas de Internet.",
+  "section vers les outils Internet.",
+  "Abschnitt zu Internet-Werkzeugen."
+ ],
+ "section to Social Media Tools.": [
+  "section to Social Media Tools.",
+  "ソーシャルメディアツールセクションへ。",
+  "소셜 미디어 도구 섹션으로.",
+  "sección a Herramientas de redes sociales.",
+  "section vers les outils de réseaux sociaux.",
+  "Abschnitt zu Social-Media-Werkzeugen."
+ ],
+ "Added warning to Vadapav NOT to use DL managers to bulk download anymore as they're": [
+  "Added warning to Vadapav NOT to use DL managers to bulk download anymore as they're",
+  "Vadapavに、DLマネージャーを使用して一括ダウンロードしないよう警告を追加しました。なぜなら、現在は",
+  "Vadapav에 DL 매니저를 사용하여 대량 다운로드하지 말라는 경고를 추가했습니다. 왜냐하면 현재는",
+  "Se agregó una advertencia a Vadapav de NO usar gestores de DL para descargas masivas ya que ahora",
+  "Ajout d'un avertissement à Vadapav de NE PLUS utiliser de gestionnaires de DL pour les téléchargements groupés car ils sont",
+  "Warnung an Vadapav hinzugefügt, DL-Manager nicht mehr für Massen-Downloads zu verwenden, da sie jetzt"
+ ],
+ "for it now. You can still use DL managers, just download at a reasonable pace please.": [
+  "for it now. You can still use DL managers, just download at a reasonable pace please.",
+  "それに対応しています。DLマネージャーは引き続き使用できますが、適切な速度でダウンロードしてください。",
+  "이제 지원합니다. DL 매니저를 여전히 사용할 수 있지만, 적절한 속도로 다운로드해 주세요.",
+  "lo están para ello. Aún puedes usar gestores de DL, solo descarga a un ritmo razonable, por favor.",
+  "le sont désormais. Vous pouvez toujours utiliser des gestionnaires de DL, téléchargez simplement à un rythme raisonnable s'il vous plaît.",
+  "dafür ausgelegt sind. Sie können DL-Manager weiterhin verwenden, laden Sie bitte nur in einem angemessenen Tempo herunter."
+ ],
+ "Decided to pull the plug on the feedback forum (feedback.fmhy.net), and instead enable the": [
+  "Decided to pull the plug on the feedback forum (feedback.fmhy.net), and instead enable the",
+  "フィードバックフォーラム (feedback.fmhy.net) を廃止し、代わりに",
+  "피드백 포럼 (feedback.fmhy.net)을 중단하기로 결정했으며, 대신",
+  "Se decidió cerrar el foro de comentarios (feedback.fmhy.net) y, en su lugar, habilitar el",
+  "Décidé de fermer le forum de commentaires (feedback.fmhy.net) et d'activer à la place le",
+  "Wir haben beschlossen, das Feedback-Forum (feedback.fmhy.net) einzustellen und stattdessen das"
+ ],
+ "in our": [
+  "in our",
+  "私たちの",
+  "우리의",
+  "en nuestro",
+  "dans notre",
+  "in unserem"
+ ],
+ "We now have forums for giving suggestions, getting support, and testing links.": [
+  "我们现在设有用于提供建议、获取支持和测试链接的论坛。",
+  "現在我們設有用於提供建議、獲取支持和測試連結的論壇。",
+  "이제 제안, 지원 받기 및 링크 테스트를 위한 포럼이 마련되었습니다.",
+  "Ahora tenemos foros para dar sugerencias, obtener soporte y probar enlaces.",
+  "Nous avons désormais des forums pour donner des suggestions, obtenir de l'aide et tester des liens.",
+  "Wir haben jetzt Foren für Vorschläge, Support und das Testen von Links."
+ ],
+ "in Audio Ripping. Multi-site audio ripping with 320kb / FLAC support.": [
+  "在音频提取中。支持 320kb / FLAC 的多站点音频提取。",
+  "オーディオリッピング内。320kb / FLAC 対応のマルチサイトオーディオリッピング。",
+  "오디오 리핑에서. 320kb / FLAC를 지원하는 멀티 사이트 오디오 리핑.",
+  "en Extracción de audio. Extracción de audio multisitio con soporte para 320kb / FLAC.",
+  "dans l'extraction audio. Extraction audio multi-sites avec prise en charge 320kb / FLAC.",
+  "in Audio-Ripping. Multi-Site-Audio-Ripping mit 320kb / FLAC-Unterstützung."
+ ],
+ "in Text Tools. Proton's Google Docs alternative.": [
+  "在文本工具中。Proton 的 Google Docs 替代方案。",
+  "テキストツール内。Proton の Google Docs 代替案。",
+  "텍스트 도구에서. Proton의 Google Docs 대안.",
+  "en Herramientas de texto. La alternativa de Proton a Google Docs.",
+  "dans les outils de texte. L'alternative de Proton à Google Docs.",
+  "in Textwerkzeugen. Die Proton-Alternative zu Google Docs."
+ ],
+ "in Online Video Editors. Online Adobe After Effects alternative.": [
+  "在在线视频编辑器中。在线 Adobe After Effects 替代方案。",
+  "オンラインビデオエディター内。オンライン Adobe After Effects 代替案。",
+  "온라인 비디오 편집기에서. 온라인 Adobe After Effects 대안.",
+  "en Editores de vídeo online. La alternativa online a Adobe After Effects.",
+  "dans les éditeurs vidéo en ligne. L'alternative en ligne à Adobe After Effects.",
+  "in Online-Videoeditoren. Die Online-Alternative zu Adobe After Effects."
+ ],
+ "in Live Sports. Live sports / music events.": [
+  "在体育赛事中。现场体育 / 音乐活动。",
+  "ライブスポーツ内。ライブスポーツ / 音楽イベント。",
+  "라이브 스포츠에서. 라이브 스포츠 / 음악 이벤트.",
+  "en Deportes en vivo. Eventos deportivos / musicales en vivo.",
+  "dans les sports en direct. Événements sportifs / musicaux en direct.",
+  "in Live-Sport. Live-Sport- / Musikveranstaltungen."
+ ],
+ "in Sports Replays. Full soccer match replays.": [
+  "在体育回放中。完整的足球比赛回放。",
+  "スポーツリプレイ内。サッカーの試合のフルリプレイ。",
+  "스포츠 재상영에서. 전체 축구 경기 재상영.",
+  "en Repeticiones deportivas. Repeticiones de partidos de fútbol completos.",
+  "dans les rediffusions sportives. Rediffusions complètes de matchs de football.",
+  "in Sport-Wiederholungen. Vollständige Fußballspiel-Wiederholungen."
+ ],
+ "in Untouched APKs. FOSS version of the Play Store.": [
+  "在未经修改的 APK 中。Play Store 的 FOSS 版本。",
+  "未改変 APK 内。Play Store の FOSS バージョン。",
+  "수정되지 않은 APK에서. Play Store의 FOSS 버전.",
+  "en APKs sin modificar. Versión FOSS de la Play Store.",
+  "dans les APK non modifiés. Version FOSS du Play Store.",
+  "in unberührten APKs. FOSS-Version des Play Stores."
+ ],
+ "in Privacy Indexes. In-depth privacy guides / anti-surveillance.": [
+  "在隐私指数中。深入的隐私指南 / 反监控。",
+  "プライバシーインデックス内。詳細なプライバシーガイド / 反監視。",
+  "개인정보 보호 인덱스에서. 심층적인 개인정보 보호 가이드 / 안티 서베일런스.",
+  "en Índices de privacidad. Guías de privacidad profundas / anti-vigilancia.",
+  "dans les index de confidentialité. Guides de confidentialité approfondis / anti-surveillance.",
+  "in Datenschutz-Indizes. Eingehende Datenschutzleitfäden / Anti-Überwachung."
+ ],
+ "in Android Keyboard Tools. Privacy-focused keyboards.": [
+  "在 Android Keyboard Tools 中。注重隐私的键盘。",
+  "Android Keyboard Tools 内。プライバシー重視のキーボード。",
+  "Android Keyboard Tools 中。注重隐私的键盘。",
+  "en Android Keyboard Tools. Teclados centrados en la privacidad.",
+  "dans Android Keyboard Tools. Claviers axés sur la confidentialité.",
+  "in Android Keyboard Tools. Datenschutzorientierte Tastaturen."
+ ],
+ "in Android Social Media. ReVanced patches for X.com.": [
+  "在 Android Social Media 中。针对 X.com 的 ReVanced 补丁。",
+  "Android Social Media 内。X.com 用の ReVanced パッチ。",
+  "Android Social Media 中。针对 X.com 的 ReVanced 补丁。",
+  "en Android Social Media. Parches ReVanced para X.com.",
+  "dans Android Social Media. Correctifs ReVanced pour X.com.",
+  "in Android Social Media. ReVanced-Patches für X.com."
+ ],
+ "in Minecraft Server Tools. Simple Minecraft server setup.": [
+  "在 Minecraft Server Tools 中。简单的 Minecraft 服务器设置。",
+  "Minecraft Server Tools 内。シンプルな Minecraft サーバー設定。",
+  "Minecraft Server Tools 中。简单的 Minecraft 服务器设置。",
+  "en Minecraft Server Tools. Configuración sencilla de servidor de Minecraft.",
+  "dans Minecraft Server Tools. Configuration simple de serveur Minecraft.",
+  "in Minecraft Server Tools. Einfache Minecraft-Server-Einrichtung."
+ ],
+ "in Fun Sites. Find random sites.": [
+  "在 Fun Sites 中。寻找随机网站。",
+  "Fun Sites 内。ランダムなサイトを見つける。",
+  "Fun Sites 中。寻找随机网站。",
+  "en Fun Sites. Encuentra sitios aleatorios.",
+  "dans Fun Sites. Trouvez des sites aléatoires.",
+  "in Fun Sites. Finden Sie zufällige Websites."
+ ],
+ "in Coding AIs. Popular coding AI with unlimited GPT-3.5.": [
+  "在 Coding AIs 中。带有无限 GPT-3.5 的热门编程 AI。",
+  "Coding AIs 内。GPT-3.5 無制限の人気のコーディング AI。",
+  "Coding AIs 中。带有无限 GPT-3.5 的热门编程 AI。",
+  "en Coding AIs. IA de programación popular con GPT-3.5 ilimitado.",
+  "dans Coding AIs. IA de codage populaire avec GPT-3.5 illimité.",
+  "in Coding AIs. Beliebte Coding-KI mit unbegrenztem GPT-3.5."
+ ],
+ "in Strategy Games. Printable paper chess set.": [
+  "在 Strategy Games 中。可打印的纸质国际象棋套装。",
+  "Strategy Games 内。印刷可能な紙のチェスセット。",
+  "Strategy Games 中。可打印的纸质国际象棋套装。",
+  "en Strategy Games. Juego de ajedrez de papel imprimible.",
+  "dans Strategy Games. Jeu d'échecs en papier imprimable.",
+  "in Strategy Games. Druckbares Papier-Schachset."
+ ],
+ "Starred both Streamflix and PrimeFlix in": [
+  "在...中将 Streamflix 和 PrimeFlix 都标为星标",
+  "「」で Streamflix と PrimeFlix の両方をスター付きにしました",
+  "在...中将 Streamflix 和 PrimeFlix 都标为星标",
+  "Marqué tanto Streamflix como PrimeFlix con estrella en",
+  "Marqué Streamflix et PrimeFlix comme favoris dans",
+  "Sowohl Streamflix als auch PrimeFlix in ... mit Stern markiert"
+ ],
+ "Both sites have improved a lot recently.": [
+  "两个网站最近都有很大改进。",
+  "両方のサイトとも、最近大幅に改善されました。",
+  "两个网站最近都有很大改进。",
+  "Ambos sitios han mejorado mucho recientemente.",
+  "Les deux sites se sont beaucoup améliorés récemment.",
+  "Beide Seiten haben sich in letzter Zeit stark verbessert."
+ ],
+ "Re-added + Starred": [
+  "重新添加 + 已加星标",
+  "再追加 + 星标付き",
+  "재추가 + 즐겨찾기됨",
+  "Reañadido + Marcado con estrella",
+  "Réajouté + Mis en favori",
+  "Wieder hinzugefügt + Markiert"
+ ],
+ "Temp mail site with Gmail addresses.": [
+  "带有 Gmail 地址的临时邮箱网站。",
+  "Gmailアドレスを使用したテンポラリメールサイト。",
+  "Gmail 주소를 제공하는 임시 메일 사이트.",
+  "Sitio de correo temporal con direcciones de Gmail.",
+  "Site de mails temporaires avec des adresses Gmail.",
+  "Temporäre E-Mail-Seite mit Gmail-Adressen."
+ ],
+ "Removed Fmovies as it's been offline for weeks. We've replaced it with": [
+  "由于 Fmovies 已离线数周，已将其移除。我们已将其替换为",
+  "Fmoviesが数週間オフラインのため削除しました。代わりに",
+  "Fmovies가 몇 주 동안 오프라인 상태여서 삭제했습니다. 대신",
+  "Se eliminó Fmovies ya que ha estado fuera de línea durante semanas. Lo hemos reemplazado con",
+  "Fmovies a été supprimé car il est hors ligne depuis des semaines. Nous l'avons remplacé par",
+  "Fmovies wurde entfernt, da es seit Wochen offline ist. Wir haben es ersetzt durch"
+ ],
+ "for now.": [
+  "目前。",
+  "当面。",
+  "현재.",
+  "por ahora.",
+  "pour le moment.",
+  "vorerst."
+ ],
+ "Removed Cipher Files as they've": [
+  "已移除 Cipher Files，因为它们已",
+  "Cipher Filesは、〜のため削除しました",
+  "Cipher Files를 삭제했습니다. 이유는",
+  "Se eliminaron Cipher Files porque han",
+  "Suppression de Cipher Files car ils ont",
+  "Cipher Files wurde entfernt, da sie"
+ ],
+ "Removed Homeworkify as they've": [
+  "已移除 Homeworkify，因为它们已",
+  "Homeworkifyは、〜のため削除しました",
+  "Homeworkify를 삭제했습니다. 이유는",
+  "Se eliminó Homeworkify porque han",
+  "Suppression de Homeworkify car ils ont",
+  "Homeworkify wurde entfernt, da sie"
+ ],
+ "Unstarred both Awesome Privacy and Hitchhiker’s Guide in Privacy Indexes, and bumped PrivacyGuides.org to the top. PrivacyGuides is high quality and updated more often than others.": [
+  "在隐私索引中取消了 Awesome Privacy 和 Hitchhiker’s Guide 的星标，并将 PrivacyGuides.org 提升至顶部。PrivacyGuides 质量很高，且更新频率高于其他网站。",
+  "プライバシーインデックスから Awesome Privacy と Hitchhiker’s Guide の星を外し、PrivacyGuides.org をトップに上げました。PrivacyGuides は高品質で、他よりも頻繁に更新されています。",
+  "Privacy Indexes에서 Awesome Privacy와 Hitchhiker’s Guide의 즐겨찾기를 해제하고, PrivacyGuides.org를 최상단으로 올렸습니다. PrivacyGuides는 품질이 높고 다른 사이트보다 더 자주 업데이트됩니다.",
+  "Se quitaron las estrellas de Awesome Privacy y Hitchhiker’s Guide en Privacy Indexes, y se subió PrivacyGuides.org al primer puesto. PrivacyGuides es de alta calidad y se actualiza con más frecuencia que otros.",
+  "Retrait des favoris d'Awesome Privacy et de Hitchhiker’s Guide dans Privacy Indexes, et mise en avant de PrivacyGuides.org en tête. PrivacyGuides est de haute qualité et est mis à jour plus souvent que les autres.",
+  "Awesome Privacy und Hitchhiker’s Guide wurden in den Privacy Indexes von den Favoriten entfernt und PrivacyGuides.org an die Spitze gesetzt. PrivacyGuides ist qualitativ hochwertig und wird häufiger aktualisiert als andere."
+ ],
+ "August 2025 updates • Aug 1": [
+  "2025年8月更新 • 8月1日",
+  "2025年8月アップデート • 8月1日",
+  "2025년 8월 업데이트 • 8월 1일",
+  "Actualizaciones de agosto de 2025 • 1 de agosto",
+  "Mises à jour d'août 2025 • 1 août",
+  "Updates August 2025 • 1. Aug."
  ]
 }
