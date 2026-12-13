@@ -1,45 +1,35 @@
 import {
   readFileSync as read,
   writeFileSync as write,
+  mkdirSync,
   cpSync,
   readdirSync,
-  mkdirSync,
+  lstatSync,
 } from "node:fs";
+import { join } from "node:path";
 import { cats, words } from "./catalog.js";
-const cache = Object.fromEntries(
-  read("../cache.jsonl", "utf8")
-    .trim()
-    .split(/\r?\n/)
-    .map((s) => JSON.parse(s)),
-);
-const base = {},
-  missing = new Set();
-for (let key in cats) {
-  const path = "dist/data/" + key + ".json";
-  const d = JSON.parse(read(path));
-  const labels = words(key, d.rows);
-  for (const s of labels) if (!Object.hasOwn(cache, s)) missing.add(s);
-  d.dict = Object.fromEntries(
-    labels.filter((s) => Object.hasOwn(cache, s)).map((s) => [s, cache[s]]),
-  );
-  write(path, JSON.stringify(d));
-  base[key] = d;
-}
-console.log("Translated", Object.keys(cache).length, "Remaining", missing.size);
-write("dist/index.json", JSON.stringify(base));
-
-const site = "release";
+const json = (p) => JSON.parse(read(p, "utf8"));
 const source = "../upstream/docs/.vitepress/dist";
-mkdirSync(site, { recursive: true });
-cpSync(source, site, { recursive: true });
-cpSync("overlay", site, { recursive: true });
-cpSync("dist/data", site + "/data", { recursive: true });
-cpSync("catalog.js", site + "/catalog.js");
-const labels = { ...cache, ...JSON.parse(read("ui.json", "utf8")) };
-write(site + "/translations.json", JSON.stringify(labels));
-for (const name of readdirSync(site, { recursive: true })) {
+const target = "release";
+const pages = {};
+const texts = new Set(Object.keys(json("ui.json")));
+for (const key in cats) {
+  const page = json("dist/data/" + key + ".json");
+  if (page.rows.length < 50) throw Error("Missing resources: " + key);
+  pages[key] = page.rows.length;
+  for (const t of words(key, page.rows)) texts.add(t);
+}
+for (const t of json("../extra.json")) texts.add(t);
+mkdirSync(target, { recursive: true });
+for (const p of readdirSync(source, { recursive: true })) {
+  if (lstatSync(join(source, p)).isSymbolicLink())
+    throw Error("No symlinks in build");
+}
+cpSync(source, target, { recursive: true });
+cpSync("overlay/language.js", target + "/language.js");
+for (const name of readdirSync(target, { recursive: true })) {
   if (!name.endsWith(".html")) continue;
-  const p = site + "/" + name;
+  const p = join(target, name);
   let html = read(p, "utf8");
   html = html.replace(
     /<meta name="(?:msvalidate\.01|google-site-verification)"[^>]*>/g,
@@ -51,3 +41,5 @@ for (const name of readdirSync(site, { recursive: true })) {
   );
   write(p, html);
 }
+write("dist/input.json", JSON.stringify({ pages, texts: [...texts] }));
+console.log("Source texts:", texts.size);

@@ -1,8 +1,15 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
-import { parse, words, cats } from "./catalog.js";
-import { tick, translate } from "./sync.mjs";
+import { parse, cats } from "./catalog.js";
+import {
+  batches,
+  complete,
+  translate,
+  reserve,
+  assertSite,
+} from "./ci/core.mjs";
+import { dispatch } from "./ci/dispatch.mjs";
 test("only linked entries, grouped and starred", () => {
   const rows = parse(
     "# ► Section\n* ⭐ **[Example](https://example.com/)** - Resource / [More](https://example.org/)\n* [Ignore](javascript:alert())",
@@ -20,79 +27,63 @@ test("only linked entries, grouped and starred", () => {
     ],
   ]);
 });
-test("malformed translation rejected", async () => {
+test("six translations must be present and ordered", async () => {
+  const values = ["你好", "こんにちは", "안녕", "Hola", "Bonjour", "Hallo"];
+  assert(complete(values));
+  assert(!complete(values.slice(0, 3)));
+  assert.deepEqual(
+    await translate(["hello"], async () => ({
+      response: JSON.stringify([values]),
+    })),
+    [values],
+  );
   await assert.rejects(
-    translate({ run: async () => ({ response: '[["only"]]' }) }, ["word"]),
+    translate(["hello"], async () => ({ response: '[["oops"]]' })),
   );
+  assert.equal(batches(Array(19).fill("a")).length, 3);
 });
-test("no duplicate charge, checkpoint errors, resume then publish", async (t) => {
-  const day = "2026-12-13",
-    time = Date.parse(day + "T00:10Z");
-  const store = new Map([["head-" + day, "a".repeat(40)]]);
-  let runs = 0,
-    bad = true;
-  const page = {
-    rev: "old",
-    rows: [["a", [], "b", 0]],
-    dict: { [cats.ai]: ["a", "b", "c"] },
-  };
-  store.set("page-ai", JSON.stringify(page));
+test("budget is pre-reserved across runs and rolls over in UTC", () => {
+  let state = {};
+  const time = Date.parse("2026-12-13T04:00Z");
+  for (let i = 0; i < 13; i++) {
+    reserve(state, 8, time);
+    state = JSON.parse(JSON.stringify(state));
+  }
+  assert.equal(state.slots, 72);
+  assert.equal(reserve(state, 1, time + 3600000), 0);
+  assert.equal(reserve(state, 1, time + 86400000), 1);
+  assert.throws(() => reserve(state, 1, time));
+});
+test("dispatch skips duplicates and leaves failures retryable", async (t) => {
+  const data = new Map();
   const env = {
+    GITHUB_TOKEN: "test",
     DATA: {
-      get: async (k, type) =>
-        type === "json" ? JSON.parse(store.get(k) || "null") : store.get(k),
-      put: async (k, v) => store.set(k, v),
-    },
-    AI: {
-      run: async (m, opts) => {
-        runs++;
-        assert.equal(opts.max_completion_tokens, 2100);
-        return {
-          choices: [
-            { message: { content: bad ? "invalid" : '[["学","学","학"]]' } },
-          ],
-        };
-      },
+      get: async (k) => data.get(k),
+      put: async (k, v) => data.set(k, v),
     },
   };
-  t.mock.method(
-    globalThis,
-    "fetch",
-    async () => new Response("* [Source](https://example.org/) - Learn"),
-  );
-  await tick(time, env);
-  assert(!store.has("live-ai"));
-  await tick(time, env);
-  assert.equal(runs, 1);
-  bad = false;
-  await tick(time + 22 * 1200000, env);
-  assert.equal(runs, 2);
-  assert.equal(JSON.parse(store.get("live-ai")).dict.Learn[0], "学");
-  await tick(time + 44 * 1200000, env);
-  assert.equal(runs, 2);
-  store.set("head-" + day, "b".repeat(40));
-  globalThis.fetch.mock.mockImplementation(async () => new Response("empty"));
-  await assert.rejects(tick(time, env), /removal/);
-  assert.equal(JSON.parse(store.get("live-ai")).dict.Learn[0], "学");
+  let count = 0;
+  t.mock.method(globalThis, "fetch", async (url, opts) => {
+    assert(url.endsWith("/fmhy-global/actions/workflows/sync.yml/dispatches"));
+    assert.equal(JSON.parse(opts.body).ref, "main");
+    return new Response(null, { status: ++count === 1 ? 403 : 204 });
+  });
+  await assert.rejects(dispatch(env, 0));
+  await dispatch(env, 0);
+  await dispatch(env, 0);
+  assert.equal(count, 2);
 });
 test(
-  "snapshot contains valid links and translations",
+  "build delivers translation inputs and only static assets",
   { skip: !process.env.CHECK_BUILD },
   () => {
-    const data = JSON.parse(readFileSync("dist/index.json"));
-    for (const key in cats) {
-      const { rows, dict } = data[key];
-      assert(rows.length >= 50);
-      for (const [, links] of rows)
-        for (const [n, u] of links) {
-          assert(n && /^https?:$/.test(new URL(u).protocol));
-        }
-      for (const word of words(key, rows))
-        assert(dict[word]?.length === 3, word);
-    }
+    const input = JSON.parse(readFileSync("dist/input.json"));
+    assert(input.texts.length > 12000);
+    for (const key in cats) assert(input.pages[key] >= 50);
+    assertSite("release");
   },
 );
-
 test(
   "FMHY layout, credit and translation selector",
   { skip: !process.env.CHECK_BUILD },

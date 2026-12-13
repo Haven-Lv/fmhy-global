@@ -1,6 +1,0 @@
-name = "fmhy-global"
-pages_build_output_dir = "./release"
-compatibility_date = "2026-06-01"
-[[kv_namespaces]]
-binding = "DATA"
-id = "YOUR_KV_NAMESPACE_ID"

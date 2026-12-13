@@ -1,5 +1,5 @@
 /* Translation layer only. VitePress owns routing, layout and resource links. */
-const locales = ["zh", "ja", "ko"];
+const locales = ["zh", "ja", "ko", "es", "fr", "de"];
 const pick = () => document.getElementById("fmhy-language");
 const fallback = navigator.language.split("-")[0];
 let language =
@@ -41,6 +41,9 @@ function localize(value) {
       `已显示 ${count[1]} 条，共 ${count[2]} 条匹配结果`,
       `${count[2]} 件中 ${count[1]} 件を表示`,
       `검색 결과 ${count[2]}개 중 ${count[1]}개 표시`,
+      `Mostrando ${count[1]} de ${count[2]} resultados`,
+      `${count[1]} résultats sur ${count[2]}`,
+      `${count[1]} von ${count[2]} Treffern`,
     ][locales.indexOf(language)];
   const prefix = main.match(/^[^a-zA-Z0-9]+/u)?.[0] || "";
   const text = main.slice(prefix.length).replace(/[ /,(|\-]+$/, "");
@@ -85,7 +88,7 @@ function update(node) {
     originals.set(node, node.data);
   let output = localize(originals.get(node));
   if (
-    language !== "en" &&
+    ["zh", "ja", "ko"].includes(language) &&
     node.parentElement.closest(".custom-block") &&
     node.parentElement.closest("p")?.querySelector("strong")?.textContent
   ) {
@@ -174,15 +177,5 @@ async function init() {
     childList: true,
     characterData: true,
   });
-  fetch("/updates")
-    .then((r) => r.json())
-    .then((changes) => {
-      if (!Object.keys(changes).length) return;
-      for (const page of Object.values(changes))
-        if (page.dict) extend(page.dict);
-      refresh();
-      import("./live.js").then(({ install }) => install(changes, refresh));
-    })
-    .catch(() => {});
 }
 init().catch(console.error);

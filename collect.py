@@ -60,46 +60,14 @@ class Text(HTMLParser):
 
 
 base = Path("../upstream/docs/.vitepress/dist")
-paths = [
-    "index",
-    "ai",
-    "beginners-guide",
-    "other/FAQ",
-    "privacy",
-    "developer-tools",
-    "audio",
-    "reading",
-    "mobile",
-    "video",
-    "educational",
-    "linux-macos",
-    "gaming",
-    "torrenting",
-    "misc",
-    "downloading",
-    "non-english",
-    "image-tools",
-    "video-tools",
-    "text-tools",
-    "file-tools",
-    "system-tools",
-    "gaming-tools",
-    "social-media-tools",
-    "internet-tools",
-]
-paths += [
-    "other/backups",
-    "other/contributing",
-    "other/discord",
-    "other/selfhosting",
-    "other/wallpapers",
-    "posts",
-    "feedback",
-    "unsafe",
-    "storage",
-    "recently-removed",
-    "startpage",
-]
+paths = sorted(
+    (
+        p.relative_to(base).as_posix()[:-5]
+        for p in base.rglob("*.html")
+        if p.name not in {"404.html", "sandbox.html"}
+    ),
+    key=lambda name: (name.startswith("posts/"), name),
+)
 for name in paths:
     p = base / (name + ".html")
 
@@ -147,15 +115,7 @@ for s in [
     "Unofficial translation",
 ]:
     out[s] = 1
-cache = Path("../cache.jsonl")
-db = (
-    dict(json.loads(line) for line in cache.read_text(encoding="utf8").splitlines())
-    if cache.exists()
-    else {}
-)
-missing = [x for x in out if x not in db]
-print(len(out), len(missing), sum(map(len, missing)))
-
 Path("../extra.json").write_text(
-    json.dumps(missing, ensure_ascii=False), encoding="utf8"
+    json.dumps(list(out), ensure_ascii=False), encoding="utf8"
 )
+print(len(out), "visible source strings")

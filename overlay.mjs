@@ -37,12 +37,12 @@ patch(".vitepress/theme/Layout.vue", [
     "  <Layout>",
     `  <Layout>
     <template #nav-bar-content-after>
-      <label class="fmhy-language" title="Language / 语言 / 言語 / 언어">
+      <label class="fmhy-language" title="Language / 语言 / 言語 / 언어 / Idioma / Langue / Sprache">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
           <path d="M2 5h12M8 2v3M4 8l7 7M12 5Q10 13 3 17M12 21l5-12 5 12M14 17h6"/>
         </svg>
-        <select id="fmhy-language" aria-label="Language / 语言 / 言語 / 언어">
-          <option value="en">English</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option>
+        <select id="fmhy-language" aria-label="Language / 语言 / 言語 / 언어 / Idioma / Langue / Sprache">
+          <option value="en">English</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option>
         </select>
       </label>
     </template>`,
