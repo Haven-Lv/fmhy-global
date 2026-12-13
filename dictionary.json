@@ -125326,5 +125326,389 @@
   "en Streaming Sites. Interfaz agradable, 4K + 1080p rápido, TV en vivo.",
   "dans Streaming Sites. Belle interface, 4K + 1080p rapide, TV en direct.",
   "in Streaming Sites. Schönes UI, schnelles 4K + 1080p, Live-TV."
+ ],
+ "in Game Download. Fast hosts, pre-installs, clean uploads, run by members of our community.": [
+  "在游戏下载中。快速主机、预安装、干净的上传，由我们的社区成员运营。",
+  "ゲームダウンロードにて。高速ホスト、プリインストール、クリーンなアップロード、コミュニティメンバーによって運営されています。",
+  "게임 다운로드에서. 빠른 호스트, 사전 설치, 깨끗한 업로드, 우리 커뮤니티 멤버들이 운영합니다.",
+  "en Descargas de juegos. Hosts rápidos, preinstalaciones, subidas limpias, gestionado por miembros de nuestra comunidad.",
+  "dans Téléchargements de jeux. Hébergeurs rapides, préinstallations, téléchargements propres, géré par les membres de notre communauté.",
+  "in Game Download. Schnelle Hosts, Pre-Installs, saubere Uploads, betrieben von Mitgliedern unserer Community."
+ ],
+ "in Abandonware Games. Nice site with a big library of old-school games.": [
+  "在 Abandonware Games 中。拥有大量复古游戏的优秀网站。",
+  "Abandonware Gamesにて。オールドスクールなゲームの膨大なライブラリを持つ素晴らしいサイト。",
+  "Abandonware Games에서. 오래된 게임의 방대한 라이브러리를 보유한 멋진 사이트.",
+  "en Juegos Abandonware. Un buen sitio con una gran biblioteca de juegos clásicos.",
+  "dans Abandonware Games. Un beau site avec une grande bibliothèque de jeux rétro.",
+  "in Abandonware Games. Schöne Seite mit einer großen Bibliothek an Old-School-Spielen."
+ ],
+ "in Steam / Epic. Open-source Epic Games launcher.": [
+  "在 Steam / Epic 中。开源的 Epic Games 启动器。",
+  "Steam / Epicにて。オープンソースのEpic Gamesランチャー。",
+  "Steam / Epic에서. 오픈 소스 Epic Games 런처.",
+  "en Steam / Epic. Lanzador de Epic Games de código abierto.",
+  "dans Steam / Epic. Lanceur Epic Games open-source.",
+  "in Steam / Epic. Open-Source Epic Games Launcher."
+ ],
+ "in Download Directories. Telegram file archive + search tool.": [
+  "在下载目录中。Telegram 文件存档 + 搜索工具。",
+  "ダウンロードディレクトリにて。Telegramファイルアーカイブ + 検索ツール。",
+  "다운로드 디렉토리에서. Telegram 파일 아카이브 + 검색 도구.",
+  "en Directorios de descarga. Archivo de archivos de Telegram + herramienta de búsqueda.",
+  "dans Répertoires de téléchargement. Archive de fichiers Telegram + outil de recherche.",
+  "in Download Directories. Telegram-Dateiarchiv + Suchwerkzeug."
+ ],
+ "in System Debloating. Popular system file cleaning tool.": [
+  "在系统瘦身中。流行的系统文件清理工具。",
+  "システムデブロートにて。人気のシステムファイルクリーニングツール。",
+  "시스템 디블로팅에서. 인기 있는 시스템 파일 정리 도구.",
+  "en Optimización de sistema. Popular herramienta de limpieza de archivos del sistema.",
+  "dans Débloatage système. Outil populaire de nettoyage de fichiers système.",
+  "in System Debloating. Beliebtes Tool zur Bereinigung von Systemdateien."
+ ],
+ "in YouTube Download. Nice GUI for YT-DL with single-click installer.": [
+  "在 YouTube 下载中。带有单键安装程序的 YT-DL 优秀 GUI。",
+  "YouTubeダウンロードにて。シングルクリックインストーラーを備えたYT-DLの優れたGUI。",
+  "YouTube 다운로드에서. 단일 클릭 설치 프로그램이 있는 YT-DL용 멋진 GUI.",
+  "en Descarga de YouTube. Buena GUI para YT-DL con instalador de un solo clic.",
+  "dans Téléchargement YouTube. Belle interface graphique pour YT-DL avec un installateur en un clic.",
+  "in YouTube Download. Schöne GUI für YT-DL mit Ein-Klick-Installer."
+ ],
+ "in System Tweaks. Adds lots of features to Windows toolbar.": [
+  "在系统优化中。为 Windows 工具栏添加大量功能。",
+  "システムチューニングにて。Windowsツールバーに多くの機能を追加します。",
+  "시스템 트윅에서. Windows 작업 표시줄에 많은 기능을 추가합니다.",
+  "en Ajustes de sistema. Añade muchas funciones a la barra de herramientas de Windows.",
+  "dans Optimisations système. Ajoute de nombreuses fonctionnalités à la barre d'outils Windows.",
+  "in System Tweaks. Fügt der Windows-Symbolleiste viele Funktionen hinzu."
+ ],
+ "in Translators. People feel this gives some of the best results.": [
+  "在翻译者中。人们认为这能提供一些最好的结果。",
+  "翻訳者にて。人々はこれが最高の結果をもたらすと感じています。",
+  "번역가에서. 사람들이 이것이 최고의 결과 중 일부를 제공한다고 느낍니다.",
+  "en Traductores. La gente siente que esto ofrece algunos de los mejores resultados.",
+  "dans Traducteurs. Les gens estiment que cela donne certains des meilleurs résultats.",
+  "in Translators. Die Leute finden, dass dies einige der besten Ergebnisse liefert."
+ ],
+ "in Gaming Optimization. Enable AMD FSR on any game or device.": [
+  "在游戏优化方面。在任何游戏或设备上启用 AMD FSR。",
+  "ゲーム最適化において。あらゆるゲームやデバイスで AMD FSR を有効にします。",
+  "게임 최적화에서. 모든 게임 또는 장치에서 AMD FSR을 활성화합니다.",
+  "en la Optimización de Juegos. Activa AMD FSR en cualquier juego o dispositivo.",
+  "dans l'Optimisation de Jeux. Activez l'AMD FSR sur n'importe quel jeu ou appareil.",
+  "in der Spieleoptimierung. Aktivieren Sie AMD FSR in jedem Spiel oder auf jedem Gerät."
+ ],
+ "in iOS Apps. Permanently install non-App Store iOS apps w/o PC, paid dev account or being jailbroken.": [
+  "在 iOS 应用方面。无需 PC、付费开发者账号或越狱即可永久安装非 App Store 的 iOS 应用。",
+  "iOSアプリにおいて。PC、有料の開発者アカウント、または脱獄なしで、App Store以外のiOSアプリを恒久的にインストールします。",
+  "iOS 앱에서. PC, 유료 개발자 계정 또는 탈옥 없이 App Store 외부의 iOS 앱을 영구적으로 설치합니다.",
+  "en las Apps de iOS. Instala permanentemente apps de iOS que no sean de la App Store sin PC, cuenta de desarrollador de pago o jailbreak.",
+  "dans les applications iOS. Installez de façon permanente des applications iOS hors App Store sans PC, compte développeur payant ou jailbreak.",
+  "in iOS-Apps. Installieren Sie dauerhaft Nicht-App-Store-iOS-Apps ohne PC, kostenpflichtiges Entwicklerkonto oder Jailbreak."
+ ],
+ "in Smart TV / Firestick. Ad-free YouTube app. Previously called SmartTubeNext.": [
+  "在智能电视 / Firestick 方面。无广告 YouTube 应用。此前称为 SmartTubeNext。",
+  "スマートTV / Firestickにおいて。広告なしのYouTubeアプリ。以前は SmartTubeNext と呼ばれていました。",
+  "스마트 TV / Firestick에서. 광고 없는 YouTube 앱. 이전 명칭은 SmartTubeNext입니다.",
+  "en Smart TV / Firestick. Aplicación de YouTube sin anuncios. Anteriormente llamada SmartTubeNext.",
+  "dans Smart TV / Firestick. Application YouTube sans publicité. Précédemment appelée SmartTubeNext.",
+  "in Smart TV / Firestick. Werbefreie YouTube-App. Früher SmartTubeNext genannt."
+ ],
+ "Removed NovaAI as they've": [
+  "已移除 NovaAI，因为他们已",
+  "NovaAI を削除しました。理由は、彼らが",
+  "NovaAI를 제거했습니다. 그들이",
+  "Se eliminó NovaAI porque han",
+  "Suppression de NovaAI car ils ont",
+  "NovaAI wurde entfernt, da sie"
+ ],
+ "Removed both LocalCDN and Decentraleyes as they're redundant with": [
+  "同时移除了 LocalCDN 和 Decentraleyes，因为它们与...冗余",
+  "LocalCDN と Decentraleyes の両方を削除しました。これらは...と重複するためです。",
+  "LocalCDN과 Decentraleyes를 모두 제거했습니다. ...와 중복되기 때문입니다.",
+  "Se eliminaron tanto LocalCDN como Decentraleyes ya que son redundantes con",
+  "Suppression de LocalCDN et Decentraleyes car ils sont redondants avec",
+  "Sowohl LocalCDN als auch Decentraleyes wurden entfernt, da sie redundant mit"
+ ],
+ "enabled.": [
+  "已启用。",
+  "有効にしました。",
+  "활성화됨.",
+  "habilitado.",
+  "activé.",
+  "aktiviert."
+ ],
+ "Replaced all CurseForge links with Modrinth as people feel CurseForge": [
+  "将所有 CurseForge 链接替换为 Modrinth，因为人们觉得 CurseForge",
+  "すべての CurseForge リンクを Modrinth に置き換えました。CurseForge は...",
+  "모든 CurseForge 링크를 Modrinth로 교체했습니다. 사람들이 CurseForge가",
+  "Se reemplazaron todos los enlaces de CurseForge por Modrinth, ya que la gente siente que CurseForge",
+  "Remplacement de tous les liens CurseForge par Modrinth, car les gens trouvent que CurseForge",
+  "Alle CurseForge-Links wurden durch Modrinth ersetzt, da die Leute finden, dass CurseForge"
+ ],
+ "with their user-base well.": [
+  "凭借其用户群表现良好。",
+  "ユーザーベースと共にうまく機能しています。",
+  "사용자층과 함께 잘 운영되고 있습니다.",
+  "con su base de usuarios funciona bien.",
+  "avec sa base d'utilisateurs fonctionne bien.",
+  "mit ihrer Nutzerbasis gut funktioniert."
+ ],
+ "Unstarred 12ft.io as it can no longer bypass non-JavaScript based paywalls.": [
+  "取消收藏 Unstarred 12ft.io，因为它无法再绕过基于非 JavaScript 的付费墙。",
+  "Unstarred 12ft.io as it can no longer bypass non-JavaScript based paywalls.",
+  "Unstarred 12ft.io as it can no longer bypass non-JavaScript based paywalls.",
+  "Se eliminó Unstarred 12ft.io ya que ya no puede saltar los muros de pago basados en no-JavaScript.",
+  "Retrait de Unstarred 12ft.io car il ne peut plus contourner les paywalls non basés sur JavaScript.",
+  "Unstarred 12ft.io wurde entfernt, da es keine nicht-JavaScript-basierten Paywalls mehr umgehen kann."
+ ],
+ "Removed FileListing as they've shut down their servers.": [
+  "移除了 FileListing，因为他们已经关闭了服务器。",
+  "Removed FileListing as they've shut down their servers.",
+  "Removed FileListing as they've shut down their servers.",
+  "Se eliminó FileListing ya que han cerrado sus servidores.",
+  "Suppression de FileListing car ils ont fermé leurs serveurs.",
+  "FileListing wurde entfernt, da sie ihre Server abgeschaltet haben."
+ ],
+ "Removed GreaseMonkey as it hasn't been updated in 3 years + has a possible history of tracking users.": [
+  "移除了 GreaseMonkey，因为它已经 3 年没有更新了，并且可能有追踪用户的历史记录。",
+  "Removed GreaseMonkey as it hasn't been updated in 3 years + has a possible history of tracking users.",
+  "Removed GreaseMonkey as it hasn't been updated in 3 years + has a possible history of tracking users.",
+  "Se eliminó GreaseMonkey ya que no se ha actualizado en 3 años + tiene un posible historial de rastreo de usuarios.",
+  "Suppression de GreaseMonkey car il n'a pas été mis à jour depuis 3 ans + a un historique possible de suivi des utilisateurs.",
+  "GreaseMonkey wurde entfernt, da es seit 3 Jahren nicht mehr aktualisiert wurde + eine mögliche Historie der Benutzerverfolgung hat."
+ ],
+ "December 2024 updates. • Dec 1": [
+  "2024 年 12 月更新。• 12 月 1 日",
+  "December 2024 updates. • Dec 1",
+  "December 2024 updates. • Dec 1",
+  "Actualizaciones de diciembre de 2024. • 1 de diciembre",
+  "Mises à jour de décembre 2024. • 1 déc.",
+  "Updates Dezember 2024. • 1. Dez."
+ ],
+ "to Video Tools.": [
+  "移至 Video Tools。",
+  "to Video Tools.",
+  "to Video Tools.",
+  "a Video Tools.",
+  "vers Video Tools.",
+  "zu Video Tools."
+ ],
+ "section to Proxies.": [
+  "部分移至 Proxies。",
+  "section to Proxies.",
+  "section to Proxies.",
+  "sección a Proxies.",
+  "section vers Proxies.",
+  "Abschnitt zu Proxies."
+ ],
+ "section to Misc.": [
+  "部分移至 Misc。",
+  "section to Misc.",
+  "section to Misc.",
+  "sección a Misc.",
+  "section vers Misc.",
+  "Abschnitt zu Misc."
+ ],
+ "Added new subsections to YouTube:": [
+  "在 YouTube 中添加了新的子章节：",
+  "Added new subsections to YouTube:",
+  "Added new subsections to YouTube:",
+  "Se agregaron nuevas subsecciones a YouTube:",
+  "Ajout de nouvelles sous-sections à YouTube :",
+  "Neue Unterabschnitte zu YouTube hinzugefügt:"
+ ],
+ "Split Webhosting into subsections:": [
+  "将 Webhosting 拆分为子部分：",
+  "Webhostingをサブセクションに分割：",
+  "Webhosting을 하위 섹션으로 분할：",
+  "Dividir Webhosting en subsecciones:",
+  "Diviser Webhosting en sous-sections :",
+  "Webhosting in Unterabschnitte aufteilen:"
+ ],
+ "into separate sections.": [
+  "拆分为独立的部分。",
+  "別々のセクションに分割。",
+  "별도의 섹션으로 분할.",
+  "en secciones separadas.",
+  "en sections séparées.",
+  "in separate Abschnitte aufteilen."
+ ],
+ "streaming into separate sections.": [
+  "流媒体拆分为独立的部分。",
+  "ストリーミングを別々のセクションに分割。",
+  "스트리밍을 별도의 섹션으로 분할.",
+  "streaming en secciones separadas.",
+  "streaming en sections séparées.",
+  "Streaming in separate Abschnitte aufteilen."
+ ],
+ "Moved IPTV Tools out of storage into its own": [
+  "将 IPTV Tools 从存储中移出，放入其独立的",
+  "IPTV Toolsをストレージから独自の",
+  "IPTV Tools를 저장소에서 별도의",
+  "Movido IPTV Tools fuera de almacenamiento a su propio",
+  "Déplacé IPTV Tools du stockage vers son propre",
+  "IPTV Tools aus dem Speicher in einen eigenen"
+ ],
+ "Cleaned up both": [
+  "清理了两个",
+  "両方のをクリーンアップしました",
+  "두 가지 모두를 정리했습니다",
+  "Limpieza de ambos",
+  "Nettoyage des deux",
+  "Beide bereinigt"
+ ],
+ "sections.": [
+  "部分。",
+  "セクション。",
+  "섹션.",
+  "secciones.",
+  "sections.",
+  "Abschnitte."
+ ],
+ "Went through": [
+  "检查了",
+  "を確認しました",
+  "검토하여",
+  "Revisado",
+  "Passé en revue",
+  "Durchgegangen"
+ ],
+ "and tagged bots that don't require signup.": [
+  "并标记了不需要注册的机器人。",
+  "そして登録不要なボットにタグを付けました。",
+  "그리고 가입이 필요 없는 봇을 태그했습니다.",
+  "y etiquetado los bots que no requieren registro.",
+  "et marqué les bots qui ne nécessitent pas d'inscription.",
+  "und Bots markiert, die keine Anmeldung erfordern."
+ ],
+ "in Windows Updates. Continue to receive updates after Win10's End-Of-Life in Oct 2025.": [
+  "在 Windows 更新中。在 2025 年 10 月 Win10 生命周期结束（End-Of-Life）后继续接收更新。",
+  "Windows アップデートにて。2025年10月のWin10サポート終了後も、引き続きアップデートを受け取れます。",
+  "Windows 업데이트에서. 2025년 10월 Win10의 지원 종료(End-Of-Life) 이후에도 업데이트를 계속 받으세요.",
+  "en las actualizaciones de Windows. Continúa recibiendo actualizaciones después del fin de la vida útil de Win10 en octubre de 2025.",
+  "dans les mises à jour Windows. Continuez à recevoir des mises à jour après la fin de vie de Win10 en octobre 2025.",
+  "in Windows Updates. Erhalten Sie auch nach dem Ende des Lebenszyklus von Win10 im Okt. 2025 weiterhin Updates."
+ ],
+ "in File Explorers. Powerful and highly customizable Windows file manager.": [
+  "在文件资源管理器中。功能强大且高度可定制的 Windows 文件管理器。",
+  "ファイル エクスプローラーにて。強力で高度にカスタマイズ可能な Windows ファイルマネージャー。",
+  "파일 탐색기에서. 강력하고 높은 사용자 정의가 가능한 Windows 파일 관리자.",
+  "en el Explorador de archivos. Administrador de archivos de Windows potente y altamente personalizable.",
+  "dans l'Explorateur de fichiers. Gestionnaire de fichiers Windows puissant et hautement personnalisable.",
+  "in File Explorern. Leistungsstarker und hochgradig anpassbarer Windows-Dateimanager."
+ ],
+ "in Anti-Censorship. Easy-to-follow censorship bypass guides.": [
+  "在反审查工具中。易于遵循的绕过审查指南。",
+  "検閲回避にて。分かりやすい検閲回避ガイド。",
+  "안티 검열에서. 따라 하기 쉬운 검열 우회 가이드.",
+  "en sitios de antiautoritarismo. Guías fáciles de seguir para evadir la censura.",
+  "dans l'anti-censure. Guides faciles à suivre pour contourner la censure.",
+  "in Anti-Zensur. Einfach zu befolgende Anleitungen zur Umgehung der Zensur."
+ ],
+ "in Online Chatbots. Feature-rich bot which includes web search, a canvas tool, image generation and more.": [
+  "在在线聊天机器人中。功能丰富的机器人，包括网页搜索、画布工具、图像生成等。",
+  "オンラインチャットボットにて。ウェブ検索、キャンバスツール、画像生成などを備えた多機能ボット。",
+  "온라인 챗봇에서. 웹 검색, 캔버스 도구, 이미지 생성 등을 포함한 기능이 풍부한 봇.",
+  "en chatbots en línea. Bot rico en funciones que incluye búsqueda web, una herramienta de lienzo, generación de imágenes y más.",
+  "dans les chatbots en ligne. Bot riche en fonctionnalités incluant la recherche web, un outil de canevas, la génération d'images et plus encore.",
+  "in Online-Chatbots. Funktionsreicher Bot, der Websuche, ein Canvas-Tool, Bildgenerierung und mehr umfasst."
+ ],
+ "in Audio Ripping. Spotify Downloader with a GUI that still works after Spotify's changes.": [
+  "在音频提取中。带有 GUI 的 Spotify Downloader，在 Spotify 更改后仍然有效。",
+  "オーディオリッピングにて。Spotifyの仕様変更後も動作するGUI付きSpotify Downloader。",
+  "오디오 리핑에서. Spotify의 변경 이후에도 여전히 작동하는 GUI 기반 Spotify Downloader.",
+  "en extracción de audio. Spotify Downloader con una GUI que sigue funcionando tras los cambios de Spotify.",
+  "dans l'extraction audio. Spotify Downloader avec une interface graphique qui fonctionne toujours après les changements de Spotify.",
+  "in Audio Ripping. Spotify Downloader mit einer GUI, die auch nach den Änderungen von Spotify noch funktioniert."
+ ],
+ "in Grammar Check. This seemed to pick up the most errors when compared to other options.": [
+  "在语法检查中。与其他选项相比，这似乎能发现最多的错误。",
+  "文法チェックにて。他のオプションと比較して、最も多くのエラーを検出するようです。",
+  "문법 검사에서. 다른 옵션과 비교했을 때 가장 많은 오류를 잡아내는 것으로 보입니다.",
+  "en revisión gramatical. Este pareció detectar la mayor cantidad de errores en comparación con otras opciones.",
+  "dans la vérification grammaticale. Celui-ci a semblé détecter le plus d'erreurs par rapport aux autres options.",
+  "in der Grammatikprüfung. Dies schien im Vergleich zu anderen Optionen die meisten Fehler zu finden."
+ ],
+ "in Proxy Sites. Popular proxy site that seems to work well for most people.": [
+  "在代理网站中。广受欢迎的代理网站，似乎对大多数人都很有效。",
+  "プロキシサイトにて。多くの人にうまく機能する人気のプロキシサイト。",
+  "프록시 사이트에서. 대부분의 사람들에게 잘 작동하는 것으로 보이는 인기 있는 프록시 사이트.",
+  "en sitios proxy. Sitio proxy popular que parece funcionar bien para la mayoría de la gente.",
+  "dans les sites proxy. Site proxy populaire qui semble bien fonctionner pour la plupart des gens.",
+  "in Proxy-Seiten. Beliebte Proxy-Seite, die für die meisten Menschen gut zu funktionieren scheint."
+ ],
+ "in Multiplayer Mods. The most popular COD multiplayer server mod, works with multiple games.": [
+  "在多人游戏模组中。最受欢迎的 COD 多人游戏服务器模组，支持多款游戏。",
+  "マルチプレイヤーModにて。最も人気のあるCODマルチプレイヤーサーバーModで、複数のゲームに対応。",
+  "멀티플레이어 모드에서. 가장 인기 있는 COD 멀티플레이어 서버 모드로, 여러 게임에서 작동합니다.",
+  "en mods multijugador. El mod de servidor multijugador de COD más popular, funciona con múltiples juegos.",
+  "dans les mods multijoueurs. Le mod de serveur multijoueur COD le plus populaire, compatible avec plusieurs jeux.",
+  "in Multiplayer-Mods. Die beliebteste COD-Multiplayer-Server-Mod, funktioniert mit mehreren Spielen."
+ ],
+ "in Smart TV. LG TV Homebrew Installer + Guide.": [
+  "在智能电视中。LG TV Homebrew Installer + Guide。",
+  "スマートTV内で。LG TV Homebrew Installer + Guide。",
+  "스마트 TV에서. LG TV Homebrew Installer + Guide.",
+  "en Smart TV. LG TV Homebrew Installer + Guide.",
+  "dans la Smart TV. LG TV Homebrew Installer + Guide.",
+  "in Smart TV. LG TV Homebrew Installer + Guide."
+ ],
+ "in Academic Papers. Easily search and find similar papers for any topic.": [
+  "在学术论文中。轻松搜索并查找任何主题的相似论文。",
+  "学術論文内で。あらゆるトピックについて、類似の論文を簡単に検索・発見できます。",
+  "학술 논문에서. 어떤 주제에 대해서도 유사한 논문을 쉽게 검색하고 찾을 수 있습니다.",
+  "en Artículos académicos. Busca y encuentra fácilmente artículos similares para cualquier tema.",
+  "dans les articles académiques. Recherchez et trouvez facilement des articles similaires pour n'importe quel sujet.",
+  "in wissenschaftlichen Arbeiten. Einfach nach ähnlichen Arbeiten zu jedem Thema suchen und diese finden."
+ ],
+ "Removed free WARP keys as they're being revoked now.": [
+  "已移除免费 WARP 密钥，因为它们现在正在被撤销。",
+  "無料のWARPキーは現在無効化されているため、削除されました。",
+  "무료 WARP 키는 현재 폐기되고 있으므로 제거되었습니다.",
+  "Se eliminaron las claves WARP gratuitas ya que se están revocando ahora.",
+  "Suppression des clés WARP gratuites car elles sont en cours de révocation.",
+  "Kostenlose WARP-Keys wurden entfernt, da sie derzeit widerrufen werden."
+ ],
+ "Removed DramaCool as they're": [
+  "已移除 DramaCool，因为它们是",
+  "DramaCoolを削除しました。なぜならそれらは",
+  "DramaCool을 제거했습니다. 왜냐하면 그것들은",
+  "Se eliminó DramaCool porque son",
+  "Suppression de DramaCool car ils sont",
+  "DramaCool wurde entfernt, da sie"
+ ],
+ "We're aware GogoAnime has also stopped updates, but we're waiting for more news before removing them.": [
+  "我们注意到 GogoAnime 也停止了更新，但在删除它们之前，我们正在等待更多消息。",
+  "GogoAnimeも更新が停止していることを把握していますが、削除する前にさらなるニュースを待っています。",
+  "GogoAnime도 업데이트가 중단된 것을 알고 있지만, 삭제하기 전에 추가 소식을 기다리고 있습니다.",
+  "Somos conscientes de que GogoAnime también ha dejado de actualizarse, pero estamos esperando más noticias antes de eliminarlos.",
+  "Nous sommes conscients que GogoAnime a également cessé ses mises à jour, mais nous attendons plus de nouvelles avant de les supprimer.",
+  "Wir wissen, dass GogoAnime ebenfalls mit den Updates aufgehört hat, warten aber auf weitere Neuigkeiten, bevor wir sie entfernen."
+ ],
+ "Removed both SusFlix and BFlix as they've been offline for over a week.": [
+  "已移除 SusFlix 和 BFlix，因为它们已离线超过一周。",
+  "SusFlixとBFlixの両方を削除しました。1週間以上オフラインになっているためです。",
+  "SusFlix와 BFlix를 모두 제거했습니다. 일주일 이상 오프라인 상태이기 때문입니다.",
+  "Se eliminaron tanto SusFlix como BFlix ya que han estado fuera de línea por más de una semana.",
+  "Suppression de SusFlix et BFlix car ils sont hors ligne depuis plus d'une semaine.",
+  "Sowohl SusFlix als auch BFlix wurden entfernt, da sie seit über einer Woche offline sind."
+ ],
+ "Unstarred multiple streaming sites as we had so many stars they became meaningless.": [
+  "取消了多个流媒体网站的收藏，因为收藏太多已经失去了意义。",
+  "スターを付けすぎて意味がなくなってしまったため、複数のストリーミングサイトのスターを外しました。",
+  "여러 스트리밍 사이트의 즐겨찾기를 해제했습니다. 즐겨찾기가 너무 많아 의미가 없어졌기 때문입니다.",
+  "Se quitaron las estrellas a varios sitios de streaming ya que teníamos tantas que perdieron el sentido.",
+  "Retrait des favoris de plusieurs sites de streaming car nous en avions tellement qu'ils n'avaient plus de sens.",
+  "Mehrere Streaming-Seiten wurden entsternen, da wir so viele Favoriten hatten, dass sie bedeutungslos wurden."
+ ],
+ "Unstarred Claude as the free tier is too limited now.": [
+  "取消了 Claude 的收藏，因为现在的免费层级限制太多。",
+  "無料版の制限が厳しすぎるため、Claudeのスターを外しました。",
+  "Claude의 즐겨찾기를 해제했습니다. 현재 무료 티어가 너무 제한적이기 때문입니다.",
+  "Se le quitó la estrella a Claude ya que el nivel gratuito es demasiado limitado ahora.",
+  "Retrait de l'étoile pour Claude car le niveau gratuit est trop limité désormais.",
+  "Claude wurde entsternen, da die kostenlose Version jetzt zu eingeschränkt ist."
  ]
 }
