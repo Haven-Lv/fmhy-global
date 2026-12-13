@@ -55,11 +55,17 @@ export async function tick(time, { DATA, AI, ORIGIN }) {
   };
   let rev = await DATA.get("head-" + day);
   if (!rev) {
-    rev = (
-      await (
-        await get("https://api.github.com/repos/fmhy/edit/git/ref/heads/main")
-      ).json()
-    ).object.sha;
+    try {
+      const ref = await get(
+        "https://api.github.com/repos/fmhy/edit/git/ref/heads/main",
+      );
+      rev = (await ref.json()).object.sha;
+    } catch {
+      const atom = await (
+        await get("https://github.com/fmhy/edit/commits/main.atom")
+      ).text();
+      rev = atom.match(/Grit::Commit\/([a-f0-9]{40})/)?.[1];
+    }
     if (!/^[0-9a-f]{40}$/.test(rev)) throw Error("Invalid revision");
     await DATA.put("head-" + day, rev, { expirationTtl: 172800 });
   }
@@ -128,7 +134,20 @@ export async function tick(time, { DATA, AI, ORIGIN }) {
 export default {
   async scheduled(event, env) {
     event.noRetry();
-    const status = await tick(event.scheduledTime, env);
+    let status;
+    try {
+      status = await tick(event.scheduledTime, env);
+    } catch (e) {
+      await env.DATA.put(
+        "last-error",
+        JSON.stringify({
+          at: new Date(event.scheduledTime),
+          error: e.message.slice(0, 160),
+        }),
+        { expirationTtl: 172800 },
+      );
+      throw e;
+    }
     await env.DATA.put(
       "last-check",
       JSON.stringify({
