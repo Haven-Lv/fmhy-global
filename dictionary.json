@@ -126030,5 +126030,389 @@
   "en la sección de pesos de modelos, centro de modelos de IA de código abierto, conjuntos de datos y espacios.",
   "dans la section des poids des modèles, hub de modèles d'IA open-source, jeux de données et espaces.",
   "im Bereich der Modellgewichte, Open-Source-KI-Modell-Hub, Datensätze & Spaces."
+ ],
+ "in Anime Streaming, these have big libraries, fast servers, and nice UIs.": [
+  "在动漫流媒体中，它们拥有庞大的资源库、快速的服务器和精美的用户界面。",
+  "アニメストリーミングにおいて、これらは膨大なライブラリ、高速サーバー、そして優れたUIを備えています。",
+  "애니메이션 스트리밍에서, 이것들은 방대한 라이브러리, 빠른 서버, 그리고 멋진 UI를 갖추고 있습니다.",
+  "en el streaming de anime, estos tienen grandes bibliotecas, servidores rápidos y buenas interfaces de usuario.",
+  "dans le streaming d'anime, ceux-ci disposent de vastes bibliothèques, de serveurs rapides et de belles interfaces utilisateur.",
+  "bei Anime-Streaming haben diese große Bibliotheken, schnelle Server und schöne Benutzeroberflächen."
+ ],
+ "in Game Launchers, easy to use, auto manages Wine prefixes, and has intuitive UI while still being feature-rich.": [
+  "在游戏启动器中，易于使用，自动管理 Wine 前缀，且在功能丰富的同时拥有直观的 UI。",
+  "ゲームランチャーにおいて、使いやすく、Wine prefixを自動管理し、多機能でありながら直感的なUIを備えています。",
+  "게임 런처에서, 사용하기 쉽고, Wine prefix를 자동으로 관리하며, 기능이 풍부하면서도 직관적인 UI를 가지고 있습니다.",
+  "en los lanzadores de juegos, fáciles de usar, gestionan automáticamente los prefijos de Wine y tienen una interfaz intuitiva siendo a la vez ricos en funciones.",
+  "dans les lanceurs de jeux, faciles à utiliser, gèrent automatiquement les préfixes Wine et possèdent une interface intuitive tout en étant riches en fonctionnalités.",
+  "bei Game Launchern sind sie einfach zu bedienen, verwalten Wine-Präfixe automatisch und haben eine intuitive Benutzeroberfläche, während sie dennoch funktionsreich sind."
+ ],
+ "in Download Managers, works well, feature-rich, and has low memory usage.": [
+  "在下载管理器中，运行良好，功能丰富，且内存占用低。",
+  "ダウンロードマネージャーにおいて、動作が良好で多機能、かつメモリ使用量も低いです。",
+  "다운로드 매니저에서, 잘 작동하고 기능이 풍부하며 메모리 사용량이 낮습니다.",
+  "en los gestores de descargas, funciona bien, es rico en funciones y tiene un bajo uso de memoria.",
+  "dans les gestionnaires de téléchargement, fonctionne bien, est riche en fonctionnalités et consomme peu de mémoire.",
+  "bei Download-Managern funktionieren sie gut, sind funktionsreich und haben eine geringe Speicherauslastung."
+ ],
+ "in Video Downloaders, fast, good limits, works for multiple sites.": [
+  "在视频下载器中，速度快，限制合理，支持多个网站。",
+  "ビデオダウンローダーにおいて、高速で制限が適切であり、複数のサイトに対応しています。",
+  "비디오 다운로더에서, 빠르고, 제한이 적절하며, 여러 사이트에서 작동합니다.",
+  "en los descargadores de video, rápidos, con buenos límites y funcionan para múltiples sitios.",
+  "dans les téléchargeurs de vidéos, rapides, avec de bonnes limites, fonctionnent pour plusieurs sites.",
+  "bei Video-Downloadern sind sie schnell, haben gute Limits und funktionieren für mehrere Websites."
+ ],
+ "in qBittorrent Tools, fast, feature-rich WebUI that lets you manage multiple instances from a single interface.": [
+  "在 qBittorrent 工具中，拥有快速且功能丰富的 WebUI，允许你通过单个界面管理多个实例。",
+  "qBittorrentツールにおいて、高速で多機能なWebUIを備えており、単一のインターフェースから複数のインスタンスを管理できます。",
+  "qBittorrent 도구에서, 빠르고 기능이 풍부한 WebUI를 통해 단일 인터페이스에서 여러 인스턴스를 관리할 수 있습니다.",
+  "en las herramientas de qBittorrent, una WebUI rápida y rica en funciones que te permite gestionar múltiples instancias desde una sola interfaz.",
+  "dans les outils qBittorrent, une WebUI rapide et riche en fonctionnalités qui vous permet de gérer plusieurs instances à partir d'une seule interface.",
+  "bei qBittorrent-Tools gibt es eine schnelle, funktionsreiche WebUI, mit der Sie mehrere Instanzen über eine einzige Benutzeroberfläche verwalten können."
+ ],
+ "in DJ Mixes / Livesets, plays at random from over 72K different sets, good for finding new music and DJs.": [
+  "在 DJ Mixes / Livesets 中，可以从超过 7.2 万个不同的集合中随机播放，非常适合发现新音乐和 DJ。",
+  "DJ Mixes / Livesetsにおいて、7万2千以上の異なるセットからランダムに再生でき、新しい音楽やDJを見つけるのに最適です。",
+  "DJ Mixes / Livesets에서, 7만 2천 개 이상의 서로 다른 세트에서 무작위로 재생되어 새로운 음악과 DJ를 찾는 데 좋습니다.",
+  "en DJ Mixes / Livesets, reproduce de forma aleatoria entre más de 72 mil sets diferentes, ideal para descubrir nueva música y DJs.",
+  "dans les DJ Mixes / Livesets, joue de manière aléatoire parmi plus de 72 000 sets différents, idéal pour découvrir de la nouvelle musique et des DJ.",
+  "bei DJ Mixes / Livesets werden über 72.000 verschiedene Sets zufällig abgespielt, ideal um neue Musik und DJs zu entdecken."
+ ],
+ "in Android Podcasts / Radio, ad-free radio app with no paywalls, uses database with thousands of stations.": [
+  "在 Android Podcasts / Radio 中，是一款无广告、无付费墙的广播应用，使用包含数千个电台的数据库。",
+  "Android Podcasts / Radioにおいて、広告なし、ペイウォールなしのラジオアプリで、数千のステーションを含むデータベースを使用しています。",
+  "Android Podcasts / Radio에서, 광고가 없고 유료 결제가 필요 없는 라디오 앱으로, 수천 개의 스테이션이 포함된 데이터베이스를 사용합니다.",
+  "en Android Podcasts / Radio, una aplicación de radio sin anuncios ni muros de pago, que utiliza una base de datos con miles de estaciones.",
+  "dans Android Podcasts / Radio, une application de radio sans publicité ni paywall, utilisant une base de données de milliers de stations.",
+  "bei Android Podcasts / Radio handelt es sich um eine werbefreie Radio-App ohne Paywalls, die eine Datenbank mit Tausenden von Sendern nutzt."
+ ],
+ "in Economics section, global wealth inequality visualization.": [
+  "在经济学板块中，展示了全球财富不平等情况。",
+  "経済学セクションにおいて、世界の富の不平等の可視化。",
+  "경제학 섹션에서, 글로벌 부의 불평등 시각화.",
+  "en la sección de Economía, visualización de la desigualdad de la riqueza global.",
+  "dans la section Économie, visualisation des inégalités de richesse mondiales.",
+  "im Bereich Wirtschaft: Visualisierung der globalen Vermögensungleichheit."
+ ],
+ "in Android + iOS Streaming, well maintained, has fast streams and nice UI.": [
+  "在 Android + iOS 流媒体中，维护良好，流媒体速度快且 UI 美观。",
+  "Android + iOS ストリーミングにおいて、メンテナンスが良好で、ストリームが速く、UIも美しい。",
+  "Android + iOS 스트리밍에서, 관리가 잘 되고 있으며, 스트림이 빠르고 UI가 멋집니다.",
+  "en Android + iOS Streaming, bien mantenido, tiene transmisiones rápidas y una interfaz de usuario agradable.",
+  "dans le streaming Android + iOS, bien entretenu, avec des flux rapides et une belle interface utilisateur.",
+  "im Android + iOS Streaming, gut gepflegt, mit schnellen Streams und schöner Benutzeroberfläche."
+ ],
+ "in Streaming, these all have fast streams, high-quality, and nice UIs.": [
+  "在流媒体中，这些都有快速的流媒体、高质量和美观的 UI。",
+  "ストリーミングにおいて、これらはすべてストリームが速く、高品質で、UIも優れています。",
+  "스트리밍에서, 이것들은 모두 빠른 스트림, 고품질, 그리고 멋진 UI를 가지고 있습니다.",
+  "en Streaming, todos tienen transmisiones rápidas, alta calidad y interfaces de usuario agradables.",
+  "dans le Streaming, ceux-ci ont tous des flux rapides, une haute qualité et de belles interfaces utilisateur.",
+  "im Streaming, alle haben schnelle Streams, hohe Qualität und schöne Benutzeroberflächen."
+ ],
+ "in Textures section, big library all licensed under CC0 meaning you can use them commercially.": [
+  "在纹理部分，拥有庞大的库，全部采用 CC0 许可，这意味着您可以将其用于商业用途。",
+  "テクスチャセクションでは、すべてがCC0ライセンスの下でライセンスされており、商用利用が可能です。",
+  "텍스처 섹션에서, 방대한 라이브러리가 모두 CC0 라이선스 하에 있어 상업적으로 사용할 수 있습니다.",
+  "en la sección de Texturas, gran biblioteca, todo bajo licencia CC0, lo que significa que puedes usarlos comercialmente.",
+  "dans la section Textures, une grande bibliothèque, tous sous licence CC0, ce qui signifie que vous pouvez les utiliser à des fins commerciales.",
+  "im Texturen-Bereich, große Bibliothek, alles unter CC0 lizenziert, was bedeutet, dass Sie sie kommerziell nutzen können."
+ ],
+ "in Root Managers, widely compatible and straight forward Android rooting solution, especially useful for older and less commonly supported devices.": [
+  "在 Root 管理器中，广泛兼容且直观的 Android Root 解决方案，对于较旧且支持较少的设备特别有用。",
+  "Root マネージャーにおいて、互換性が高く、分かりやすい Android ルート化ソリューションで、特に古いデバイスやサポートの少ないデバイスに有用です。",
+  "Root 매니저에서, 호환성이 넓고 직관적인 Android 루팅 솔루션으로, 특히 오래되고 지원이 적은 기기에 유용합니다.",
+  "en Root Managers, solución de root para Android ampliamente compatible y directa, especialmente útil para dispositivos más antiguos y menos compatibles.",
+  "dans les Root Managers, une solution de root Android largement compatible et simple, particulièrement utile pour les appareils plus anciens et moins pris en charge.",
+  "in Root Managers, weit verbreitete und unkomplizierte Android-Rooting-Lösung, besonders nützlich für ältere und weniger unterstützte Geräte."
+ ],
+ "in Network Security, fork of pfSense with better transparency and improved code.": [
+  "在网络安全方面，是 pfSense 的分支，具有更好的透明度和改进的代码。",
+  "ネットワークセキュリティにおいて、pfSenseのフォークで、より高い透明性と改善されたコードを備えています。",
+  "네트워크 보안에서, pfSense의 포크 버전으로 더 나은 투명성과 개선된 코드를 제공합니다.",
+  "en Seguridad de Red, un fork de pfSense con mejor transparencia y código mejorado.",
+  "dans la Sécurité Réseau, un fork de pfSense avec une meilleure transparence et un code amélioré.",
+  "in Network Security, ein Fork von pfSense mit besserer Transparenz und verbessertem Code."
+ ],
+ "in Ambient / Relaxation, open-source ambient mixer with many": [
+  "在环境 / 放松方面，具有许多功能的开源环境混音器",
+  "Ambient / Relaxationにおいて、多くの機能を持つオープンソースのアンビエントミキサー",
+  "Ambient / Relaxation에서, 많은 기능을 가진 오픈 소스 앰비언트 믹서",
+  "en Ambient / Relaxation, mezclador ambiental de código abierto con muchos",
+  "dans Ambient / Relaxation, un mixeur ambiant open-source avec beaucoup de",
+  "in Ambient / Relaxation, Open-Source-Ambient-Mixer mit vielen"
+ ],
+ "in Simulators, highly in depth and full fidelity F16 + F15 simulator with solid campaign, graphics and": [
+  "在模拟器中，具有高度深度和完整保真度的 F16 + F15 模拟器，具有扎实的战役、图形和",
+  "シミュレーターにおいて、非常に深く、完全な忠実度を持つF16 + F15シミュレーターで、堅実なキャンペーン、グラフィックス、および",
+  "시뮬레이터에서, 매우 심도 있고 완전한 충실도를 가진 F16 + F15 시뮬레이터로, 탄탄한 캠페인, 그래픽 및",
+  "en Simuladores, simulador de F16 + F15 de alta profundidad y fidelidad completa con campañas sólidas, gráficos y",
+  "dans les Simulateurs, simulateur F16 + F15 très approfondi et de haute fidélité avec des campagnes solides, des graphismes et",
+  "in Simulatoren, hochgradig tiefgehender und originalgetreuer F16 + F15 Simulator mit solider Kampagne, Grafik und"
+ ],
+ "Removed ReVanced as people have moved onto other options now.": [
+  "由于人们现在已经转向其他选择，已移除 ReVanced。",
+  "人々が他の選択肢に移行したため、ReVancedを削除しました。",
+  "사람들이 이제 다른 옵션으로 이동했기 때문에 ReVanced를 제거했습니다.",
+  "Se eliminó ReVanced ya que la gente se ha pasado a otras opciones ahora.",
+  "ReVanced a été supprimé car les gens sont passés à d'autres options désormais.",
+  "ReVanced wurde entfernt, da die Leute mittlerweile auf andere Optionen umgestiegen sind."
+ ],
+ "Removed Ova Games as they now have fake redirects on every single file link.": [
+  "已移除 Ova Games，因为它们现在的每个文件链接都有虚假重定向。",
+  "Ova Gamesを削除しました。現在、すべてのファイルリンクに偽のリダイレクトが含まれているためです。",
+  "Ova Games를 제거했습니다. 현재 모든 파일 링크에 가짜 리다이렉트가 포함되어 있기 때문입니다.",
+  "Se eliminó Ova Games ya que ahora tienen redirecciones falsas en cada enlace de archivo.",
+  "Retrait de Ova Games car ils ont désormais des redirections frauduleuses sur chaque lien de fichier.",
+  "Ova Games wurde entfernt, da sie nun bei jedem Dateilink gefälschte Weiterleitungen haben."
+ ],
+ "Removed Sober as it has many long-standing issues and isn't updated frequently.": [
+  "已移除 Sober，因为它存在许多长期问题且更新不频繁。",
+  "Soberを削除しました。長年の問題が多く、更新頻度も低いためです。",
+  "Sober를 제거했습니다. 오래된 문제들이 많고 업데이트가 빈번하지 않기 때문입니다.",
+  "Se eliminó Sober ya que tiene muchos problemas de larga data y no se actualiza con frecuencia.",
+  "Retrait de Sober car il présente de nombreux problèmes de longue date et n'est pas mis à jour fréquemment.",
+  "Sober wurde entfernt, da es viele langjährige Probleme hat und nicht häufig aktualisiert wird."
+ ],
+ "Our new space to chat in. • Oct 24": [
+  "我们的新聊天空间。 • 10月24日",
+  "私たちの新しいチャットスペース。 • 10月24日",
+  "우리의 새로운 채팅 공간. • 10월 24일",
+  "Nuestro nuevo espacio para chatear. • 24 de oct.",
+  "Notre nouvel espace de discussion. • 24 oct.",
+  "Unser neuer Chat-Bereich. • 24. Okt."
+ ],
+ "Public URL: /other/discord": [
+  "公开 URL: /other/discord",
+  "公開 URL: /other/discord",
+  "공개 URL: /other/discord",
+  "URL pública: /other/discord",
+  "URL public : /other/discord",
+  "Öffentliche URL: /other/discord"
+ ],
+ "February 2024 updates. • Feb 1": [
+  "2024年2月更新。 • 2月1日",
+  "2024年2月のアップデート。 • 2月1日",
+  "2024년 2월 업데이트. • 2월 1일",
+  "Actualizaciones de febrero de 2024. • 1 de feb.",
+  "Mises à jour de février 2024. • 1 fév.",
+  "Updates vom Februar 2024. • 1. Feb."
+ ],
+ "Our official pastebin": [
+  "我们的官方 pastebin",
+  "私たちの公式 pastebin",
+  "우리의 공식 pastebin",
+  "Nuestro pastebin oficial",
+  "Notre pastebin officiel",
+  "Unser offizielles Pastebin"
+ ],
+ "is now live! Keep in mind pastes only last for 7 days, and as of now you can't make edits, but we may add features like this in the future.": [
+  "现已上线！请记住，paste 仅保留 7 天，且目前无法进行编辑，但我们未来可能会添加此类功能。",
+  "公開されました！pasteは7日間のみ保持され、現在は編集できませんが、将来的にこのような機能を追加する可能性があります。",
+  "이제 라이브되었습니다! paste는 7일 동안만 유지되며, 현재는 편집할 수 없지만 향후 이러한 기능을 추가할 수도 있습니다.",
+  "¡ya está disponible! Ten en cuenta que los pastes solo duran 7 días y, por ahora, no puedes hacer ediciones, pero es posible que añadamos funciones como esta en el futuro.",
+  "est en ligne ! Gardez à l'esprit que les pastes ne durent que 7 jours et que, pour l'instant, vous ne pouvez pas faire de modifications, mais nous pourrions ajouter des fonctionnalités comme celle-ci à l'avenir.",
+  "ist jetzt live! Bitte beachte, dass Pastes nur 7 Tage lang gespeichert werden und du derzeit keine Bearbeitungen vornehmen kannst, aber wir werden in Zukunft möglicherweise Funktionen wie diese hinzufügen."
+ ],
+ "Ran a": [
+  "运行了",
+  "実行しました",
+  "실행함",
+  "Ejecutó un",
+  "A exécuté un",
+  "Ein ... ausgeführt"
+ ],
+ "regarding streaming sites and used the results to help us re-order the": [
+  "关于流媒体网站，并利用结果帮助我们重新排序",
+  "ストリーミングサイトに関して、その結果を利用して再注文を...",
+  "스트리밍 사이트에 관해, 그 결과를 사용하여 재정렬을...",
+  "con respecto a los sitios de streaming y utilizó los resultados para ayudarnos a reordenar los",
+  "concernant les sites de streaming et a utilisé les résultats pour nous aider à réordonner les",
+  "bezüglich Streaming-Seiten und nutzte die Ergebnisse, um uns beim Neuordnen der zu helfen"
+ ],
+ "Turned Spotify into its own section w/ subsections:": [
+  "将 Spotify 变为独立板块，并包含子板块：",
+  "Spotifyを独自のセクションにし、サブセクションを追加しました：",
+  "Spotify를 자체 섹션으로 변경하고 하위 섹션을 추가했습니다:",
+  "Convirtió Spotify en su propia sección con subsecciones:",
+  "A transformé Spotify en sa propre section avec des sous-sections :",
+  "Hat Spotify in einen eigenen Bereich mit Unterbereichen umgewandelt:"
+ ],
+ "in Audio.": [
+  "在音频中。",
+  "Audio内に。",
+  "오디오에.",
+  "en Audio.",
+  "dans Audio.",
+  "in Audio."
+ ],
+ "in Dev Tools.": [
+  "在开发者工具中。",
+  "Dev Tools内に。",
+  "Dev Tools에.",
+  "en Dev Tools.",
+  "dans Dev Tools.",
+  "in Dev Tools."
+ ],
+ "in Web Privacy.": [
+  "在网络隐私中。",
+  "Web Privacy内に。",
+  "Web Privacy에.",
+  "en Web Privacy.",
+  "dans Web Privacy.",
+  "in Web Privacy."
+ ],
+ "Re-organized": [
+  "重新整理",
+  "再編成",
+  "재구성됨",
+  "Reorganizado",
+  "Réorganisé",
+  "Neu organisiert"
+ ],
+ "added filehosts to their descriptions.": [
+  "在描述中添加了文件托管网站。",
+  "説明にファイルホストを追加しました。",
+  "설명에 파일호스트를 추가했습니다.",
+  "se agregaron filehosts a sus descripciones.",
+  "ajouté des filehosts à leurs descriptions.",
+  "Filehosts zu ihren Beschreibungen hinzugefügt."
+ ],
+ "Removed OnStream from unsafe sites. The": [
+  "从不安全网站中移除了 OnStream。该",
+  "不安全なサイトから OnStream を削除しました。その",
+  "안전하지 않은 사이트에서 OnStream을 제거했습니다. 해당",
+  "Se eliminó OnStream de los sitios inseguros. El",
+  "Retiré OnStream des sites dangereux. Le",
+  "OnStream aus den unsicheren Seiten entfernt. Der"
+ ],
+ "we had listed wasn't very solid. If someone has more proof we can reconsider, but for now we don't have reason enough to call them unsafe. Keep in mind it's not posted in the wiki, just removed from our unsafe list.": [
+  "我们列出的并不十分稳固。如果有人有更多证据，我们可以重新考虑，但目前我们没有足够的理由称其为不安全。请记住，它并没有发布在 wiki 中，只是从我们的不安全列表中移除了。",
+  "我们列出的并不十分稳固。もしもっと証拠があれば再検討できますが、現時点では不安全と呼ぶ十分な理由はありません。Wikiに掲載されているわけではなく、単に不安全リストから削除されただけであることに注意してください。",
+  "我们列出的并不十分稳固。 만약 누군가 더 많은 증표를 가지고 있다면 재고할 수 있지만, 현재로서는 그들을 안전하지 않다고 부를 충분한 이유가 없습니다. 위키에 게시된 것이 아니라, 단지 우리의 안전하지 않은 목록에서 제거된 것임을 유념하십시오.",
+  "lo que habíamos enumerado no era muy sólido. Si alguien tiene más pruebas podemos reconsiderarlo, pero por ahora no tenemos razones suficientes para llamarlos inseguros. Ten en cuenta que no está publicado en la wiki, solo se eliminó de nuestra lista de inseguros.",
+  "ce que nous avions répertorié n'était pas très solide. Si quelqu'un a plus de preuves, nous pouvons reconsidérer, mais pour l'instant, nous n'avons pas de raison suffisante pour les qualifier d'insécurisés. Gardez à l'esprit que ce n'est pas publié dans le wiki, c'est juste retiré de notre liste d'insécurisés.",
+  "was nicht sehr solide war, was wir aufgelistet hatten. Wenn jemand mehr Beweise hat, können wir es überdenken, aber im Moment haben wir keinen ausreichenden Grund, sie als unsicher zu bezeichnen. Bitte bedenken Sie, dass es nicht im Wiki steht, sondern nur von unserer Liste der unsicheren Seiten entfernt wurde."
+ ],
+ "We recently moved off Netlify, and soon after a scammer": [
+  "我们最近离开了 Netlify，不久之后一个骗子",
+  "最近 Netlify から離れましたが、そのすぐ後に詐欺師が",
+  "최근 Netlify를 떠났고, 그 직후 사기꾼이",
+  "Recientemente nos mudamos de Netlify, y poco después un estafador",
+  "Nous avons récemment quitté Netlify, et peu après un escroc",
+  "Wir sind vor Kurzem von Netlify weggezogen, und kurz darauf ein Betrüger"
+ ],
+ "If you had this page bookmarked we'd highly recommend you remove it and update to our": [
+  "如果您将此页面添加了书签，我们强烈建议您将其删除并更新到我们的",
+  "このページをブックマークしている場合は、削除して当社のに更新することを強くお勧めします",
+  "이 페이지를 북마크하셨다면 삭제하고 당사의로 업데이트할 것을 강력히 권장합니다",
+  "Si tenías esta página marcada en tus favoritos, te recomendamos encarecidamente que la elimines y te actualices a nuestra",
+  "Si vous aviez cette page en favori, nous vous recommandons vivement de la supprimer et de passer à notre",
+  "Wenn Sie diese Seite als Lesezeichen gespeichert haben, empfehlen wir Ihnen dringend, sie zu entfernen und auf unsere zu aktualisieren"
+ ],
+ "We've tried reporting it to Netlify, but so far they haven't done anything.": [
+  "我们尝试向 Netlify 报告，但到目前为止他们还没有采取任何行动。",
+  "Netlify に報告しようとしましたが、今のところ何も行われていません。",
+  "Netlify에 보고하려고 노력했지만, 지금까지 그들은 아무 조치도 취하지 않았습니다.",
+  "Hemos intentado informarlo a Netlify, pero hasta ahora no han hecho nada.",
+  "Nous avons essayé de le signaler à Netlify, mais jusqu'à présent ils n'ont rien fait.",
+  "Wir haben versucht, es an Netlify zu melden, aber bisher haben sie nichts unternommen."
+ ],
+ "Grammar issues have been fixed": [
+  "语法问题已修复",
+  "文法上の問題が修正されました",
+  "문법 문제가 수정되었습니다",
+  "Se han corregido los errores gramaticales",
+  "Les problèmes de grammaire ont été corrigés",
+  "Grammatikfehler wurden behoben"
+ ],
+ "Remember that anyone can send": [
+  "请记住，任何人都可以发送",
+  "誰でも送信できることを忘れないでください",
+  "누구나 보낼 수 있다는 것을 기억하세요",
+  "Recuerda que cualquiera puede enviar",
+  "N'oubliez pas que n'importe qui peut envoyer",
+  "Denken Sie daran, dass jeder senden kann"
+ ],
+ "to our GitHub, so don't be afraid to help us fix things like this.": [
+  "到我们的 GitHub，所以不要害怕帮助我们修复此类问题。",
+  "私たちの GitHub に送れるので、このような問題の修正を遠慮なく手伝ってください。",
+  "저희 GitHub로 보낼 수 있으니, 이런 문제를 해결하는 것을 두려워하지 마세요.",
+  "a nuestro GitHub, así que no temas ayudarnos a solucionar cosas como esta.",
+  "à notre GitHub, alors n'ayez pas peur de nous aider à corriger des choses comme celle-ci.",
+  "an unser GitHub, also haben Sie keine Angst, uns bei der Behebung solcher Dinge zu helfen."
+ ],
+ "Added a mirror of our site to": [
+  "添加了我们网站的一个镜像到",
+  "サイトのミラーを次に追加しました",
+  "사이트의 미러를 다음으로 추가했습니다",
+  "Se añadió un espejo de nuestro sitio a",
+  "Ajout d'un miroir de notre site à",
+  "Ein Spiegelbild unserer Website zu ... hinzugefügt"
+ ],
+ "Starred updated guides for both": [
+  "为两者收藏了更新后的指南",
+  "両方の更新されたガイドをスター付きにしました",
+  "양쪽 모두 업데이트된 가이드를 즐겨찾기함",
+  "Marcado como favoritos las guías actualizadas para ambos",
+  "Guides mis à jour mis en favoris pour les deux",
+  "Markierte aktualisierte Anleitungen für beide"
+ ],
+ "in File Hosts. No upload limit, files last forever.": [
+  "在 File Hosts 中。无上传限制，文件永久保存。",
+  "File Hosts 内。アップロード制限なし、ファイルは永久に保持されます。",
+  "File Hosts에 있음. 업로드 제한 없음, 파일은 영구적으로 유지됨.",
+  "en File Hosts. Sin límite de subida, los archivos duran para siempre.",
+  "dans File Hosts. Pas de limite de téléchargement, les fichiers durent éternellement.",
+  "in File Hosts. Kein Upload-Limit, Dateien bleiben ewig erhalten."
+ ],
+ "in URL Tools. Privacy-focused temp link shortener/pastebin, made by one of our Discord mods.": [
+  "在 URL Tools 中。注重隐私的临时链接缩短器/粘贴板，由我们的 Discord 版主之一制作。",
+  "URL Tools 内。プライバシー重視の一時的なリンク短縮/ペーストビン、当社のDiscordモデレーターの一人が作成。",
+  "URL Tools에 있음. 개인정보 보호 중심의 임시 링크 단축기/pastebin, 당사 Discord 모더레이터 중 한 명이 제작함.",
+  "en URL Tools. Acortador de enlaces/pastebin temporal centrado en la privacidad, creado por uno de nuestros moderadores de Discord.",
+  "dans URL Tools. Raccourcisseur de liens/pastebin temporaire axé sur la confidentialité, créé par l'un de nos modérateurs Discord.",
+  "in URL Tools. Datenschutzorientierter temporärer Link-Shortener/Pastebin, erstellt von einem unserer Discord-Moderatoren."
+ ],
+ "in Game Repacks + ROMs. Trusted repacker who's been around for years.": [
+  "在 Game Repacks + ROMs 中。多年经验的值得信赖的重打包者。",
+  "Game Repacks + ROMs 内。長年活動している信頼できるリパッカー。",
+  "Game Repacks + ROMs에 있음. 수년간 활동해 온 신뢰할 수 있는 리패커.",
+  "en Game Repacks + ROMs. Repacker de confianza que lleva años en esto.",
+  "dans Game Repacks + ROMs. Repackeur de confiance qui est là depuis des années.",
+  "in Game Repacks + ROMs. Vertrauenswürdiger Repacker, der seit Jahren dabei ist."
+ ],
+ "in Streaming Sites. Nice UI, fast 1080p, lots of hosts.": [
+  "在 Streaming Sites 中。界面精美，1080p 播放流畅，托管站点丰富。",
+  "Streaming Sites 内。優れたUI、高速1080p、多数のホスト。",
+  "Streaming Sites에 있음. 멋진 UI, 빠른 1080p, 많은 호스트.",
+  "en Streaming Sites. Interfaz agradable, 1080p rápido, muchos hosts.",
+  "dans Streaming Sites. Belle interface, 1080p rapide, beaucoup d'hébergeurs.",
+  "in Streaming Sites. Schönes UI, schnelles 1080p, viele Hosts."
+ ],
+ "in Video Download. Fast, single-click, 1080p downloads.": [
+  "在 Video Download 中。快速，一键式，1080p 下载。",
+  "Video Download 内。高速、ワンクリック、1080pダウンロード。",
+  "Video Download에 있음. 빠름, 원클릭, 1080p 다운로드.",
+  "en Video Download. Descargas rápidas, de un solo clic, en 1080p.",
+  "dans Video Download. Téléchargements rapides, en un clic, en 1080p.",
+  "in Video Download. Schnell, Ein-Klick, 1080p-Downloads."
+ ],
+ "in Anime DDL. Archive of nyaa.si with fast downloads.": [
+  "在 Anime DDL 中。包含 nyaa.si 的存档，下载速度快。",
+  "Anime DDL 内。nyaa.si のアーカイブ、高速ダウンロード。",
+  "Anime DDL에 있음. 빠른 다운로드가 가능한 nyaa.si 아카이브.",
+  "en Anime DDL. Archivo de nyaa.si con descargas rápidas.",
+  "dans Anime DDL. Archive de nyaa.si avec des téléchargements rapides.",
+  "in Anime DDL. Archiv von nyaa.si mit schnellen Downloads."
+ ],
+ "in Fediverse Tools. The best piracy-focused instance on Lemmy.": [
+  "在 Fediverse Tools 中。Lemmy 上最好的专注于盗版内容的实例。",
+  "Fediverse Tools 内。Lemmy 上で最高の海賊版フォーカス・インスタンス。",
+  "Fediverse Tools에 있음. Lemmy에서 가장 뛰어난 불법 복제 중심 인스턴스.",
+  "en Fediverse Tools. La mejor instancia centrada en la piratería en Lemmy.",
+  "dans Fediverse Tools. La meilleure instance axée sur le piratage sur Lemmy.",
+  "in Fediverse Tools. Die beste Piraterie-fokussierte Instanz auf Lemmy."
  ]
 }
