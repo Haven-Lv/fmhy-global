@@ -47,7 +47,10 @@ def do(batch, attempt=0):
             allow_redirects=False,
         )
         r.raise_for_status()
-        answer = r.json()["choices"][0]["message"]["content"]
+        choice = r.json()["choices"][0]
+        answer = choice["message"]["content"]
+        if choice.get("finish_reason") == "length":
+            answer = "\n".join(answer.splitlines()[:-1])
         found = {}
         for line in answer.splitlines():
             fields = line.strip().split("\t")
@@ -70,12 +73,13 @@ def do(batch, attempt=0):
         print(type(e).__name__, flush=True)
         time.sleep(5 * (attempt + 1))
     if batch and attempt < 2:
-        do(batch, attempt + 1)
+        for start in range(0, len(batch), 10):
+            do(batch[start : start + 10], attempt + 1)
 
 
 todo = [x for x in items if x not in db]
-with cf.ThreadPoolExecutor(6) as pool:
-    list(pool.map(do, [todo[i : i + 65] for i in range(0, len(todo), 65)]))
+with cf.ThreadPoolExecutor(4) as pool:
+    list(pool.map(do, [todo[i : i + 24] for i in range(0, len(todo), 24)]))
 
 if set(todo) - set(db):
     raise SystemExit("Partial translation cache. Rerun to resume.")

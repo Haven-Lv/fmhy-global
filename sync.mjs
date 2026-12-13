@@ -63,9 +63,14 @@ export async function tick(time, { DATA, AI, ORIGIN }) {
     if (!/^[0-9a-f]{40}$/.test(rev)) throw Error("Invalid revision");
     await DATA.put("head-" + day, rev, { expirationTtl: 172800 });
   }
-  let page =
-    (await DATA.get("page-" + key, "json")) ||
-    (await (await get(ORIGIN + "/data/" + key + ".json")).json());
+  let page = await DATA.get("page-" + key, "json");
+  if (!page) {
+    page = await (await get(ORIGIN + "/data/" + key + ".json")).json();
+    // Never use the daily budget for unfinished local seed work.
+    if (words(key, page.rows).some((w) => !Object.hasOwn(page.dict, w)))
+      return "waiting for seed";
+  }
+  if (page.rev === rev && !page.partial) return "current";
   let changed = page.rev !== rev;
   if (changed) {
     const rows = parse(
@@ -83,7 +88,7 @@ export async function tick(time, { DATA, AI, ORIGIN }) {
     if (rows.length < page.rows.length * 0.75)
       throw Error("Unexpected removal");
     if (JSON.stringify(rows) === JSON.stringify(page.rows)) {
-      if (!page.partial) return;
+      if (!page.partial) return "unchanged";
       changed = false;
     }
     page = { rev, rows, dict: page.dict, failures: page.failures || 0 };
@@ -106,7 +111,7 @@ export async function tick(time, { DATA, AI, ORIGIN }) {
       page.failures = (page.failures || 0) + 1;
       await DATA.put("page-" + key, JSON.stringify(page));
       console.error(key, "AI batch deferred");
-      return;
+      return "deferred";
     }
   }
   if (changed || todo.length) {
@@ -123,6 +128,14 @@ export async function tick(time, { DATA, AI, ORIGIN }) {
 export default {
   async scheduled(event, env) {
     event.noRetry();
-    await tick(event.scheduledTime, env);
+    const status = await tick(event.scheduledTime, env);
+    await env.DATA.put(
+      "last-check",
+      JSON.stringify({
+        at: new Date(event.scheduledTime),
+        status: status || "processed",
+      }),
+      { expirationTtl: 172800 },
+    );
   },
 };
