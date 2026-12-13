@@ -68,3 +68,8 @@ if (!readFileSync(layout, "utf8").includes(".fmhy-language{"))
 `,
     { flag: "a" },
   );
+// The upstream Markdown transformer matches LF-delimited blocks. Normalize
+// Windows checkouts before it runs, leaving the upstream files intact.
+patch(".vitepress/transformer.ts", [
+  ["let _text = text\n", "let _text = text.replace(/\\r\\n/g, '\\n')\n"],
+]);

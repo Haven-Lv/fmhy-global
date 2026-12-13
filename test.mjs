@@ -105,6 +105,10 @@ test(
     assert(home.includes('href="https://github.com/Haven-Lv/fmhy-global"'));
     for (const page of ["index", "beginners-guide", ...Object.keys(cats)]) {
       const source = html(page);
+      assert(
+        !source.includes("◄◄ Back to Wiki Index"),
+        page + " contains a Reddit-only header",
+      );
       assert.equal(source.split('id="fmhy-language"').length, 2, page);
       assert(source.includes('src="/language.js"'));
       if (page !== "index")
