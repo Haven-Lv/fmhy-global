@@ -125710,5 +125710,325 @@
   "Se le quitó la estrella a Claude ya que el nivel gratuito es demasiado limitado ahora.",
   "Retrait de l'étoile pour Claude car le niveau gratuit est trop limité désormais.",
   "Claude wurde entsternen, da die kostenlose Version jetzt zu eingeschränkt ist."
+ ],
+ "Unstarred ClearURLs as it's mostly redundant with adblockers like uBO.": [
+  "未加星标 ClearURLs，因为它与 uBO 等广告拦截器大多功能重复。",
+  "Unstarred ClearURLs as it's mostly redundant with adblockers like uBO.",
+  "Unstarred ClearURLs because it's mostly redundant with adblockers like uBO.",
+  "No se marcaron con estrella ClearURLs ya que es mayormente redundante con bloqueadores de anuncios como uBO.",
+  "ClearURLs n'a pas été marqué d'une étoile car il est largement redondant avec des bloqueurs de publicités comme uBO.",
+  "ClearURLs wurde nicht markiert, da es weitgehend redundant mit Adblockern wie uBO ist."
+ ],
+ "December 2025 updates • Dec 1": [
+  "2025年12月更新 • 12月1日",
+  "December 2025 updates • Dec 1",
+  "2025年12月更新 • 12月1日",
+  "Actualizaciones de diciembre de 2025 • 1 de diciembre",
+  "Mises à jour de décembre 2025 • 1 déc.",
+  "Updates Dezember 2025 • 1. Dez."
+ ],
+ "Added new section for": [
+  "添加了新章节用于",
+  "Added new section for",
+  "新しいセクションを追加しました：",
+  "새로운 섹션을 추가했습니다:",
+  "Se ha añadido una nueva sección para",
+  "Nouvelle section ajoutée pour"
+ ],
+ "starred Kaggle Benchmarks, removed ones with dated testing, and added a subsection for": [
+  "加星标 Kaggle Benchmarks，移除了测试过时的项目，并添加了子章节用于",
+  "starred Kaggle Benchmarks, removed ones with dated testing, and added a subsection for",
+  "Kaggle Benchmarks に星を付け、テストが古いものを削除し、〜用のサブセクションを追加しました。",
+  "starred Kaggle Benchmarks, 테스트가 오래된 항목은 제거하고, ~를 위한 하위 섹션을 추가했습니다.",
+  "se marcaron con estrella Kaggle Benchmarks, se eliminaron los que tenían pruebas desactualizadas y se añadió una subsección para",
+  "Kaggle Benchmarks mit Stern markiert, veraltete Tests entfernt und einen Unterabschnitt für hinzugefügt"
+ ],
+ "Re-ordered and cleaned up ugly formatting in": [
+  "重新排序并清理了凌乱的格式",
+  "Re-ordered and cleaned up ugly formatting in",
+  "〜の乱れたフォーマットを整理し、並べ替えました。",
+  "Reordenado y limpiado el formato desordenado en",
+  "Réorganisé et nettoyé le formatage peu esthétique dans",
+  "Neu geordnet und unschöne Formatierungen in bereinigt"
+ ],
+ "out of storage into their own sections.": [
+  "存储空间不足的内容已移至各自的章节。",
+  "out of storage into their own sections.",
+  "ストレージ不足のものをそれぞれのセクションに移動しました。",
+  "저장 공간 부족 항목을 각각의 섹션으로 이동했습니다.",
+  "fuera de almacenamiento en sus propias secciones.",
+  "aus dem Speicher in eigene Abschnitte verschoben."
+ ],
+ "Brought back the": [
+  "恢复了",
+  "Brought back the",
+  "〜を復活させました。",
+  "〜를 다시 가져왔습니다.",
+  "Se ha recuperado el/la",
+  "Wieder eingeführt wurde der/die"
+ ],
+ "for FMHY SafeGuard.": [
+  "用于 FMHY SafeGuard。",
+  "for FMHY SafeGuard.",
+  "FMHY SafeGuard 用。",
+  "FMHY SafeGuard용.",
+  "para FMHY SafeGuard.",
+  "für FMHY SafeGuard."
+ ],
+ "in Anime Streaming. Feature-rich, solid sources, big library, nice UI, and has forums.": [
+  "在动漫流媒体领域。功能丰富，资源稳定，库容量大，UI美观，并且设有论坛。",
+  "アニメストリーミングにおいて。機能が豊富で、ソースが安定しており、ライブラリが大きく、UIが良く、フォーラムもあります。",
+  "在动漫流媒体领域。功能丰富，资源稳定，库容量大，UI美观，并且设有论坛。",
+  "en streaming de anime. Rico en funciones, fuentes sólidas, gran biblioteca, interfaz de usuario agradable y tiene foros.",
+  "dans le streaming d'anime. Riche en fonctionnalités, sources solides, grande bibliothèque, belle interface utilisateur et dispose de forums.",
+  "im Anime-Streaming. Funktionsreich, solide Quellen, große Bibliothek, schönes UI und hat Foren."
+ ],
+ "in Image Gen. Gives 200 daily, has good editing, and seems to be the best way to use GPT Image 1 as of now.": [
+  "在图像生成领域。每天提供200次，具有良好的编辑功能，目前似乎是使用 GPT Image 1 的最佳方式。",
+  "画像生成において。毎日200回提供され、優れた編集機能があり、現時点では GPT Image 1 を使用する最良の方法であるようです。",
+  "이미지 생성 분야에서. 매일 200회를 제공하며, 편집 기능이 좋고, 현재 GPT Image 1을 사용하는 가장 좋은 방법인 것 같습니다.",
+  "en generación de imágenes. Ofrece 200 diarios, tiene buena edición y parece ser la mejor forma de usar GPT Image 1 hasta ahora.",
+  "dans la génération d'images. Offre 200 par jour, possède un bon éditeur et semble être la meilleure façon d'utiliser GPT Image 1 à l'heure actuelle.",
+  "in der Bildgenerierung. Bietet 200 täglich, hat gute Bearbeitungsmöglichkeiten und scheint derzeit der beste Weg zu sein, GPT Image 1 zu nutzen."
+ ],
+ "in Android TV. Ad-free YouTube app, updated often, has SponsorBlock support, and uses the official YouTube UI.": [
+  "在 Android TV 领域。无广告的 YouTube 应用，更新频繁，支持 SponsorBlock，并使用官方 YouTube UI。",
+  "Android TVにおいて。広告なしのYouTubeアプリ、頻繁に更新され、SponsorBlockをサポートしており、公式のYouTube UIを使用しています。",
+  "Android TV 분야에서. 광고 없는 YouTube 앱, 자주 업데이트되며, SponsorBlock를 지원하고, 공식 YouTube UI를 사용합니다.",
+  "en Android TV. Aplicación de YouTube sin anuncios, se actualiza con frecuencia, tiene soporte para SponsorBlock y utiliza la interfaz oficial de YouTube.",
+  "sur Android TV. Application YouTube sans publicité, mise à jour souvent, prend en charge SponsorBlock et utilise l'interface utilisateur officielle de YouTube.",
+  "auf Android TV. Werbefreie YouTube-App, wird oft aktualisiert, unterstützt SponsorBlock und verwendet das offizielle YouTube-UI."
+ ],
+ "in Live Sports. Solid sources, nice UI, and lots of events.": [
+  "在体育直播领域。资源稳定，UI美观，且赛事众多。",
+  "ライブスポーツにおいて。ソースが安定しており、UIが良く、多くのイベントがあります。",
+  "라이브 스포츠 분야에서. 안정적인 소스, 멋진 UI, 그리고 많은 이벤트.",
+  "en deportes en vivo. Fuentes sólidas, interfaz de usuario agradable y muchos eventos.",
+  "dans le sport en direct. Sources solides, belle interface utilisateur et beaucoup d'événements.",
+  "im Live-Sport. Solide Quellen, schönes UI und viele Events."
+ ],
+ "in Live Streaming Tools.": [
+  "在直播工具领域。",
+  "ライブストリーミングツールにおいて。",
+  "라이브 스트리밍 도구 분야에서.",
+  "en herramientas de transmisión en vivo.",
+  "dans les outils de streaming en direct.",
+  "in Live-Streaming-Tools."
+ ],
+ "live stream manager, compatible w/ OBS, Streamlabs, etc.": [
+  "直播管理器，兼容 OBS、Streamlabs 等。",
+  "ライブストリームマネージャー、OBS、Streamlabs などと互換性があります。",
+  "라이브 스트림 매니저, OBS, Streamlabs 등과 호환됩니다.",
+  "gestor de transmisión en vivo, compatible con OBS, Streamlabs, etc.",
+  "gestionnaire de streaming en direct, compatible avec OBS, Streamlabs, etc.",
+  "Live-Stream-Manager, kompatibel mit OBS, Streamlabs, etc."
+ ],
+ "in Roblox Tools. Improves the Roblox website and adds nearly 200 extra features.": [
+  "在 Roblox 工具领域。改进了 Roblox 网站并增加了近 200 项额外功能。",
+  "Robloxツールにおいて。Robloxのウェブサイトを改善し、200近い追加機能を追加します。",
+  "Roblox 도구 분야에서. Roblox 웹사이트를 개선하고 거의 200개의 추가 기능을 추가합니다.",
+  "en herramientas de Roblox. Mejora el sitio web de Roblox y añade casi 200 funciones adicionales.",
+  "dans les outils Roblox. Améliore le site web Roblox et ajoute près de 200 fonctionnalités supplémentaires.",
+  "in Roblox-Tools. Verbessert die Roblox-Website und fügt fast 200 zusätzliche Funktionen hinzu."
+ ],
+ "in Android Audiobook Players. Open-source, multi-format, has cover fetch, and a nice minimal design.": [
+  "在 Android 有声读物播放器领域。开源，支持多种格式，具有封面获取功能，设计简约美观。",
+  "Androidオーディオブックプレーヤーにおいて。オープンソース、マルチフォーマット、カバー取得機能があり、ミニマルで美しいデザインです。",
+  "Android 오디오북 플레이어 분야에서. 오픈 소스, 멀티 포맷, 커버 가져오기 기능이 있으며, 깔끔하고 미니멀한 디자인을 갖추고 있습니다.",
+  "en reproductores de audiolibros para Android. Código abierto, multi-formato, tiene obtención de portadas y un diseño minimalista agradable.",
+  "dans les lecteurs de livres audio Android. Open-source, multi-format, dispose de la récupération de couvertures et d'un design minimaliste agréable.",
+  "in Android-Hörbuch-Playern. Open-Source, Multi-Format, verfügt über Cover-Abruf und ein schönes, minimalistisches Design."
+ ],
+ "in Mobile Productivity. Open-source, has sticky notifications, and better limits than most free options.": [
+  "在移动生产力中。开源，具有粘性通知，并且比大多数免费选项有更好的限制。",
+  "モバイル生産性において。オープンソースで、スティッキー通知があり、ほとんどの無料オプションよりも優れた制限を備えています。",
+  "모바일 생산성에서. 오픈 소스이며, 스티키 알림 기능이 있고, 대부분의 무료 옵션보다 더 나은 제한을 제공합니다.",
+  "en Productividad Móvil. De código abierto, tiene notificaciones persistentes y mejores límites que la mayoría de las opciones gratuitas.",
+  "dans la Productivité Mobile. Open-source, possède des notifications persistantes et de meilleures limites que la plupart des options gratuites.",
+  "in Mobile Productivity. Open-source, hat Sticky-Benachrichtigungen und bessere Limits als die meisten kostenlosen Optionen."
+ ],
+ "in ROM Sites as it's made a comeback. Note that RetroGamingTalk accounts will work on CDRomance.": [
+  "在 ROM 站点中，因为它重新回归了。请注意，RetroGamingTalk 账号可以在 CDRomance 上使用。",
+  "ROMサイトにおいて、復活したため。RetroGamingTalkのアカウントはCDRomanceでも利用可能です。",
+  "ROM 사이트에서 다시 돌아왔기 때문입니다. RetroGamingTalk 계정은 CDRomance에서도 작동한다는 점에 유의하세요.",
+  "en Sitios de ROM ya que ha regresado. Ten en cuenta que las cuentas de RetroGamingTalk funcionarán en CDRomance.",
+  "sur les sites de ROM car il est revenu. Notez que les comptes RetroGamingTalk fonctionneront sur CDRomance.",
+  "auf ROM-Seiten, da es ein Comeback gefeiert hat. Beachte, dass RetroGamingTalk-Konten auf CDRomance funktionieren werden."
+ ],
+ "Removed Anadius as they've": [
+  "已移除 Anadius，因为他们已经",
+  "Anadiusを削除しました。理由は、彼らが",
+  "Anadius를 제거했습니다. 그들이",
+  "Se eliminó Anadius porque han",
+  "Anadius a été supprimé car ils ont",
+  "Anadius wurde entfernt, da sie"
+ ],
+ "It may be re-added in the future if someone new steps up to maintain it.": [
+  "如果将来有人站出来维护它，它可能会被重新添加。",
+  "将来、新しい誰かがメンテナンスを引き受ければ、再び追加される可能性があります。",
+  "새로운 누군가가 유지 관리를 맡게 된다면 향후에 다시 추가될 수 있습니다.",
+  "Podría volver a añadirse en el futuro si alguien nuevo se ofrece a mantenerlo.",
+  "Il pourrait être réajouté à l'avenir si quelqu'un d'autre accepte de le maintenir.",
+  "Es könnte in Zukunft wieder hinzugefügt werden, wenn sich jemand Neues bereit erklärt, es zu warten."
+ ],
+ "Removed ContextSearch as it's been removed by Firefox. It seems to be causing issues, and in some cases flooding sites with requests. We're unsure if it's purposefully malicious or a mistake by its developer, but regardless, it's recommended to remove it and try other options like": [
+  "已移除 ContextSearch，因为它已被 Firefox 移除。它似乎正在引起问题，并且在某些情况下会向网站发送大量请求。我们不确定这是蓄意恶意行为还是开发者的失误，但无论如何，建议将其移除并尝试其他选项，例如",
+  "ContextSearchを削除しました。Firefoxによって削除されたためです。問題を引き起こしているようで、場合によってはサイトに大量のリクエストを送信しているようです。意図的な悪意によるものか、開発者のミスによるものかは不明ですが、いずれにせよ、削除して他のオプション（以下のようなもの）を試すことをお勧めします。",
+  "ContextSearch를 제거했습니다. Firefox에서 삭제되었기 때문입니다. 문제를 일으키는 것으로 보이며, 어떤 경우에는 사이트에 요청을 과도하게 보냅니다. 의도적인 악성 행위인지 개발자의 실수인지 확실하지 않지만, 어쨌든 이를 제거하고 다음과 같은 다른 옵션을 시도하는 것이 권장됩니다.",
+  "Se eliminó ContextSearch ya que ha sido eliminado por Firefox. Parece estar causando problemas y, en algunos casos, inundando los sitios con solicitudes. No estamos seguros de si es malicioso a propósito o un error de su desarrollador, pero de todos modos, se recomienda eliminarlo y probar otras opciones como",
+  "ContextSearch a été supprimé car il a été retiré par Firefox. Il semble causer des problèmes et, dans certains cas, inonder les sites de requêtes. Nous ne sommes pas sûrs s'il est intentionnellement malveillant ou s'il s'agit d'une erreur de son développeur, mais quoi qu'il en soit, il est recommandé de le supprimer et d'essayer d'autres options comme",
+  "ContextSearch wurde entfernt, da es von Firefox entfernt wurde. Es scheint Probleme zu verursachen und in einigen Fällen Websites mit Anfragen zu überfluten. Wir sind uns nicht sicher, ob es absichtlich bösartig ist oder ein Fehler des Entwicklers, aber ungeachtet dessen wird empfohlen, es zu entfernen und andere Optionen wie zu versuchen"
+ ],
+ "Unstarred": [
+  "取消星标",
+  "スターを外しました",
+  "별표 해제",
+  "Desmarcar estrella",
+  "Retirer l'étoile",
+  "Stern entfernt"
+ ],
+ "in File Managers. There was a lot of hype for this originally, but people have started to come forward saying it's too laggy / slow to be useful.": [
+  "在文件管理器中。最初对此有很多炒作，但人们开始反映它太卡顿/太慢，无法使用。",
+  "ファイルマネージャーにおいて。当初は大きな期待が寄せられていましたが、使い物にならないほど動作が重い/遅いという声が上がり始めています。",
+  "파일 관리자에서. 원래 많은 기대를 모았으나, 사람들이 너무 느리고 버벅거려서 쓸 수 없다고 말하기 시작했습니다.",
+  "en Administradores de archivos. Hubo mucha expectación por esto originalmente, pero la gente ha empezado a decir que es demasiado lento para ser útil.",
+  "dans les Gestionnaires de fichiers. Il y avait beaucoup d'engouement pour cela au départ, mais les gens ont commencé à dire que c'est trop lent pour être utile.",
+  "in Dateimanagern. Ursprünglich gab es viel Hype darum, aber die Leute haben angefangen zu sagen, dass es zu laggy/langsam ist, um nützlich zu sein."
+ ],
+ "Unstarred Grok, Qwen, Mage, and Flux.1 Schnell in": [
+  "在...中取消星标了 Grok, Qwen, Mage, 和 Flux.1 Schnell",
+  "Grok, Qwen, Mage, および Flux.1 Schnell のスターを外しました（in ... 内）",
+  "Grok, Qwen, Mage, 및 Flux.1 Schnell의 별표를 해제했습니다 (in ... 에서)",
+  "Se desmarcaron las estrellas de Grok, Qwen, Mage y Flux.1 Schnell en",
+  "Retrait des étoiles de Grok, Qwen, Mage et Flux.1 Schnell dans",
+  "Grok, Qwen, Mage und Flux.1 Schnell in entsternet"
+ ],
+ "These were considered good in the past, but there are much better, less-dated free options at this point.": [
+  "过去这些被认为是很好的，但目前已经有了更好、更不落伍的免费选择。",
+  "過去これらは良いとされていましたが、現時点ではもっと良く、古臭くない無料の選択肢がたくさんあります。",
+  "과거에는 이것들이 좋다고 여겨졌으나, 현재는 훨씬 더 좋고 시대에 뒤떨어지지 않은 무료 옵션들이 많습니다.",
+  "Antes se consideraban buenos, pero en este momento hay opciones gratuitas mucho mejores y menos anticuadas.",
+  "Ils étaient considérés comme bons par le passé, mais il existe désormais de meilleures options gratuites et moins datées.",
+  "Früher galten sie als gut, aber mittlerweile gibt es viel bessere, weniger veraltete kostenlose Optionen."
+ ],
+ "December 2026 updates • Dec 1": [
+  "2026年12月更新 • 12月1日",
+  "2026年12月アップデート • 12月1日",
+  "2026년 12월 업데이트 • 12월 1일",
+  "Actualizaciones de diciembre de 2026 • 1 de dic",
+  "Mises à jour de décembre 2026 • 1 déc.",
+  "Updates im Dezember 2026 • 1. Dez."
+ ],
+ "Many people have told us they felt the \"Movie / TV / Anime\" tags in streaming were pointless, as most sites we list have all 3, so instead we've decided to switch to the following": [
+  "许多人告诉我们，他们觉得流媒体中的“电影 / 电视 / 动漫”标签毫无意义，因为我们列出的绝大多数网站都同时拥有这三种标签，因此我们决定切换到以下内容",
+  "多くの人から、ストリーミングの「映画 / TV / アニメ」タグは、リストにあるほとんどのサイトがその3つすべてを備えているため、無意味だと感じると言われてきました。そのため、以下のものに切り替えることにしました。",
+  "많은 사람들이 스트리밍의 \"영화 / TV / 애니메이션\" 태그가 무의미하다고 말해왔습니다. 우리가 나열한 대부분의 사이트가 이 3가지를 모두 가지고 있기 때문입니다. 그래서 다음과 같이 변경하기로 결정했습니다.",
+  "Muchas personas nos han dicho que sentían que las etiquetas \"Película / TV / Anime\" en el streaming no tenían sentido, ya que la mayoría de los sitios que enumeramos tienen las tres, por lo que hemos decidido cambiar a lo siguiente",
+  "Beaucoup de gens nous ont dit que les étiquettes « Film / TV / Anime » dans le streaming étaient inutiles, car la plupart des sites que nous répertorions possèdent les trois, nous avons donc décidé de passer aux éléments suivants",
+  "Viele Leute haben uns gesagt, dass sie die Tags „Film / TV / Anime“ beim Streaming für sinnlos hielten, da die meisten von uns aufgelisteten Seiten alle drei enthalten, daher haben wir beschlossen, auf Folgendes umzustellen"
+ ],
+ "to try to make them a bit more useful:": [
+  "为了让它们更有用一点：",
+  "少しでも役に立つように：",
+  "조금 더 유용하게 만들기 위해:",
+  "para intentar hacerlos un poco más útiles:",
+  "pour essayer de les rendre un peu plus utiles :",
+  "um sie etwas nützlicher zu machen:"
+ ],
+ "Highest Quality, Dual Audio Support, External Sub Support, and Ad-Statuses": [
+  "最高质量、双语音频支持、外挂字幕支持以及广告状态",
+  "最高画質、デュアルオーディオ対応、外部字幕対応、および広告ステータス",
+  "최고 화질, 이중 오디오 지원, 외부 자막 지원 및 광고 상태",
+  "Máxima calidad, soporte de audio dual, soporte de subtítulos externos y estados de anuncios",
+  "Qualité maximale, prise en charge du double audio, prise en charge des sous-titres externes et statuts des publicités",
+  "Höchste Qualität, Dual-Audio-Unterstützung, externe Untertitel-Unterstützung und Anzeigenstatus"
+ ],
+ "TY to @Molham for tagging + everyone who helped come up with tag ideas.": [
+  "感谢 @Molham 进行标记 + 感谢所有帮助构思标签想法的人。",
+  "タグ付けをしてくれた @Molham と、タグのアイデア出しに協力してくれた皆さんに感謝します。",
+  "태그를 달아준 @Molham과 태그 아이디어를 내는 데 도움을 준 모든 분들께 감사드립니다.",
+  "GRACIAS a @Molham por el etiquetado + a todos los que ayudaron a proponer ideas de etiquetas.",
+  "MERCI à @Molham pour le marquage + à tous ceux qui ont aidé à trouver des idées de tags :",
+  "DANKE an @Molham für das Tagging + an alle, die geholfen haben, Tag-Ideen zu entwickeln."
+ ],
+ "You can now search using natural English phrases without needing specific keywords. For example, you could search \"where do I find browser extensions?\" and it will suggest all relevant sections. To enable it, simply click the search mode button until you see": [
+  "您现在可以使用自然英语短语进行搜索，而无需使用特定的关键词。例如，您可以搜索 \"where do I find browser extensions?\"（我在哪里可以找到浏览器扩展程序？），它将建议所有相关的部分。要启用它，只需点击搜索模式按钮，直到您看到",
+  "自然な英語のフレーズを使用して、特定のキーワードを必要とせずに検索できるようになりました。例えば、「where do I find browser extensions?（ブラウザの拡張機能はどこで見つかりますか？）」と検索すると、関連するすべてのセクションが提案されます。有効にするには、次が表示されるまで検索モードボタンをクリックしてください。",
+  "이제 특정 키워드 없이 자연스러운 영어 문구를 사용하여 검색할 수 있습니다. 예를 들어, \"where do I find browser extensions?\"라고 검색하면 모든 관련 섹션을 제안합니다. 이를 활성화하려면 다음 내용이 보일 때까지 검색 모드 버튼을 클릭하기만 하면 됩니다.",
+  "Ahora puedes buscar usando frases naturales en inglés sin necesidad de palabras clave específicas. Por ejemplo, podrías buscar \"where do I find browser extensions?\" y te sugerirá todas las secciones relevantes. Para activarlo, simplemente haz clic en el botón de modo de búsqueda hasta que veas",
+  "Vous pouvez désormais effectuer des recherches en utilisant des phrases naturelles en anglais sans avoir besoin de mots-clés spécifiques. Par exemple, vous pourriez rechercher « where do I find browser extensions? » et il suggérera toutes les sections pertinentes. Pour l'activer, cliquez simplement sur le bouton du mode de recherche jusqu'à ce que vous voyiez",
+  "Sie können jetzt mit natürlichen englischen Phrasen suchen, ohne spezifische Schlüsselwörter zu benötigen. Sie könnten zum Beispiel nach „where do I find browser extensions?“ suchen, und es werden alle relevanten Abschnitte vorgeschlagen. Um dies zu aktivieren, klicken Sie einfach auf die Suchmodus-Schaltfläche, bis Sie sehen"
+ ],
+ "TY to @Zenith for implementing this.": [
+  "感谢 @Zenith 实现此功能。",
+  "これを実装してくれた @Zenith に感謝します。",
+  "@Zenith 님의 구현에 감사드립니다.",
+  "GRACIAS a @Zenith por implementarlo.",
+  "MERCI à @Zenith pour l'implémentation.",
+  "DANKE an @Zenith für die Implementierung."
+ ],
+ "in Chat Tools, discord alt with very solid development and nearly all the features people have been asking for.": [
+  "在聊天工具中，discord alt 具有非常扎实の開発，几乎包含了人们一直要求的所有功能。",
+  "チャットツールにおいて、discord alt は非常に堅実な開発が行われており、人々が求めていたほぼすべての機能を備えています。",
+  "채팅 도구에서, discord alt는 매우 탄탄한 개발 상태를 보이며 사람들이 요구해 온 거의 모든 기능을 갖추고 있습니다.",
+  "en Chat Tools, discord alt con un desarrollo muy sólido y casi todas las funciones que la gente ha estado pidiendo.",
+  "dans les outils de chat, discord alt avec un développement très solide et presque toutes les fonctionnalités demandées.",
+  "in Chat Tools, discord alt mit einer sehr soliden Entwicklung und fast allen Funktionen, nach denen sich die Leute gesehnt haben."
+ ],
+ "in Antivirus, nicely written + useful guide for verifying links & files safely before downloading. TY to @Jarid for writing.": [
+  "在杀毒软件中，编写精良且实用的指南，可在下载前安全验证链接和文件。感谢 @Jarid 的编写。",
+  "アンチウイルスにおいて、ダウンロード前にリンクやファイルを安全に確認するための、うまく書かれた便利なガイド。執筆者の @Jarid に感謝。",
+  "안티바이러스에서, 다운로드 전에 링크와 파일을 안전하게 확인하기 위한 잘 작성된 유용한 가이드입니다. 작성해 준 @Jarid에게 감사드립니다.",
+  "en Antivirus, guía bien escrita y útil para verificar enlaces y archivos de forma segura antes de descargar. Gracias a @Jarid por escribirla.",
+  "en Antivirus, guide bien écrite et utile pour vérifier les liens et les fichiers en toute sécurité avant le téléchargement. Merci à @Jarid pour la rédaction.",
+  "in Antivirus, gut geschriebener + nützlicher Leitfaden zum sicheren Überprüfen von Links & Dateien vor dem Herunterladen. Danke an @Jarid für das Schreiben."
+ ],
+ "in Audio Streaming Apps, well-maintained, lightweight and feature-rich YouTube Music client.": [
+  "在音频流媒体应用中，维护良好、轻量级且功能丰富的 YouTube Music 客户端。",
+  "オーディオストリーミングアプリにおいて、メンテナンスが行き届いた、軽量で機能豊富な YouTube Music クライアント。",
+  "오디오 스트리밍 앱에서, 잘 관리되고 가볍고 기능이 풍부한 YouTube Music 클라이언트입니다.",
+  "en Apps de streaming de audio, cliente de YouTube Music bien mantenido, ligero y rico en funciones.",
+  "dans les applications de streaming audio, client YouTube Music bien entretenu, léger et riche en fonctionnalités.",
+  "in Audio Streaming Apps, gut gepflegter, leichtgewichtiger und funktionsreicher YouTube Music Client."
+ ],
+ "in Image Editing Software, high quality free editor, includes many features, seems to be well liked.": [
+  "在图像编辑软件中，高质量的免费编辑器，包含许多功能，似乎很受欢迎。",
+  "画像編集ソフトウェアにおいて、高品質な無料エディタ。多くの機能を備えており、好評のようです。",
+  "이미지 편집 소프트웨어에서, 고품질의 무료 편집기로, 많은 기능을 포함하고 있으며 인기가 많은 것으로 보입니다.",
+  "en Software de edición de imágenes, editor gratuito de alta calidad, incluye muchas funciones, parece ser muy apreciado.",
+  "dans les logiciels de retouche d'image, éditeur gratuit de haute qualité, inclut de nombreuses fonctionnalités, semble être très apprécié.",
+  "in Bildbearbeitungssoftware, hochwertiger kostenloser Editor, enthält viele Funktionen, scheint gut anzukommen."
+ ],
+ "in Audio Ripping, supports many platforms, seems to work well for people.": [
+  "在音频抓取中，支持许多平台，似乎对用户非常有效。",
+  "オーディオリッピングにおいて、多くのプラットフォームをサポートしており、多くのユーザーにとってうまく機能するようです。",
+  "오디오 리핑에서, 많은 플랫폼을 지원하며 사용자들에게 잘 작동하는 것으로 보입니다.",
+  "en Extracción de audio, admite muchas plataformas, parece funcionar bien para la gente.",
+  "en extraction audio, prend en charge de nombreuses plateformes, semble bien fonctionner pour les utilisateurs.",
+  "in Audio Ripping, unterstützt viele Plattformen, scheint für die Leute gut zu funktionieren."
+ ],
+ "in Android Keyboard Tools, customizable, privacy-focused, has offline voice typing, clipboard manager, and many more features.": [
+  "在 Android 键盘工具中，可定制、注重隐私，具有离线语音输入、剪贴板管理器等许多功能。",
+  "Androidキーボードツールにおいて、カスタマイズ可能でプライバシー重視、オフライン音声入力、クリップボードマネージャーなど多くの機能を備えています。",
+  "Android 키보드 도구에서, 커스터마이징 가능하고 개인정보 보호에 중점을 두었으며, 오프라인 음성 입력, 클립보드 관리자 등 많은 기능을 갖추고 있습니다.",
+  "en Herramientas de teclado para Android, personalizable, centrado en la privacidad, tiene escritura por voz sin conexión, administrador de portapapeles y muchas más funciones.",
+  "dans les outils de clavier Android, personnalisable, axé sur la confidentialité, dispose de la saisie vocale hors ligne, d'un gestionnaire de presse-papiers et de bien d'autres fonctionnalités.",
+  "in Android Keyboard Tools, anpassbar, auf Datenschutz fokussiert, verfügt über Offline-Spracheingabe, Clipboard-Manager und viele weitere Funktionen."
+ ],
+ "in Movie/TV DDL sites, has a big library, lots of quality options (including 4K) and is easy to use.": [
+  "在电影/电视 DDL 网站中，拥有庞大的库，许多质量选项（包括 4K）且易于使用。",
+  "映画/TV DDLサイトにおいて、膨大なライブラリ、多くの画質オプション（4Kを含む）があり、使いやすいです。",
+  "영화/TV DDL 사이트에서, 방대한 라이브러리, 많은 품질 옵션(4K 포함)을 갖추고 있으며 사용하기 쉽습니다.",
+  "en sitios de DDL de películas/TV, tiene una gran biblioteca, muchas opciones de calidad (incluyendo 4K) y es fácil de usar.",
+  "dans les sites de DDL de films/séries, possède une grande bibliothèque, de nombreuses options de qualité (y compris la 4K) et est facile à utiliser.",
+  "in Movie/TV DDL sites, hat eine große Bibliothek, viele Qualitätsoptionen (einschließlich 4K) und ist einfach zu bedienen."
+ ],
+ "in model weights section, open-source AI model hub, datasets & spaces.": [
+  "在模型权重部分，开源 AI 模型枢纽、数据集和 Spaces。",
+  "モデルウェイトセクションにおいて、オープンソースのAIモデルハブ、データセット & Spaces。",
+  "모델 가중치 섹션에서, 오픈 소스 AI 모델 허브, 데이터셋 및 Spaces.",
+  "en la sección de pesos de modelos, centro de modelos de IA de código abierto, conjuntos de datos y espacios.",
+  "dans la section des poids des modèles, hub de modèles d'IA open-source, jeux de données et espaces.",
+  "im Bereich der Modellgewichte, Open-Source-KI-Modell-Hub, Datensätze & Spaces."
  ]
 }
