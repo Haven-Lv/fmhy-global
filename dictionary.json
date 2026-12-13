@@ -124566,5 +124566,389 @@
   "Actualizaciones de agosto de 2025 • 1 de agosto",
   "Mises à jour d'août 2025 • 1 août",
   "Updates August 2025 • 1. Aug."
+ ],
+ "Did a complete": [
+  "进行了完整的",
+  "进行了完整的",
+  "进行了完整的",
+  "Realizó una",
+  "A fait une",
+  "Hat einen vollständigen"
+ ],
+ "rewrite. It's now more intuitive and fully up-to-date. TY to Hugo.": [
+  "重写。现在更加直观且完全是最新的。感谢 Hugo。",
+  "書き直しを行いました。より直感的で、完全に最新の状態になっています。Hugoに感謝。",
+  "리라이트를 완료했습니다. 이제 더 직관적이고 최신 상태입니다. Hugo에게 감사드립니다.",
+  "reescritura. Ahora es más intuitivo y está totalmente actualizado. Gracias a Hugo.",
+  "réécriture. C'est maintenant plus intuitif et entièrement à jour. Merci à Hugo.",
+  "Rewrite durchgeführt. Es ist jetzt intuitiver und vollkommen auf dem neuesten Stand. Danke an Hugo."
+ ],
+ "section to Linux.": [
+  "部分改为 Linux。",
+  "Linuxセクションに変更。",
+  "Linux 섹션으로 변경.",
+  "sección a Linux.",
+  "section à Linux.",
+  "Abschnitt zu Linux."
+ ],
+ "section to Educational Tools. This also helped debloat the study section a bit.": [
+  "部分改为教育工具。这也帮助精简了学习部分。",
+  "教育ツールセクションに変更。これにより、学習セクションのデブロート（軽量化）にも役立ちました。",
+  "교육 도구 섹션으로 변경되었습니다. 이는 학습 섹션을 약간 정리하는 데에도 도움이 되었습니다.",
+  "sección a Herramientas Educativas. Esto también ayudó a limpiar un poco la sección de estudio.",
+  "section aux Outils Éducatifs. Cela a également permis d'alléger un peu la section d'étude.",
+  "Abschnitt zu Educational Tools. Dies hat auch geholfen, den Studienbereich etwas aufzuräumen."
+ ],
+ "sections to Specialty Streaming.": [
+  "部分改为专业流媒体。",
+  "Specialty Streamingセクションに変更。",
+  "Specialty Streaming 섹션으로 변경.",
+  "secciones a Specialty Streaming.",
+  "sections aux Specialty Streaming.",
+  "Abschnitte zu Specialty Streaming."
+ ],
+ "section to News Sites.": [
+  "部分改为新闻网站。",
+  "ニュースサイトセクションに変更。",
+  "뉴스 사이트 섹션으로 변경.",
+  "sección a Sitios de Noticias.",
+  "section aux Sites d'actualités.",
+  "Abschnitt zu News Sites."
+ ],
+ "section to Language Learning.": [
+  "部分改为语言学习。",
+  "言語学習セクションに変更。",
+  "언어 학습 섹션으로 변경.",
+  "sección a Aprendizaje de Idiomas.",
+  "section à l'Apprentissage des Langues.",
+  "Abschnitt zu Language Learning."
+ ],
+ "section to Free Stuff.": [
+  "部分改为免费资源。",
+  "Free Stuffセクションに変更。",
+  "Free Stuff 섹션으로 변경.",
+  "sección a Cosas Gratuitas.",
+  "section aux Objets Gratuits.",
+  "Abschnitt zu Free Stuff."
+ ],
+ "section to Miscellaneous.": [
+  "移至杂项部分。",
+  "Miscellaneousセクションへ移動。",
+  "Miscellaneous 섹션으로 이동.",
+  "movido a la sección de Miscelánea.",
+  "déplacé vers la section Divers.",
+  "in den Bereich Verschiedenes verschoben."
+ ],
+ "Moved": [
+  "已移动",
+  "移動済み",
+  "이동됨",
+  "Movido",
+  "Déplacé",
+  "Verschoben"
+ ],
+ "out of storage, reformatted, added labels and removed some sites.": [
+  "移出存储，重新格式化，添加了标签并移除了一些网站。",
+  "ストレージから出し、再フォーマットし、ラベルを追加して一部のサイトを削除しました。",
+  "저장소에서 꺼내고, 포맷을 변경하고, 라벨을 추가하고 일부 사이트를 삭제했습니다.",
+  "fuera del almacenamiento, reformatado, se agregaron etiquetas y se eliminaron algunos sitios.",
+  "sorti du stockage, reformaté, ajout de libellés et suppression de certains sites.",
+  "aus dem Speicher entfernt, neu formatiert, Labels hinzugefügt und einige Websites entfernt."
+ ],
+ "out of storage, cleaned it up, added labels.": [
+  "移出存储，进行了清理，添加了标签。",
+  "ストレージから出し、整理し、ラベルを追加しました。",
+  "저장소에서 꺼내고, 정리하고, 라벨을 추가했습니다.",
+  "fuera del almacenamiento, se limpió y se agregaron etiquetas.",
+  "sorti du stockage, nettoyé, ajout de libellés.",
+  "aus dem Speicher entfernt, aufgeräumt, Labels hinzugefügt."
+ ],
+ "out of storage + added labels.": [
+  "移出存储 + 添加了标签。",
+  "ストレージから出し + ラベルを追加。",
+  "저장소에서 꺼내고 + 라벨 추가.",
+  "fuera del almacenamiento + se agregaron etiquetas.",
+  "sorti du stockage + ajout de libellés.",
+  "aus dem Speicher entfernt + Labels hinzugefügt."
+ ],
+ "out of storage + reorganized and added labels.": [
+  "移出存储 + 重新整理并添加了标签。",
+  "ストレージから出し + 再編成してラベルを追加。",
+  "저장소에서 꺼내고 + 재정리 및 라벨 추가.",
+  "fuera del almacenamiento + se reorganizó y se agregaron etiquetas.",
+  "sorti du stockage + réorganisé et ajout de libellés.",
+  "aus dem Speicher entfernt + neu organisiert und Labels hinzugefügt."
+ ],
+ "section, removed sites that didn't stand out + starred Carrd.": [
+  "该部分移除了不突出的网站，并收藏了 Carrd。",
+  "セクション、目立たないサイトを削除 + Carrdをスター付きに。",
+  "섹션, 눈에 띄지 않는 사이트 제거 + Carrd 즐겨찾기 추가.",
+  "sección, se eliminaron los sitios que no destacaban + se marcó Carrd con estrella.",
+  "section, suppression des sites qui ne sortaient pas du lot + ajout de Carrd en favoris.",
+  "Abschnitt, unauffällige Websites entfernt + Carrd mit Stern markiert."
+ ],
+ "added / fixed labels, moved sites that didn't fit the section.": [
+  "添加/修复了标签，移动了不符合该部分的网站。",
+  "ラベルを追加/修正し、セクションに合わないサイトを移動しました。",
+  "라벨을 추가/수정하고, 섹션에 맞지 않는 사이트를 이동했습니다.",
+  "se agregaron/corrigieron etiquetas, se movieron los sitios que no encajaban en la sección.",
+  "ajout/correction de libellés, déplacement des sites qui ne correspondaient pas à la section.",
+  "Labels hinzugefügt/korrigiert, Websites, die nicht zur Sektion passten, verschoben."
+ ],
+ "Re-organized + removed sites that didn't stand out.": [
+  "重新整理 + 移除了不突出的网站。",
+  "再編成 + 目立たないサイトを削除しました。",
+  "재정리 + 눈에 띄지 않는 사이트들을 제거했습니다.",
+  "Reorganizado + se eliminaron los sitios que no destacaban.",
+  "Réorganisé + suppression des sites qui ne sortaient pas du lot.",
+  "Neu organisiert + unauffällige Seiten wurden entfernt."
+ ],
+ "Decided to bring back our": [
+  "决定重新引入我们的",
+  "私たちの〜を復活させることに決めました",
+  "우리의 ~를 다시 가져오기로 결정했습니다",
+  "Decidimos traer de vuelta nuestro",
+  "Nous avons décidé de ramener notre",
+  "Wir haben beschlossen, unser ... zurückzubringen"
+ ],
+ "Saidit has always supported us; their owner actually posted FMHY themselves on the main Saidit wiki. It's always good to have places like this that we know we can trust.": [
+  "Saidit 一直支持我们；他们的所有者实际上亲自在 Saidit 主 wiki 上发布了 FMHY。拥有像这样我们可以信任的地方总是件好事。",
+  "Saiditは常に私たちをサポートしてくれました。オーナー自身がSaiditのメインwikiにFMHYを投稿したこともあります。このように信頼できる場所があるのは常に素晴らしいことです。",
+  "Saidit는 항상 우리를 지원해 왔습니다. 그들의 소유자가 실제로 Saidit 메인 위키에 직접 FMHY를 게시하기도 했습니다. 우리가 신뢰할 수 있는 이런 곳이 있다는 것은 항상 좋은 일입니다.",
+  "Saidit siempre nos ha apoyado; su propietario incluso publicó FMHY en la propia wiki principal de Saidit. Siempre es bueno tener lugares como este en los que podemos confiar.",
+  "Saidit nous a toujours soutenus ; leur propriétaire a d'ailleurs lui-même publié FMHY sur le wiki principal de Saidit. C'est toujours une bonne chose d'avoir des endroits comme celui-ci en qui nous pouvons avoir confiance.",
+  "Saidit hat uns schon immer unterstützt; ihr Besitzer hat FMHY sogar selbst im Haupt-Wiki von Saidit gepostet. Es ist immer gut, Orte wie diesen zu haben, denen wir vertrauen können."
+ ],
+ "To make streaming easier to navigate, we've separated": [
+  "为了让流媒体导航更轻松，我们已经将",
+  "ストリーミングをよりナビゲートしやすくするため、〜を分離しました",
+  "스트리밍 탐색을 더 쉽게 만들기 위해, ~를 분리했습니다",
+  "Para facilitar la navegación de streaming, hemos separado",
+  "Pour faciliter la navigation du streaming, nous avons séparé",
+  "Um das Streaming einfacher zu navigieren, haben wir ... getrennt"
+ ],
+ "sites into their own sections.": [
+  "将网站分成了各自的板块。",
+  "サイトを独自のセクションに分けました。",
+  "사이트를 각각의 섹션으로 나누었습니다.",
+  "los sitios en sus propias secciones.",
+  "les sites dans leurs propres sections.",
+  "die Seiten in eigene Abschnitte."
+ ],
+ "Thank you to Hugo, Samidy, Dan, kick, Anarchydr, and everyone else who helped re-organize or create the sections this month.": [
+  "感谢 Hugo, Samidy, Dan, kick, Anarchydr 以及本月协助重新整理或创建板块的所有人。",
+  "今月、セクションの再編成や作成を助けてくれた Hugo, Samidy, Dan, kick, Anarchydr、そしてその他すべての人に感謝します。",
+  "이번 달 섹션을 재정리하거나 생성하는 데 도움을 준 Hugo, Samidy, Dan, kick, Anarchydr 및 기타 모든 분들께 감사드립니다.",
+  "Gracias a Hugo, Samidy, Dan, kick, Anarchydr y a todos los demás que ayudaron a reorganizar o crear las secciones este mes.",
+  "Merci à Hugo, Samidy, Dan, kick, Anarchydr et à tous les autres qui ont aidé à réorganiser ou à créer les sections ce mois-ci.",
+  "Danke an Hugo, Samidy, Dan, kick, Anarchydr und alle anderen, die diesen Monat geholfen haben, die Abschnitte neu zu organisieren oder zu erstellen."
+ ],
+ "in Song Identification. Works by humming songs; seems to be even more accurate than Shazam in our testing.": [
+  "在歌曲识别中。通过哼唱歌曲来工作；在我们的测试中似乎比 Shazam 还要准确。",
+  "楽曲識別に。鼻歌で曲を検索できます。私たちのテストではShazamよりも正確なようです。",
+  "곡 식별에서. 허밍으로 노래를 찾습니다; 저희 테스트 결과 Shazam보다 더 정확한 것 같습니다.",
+  "en Identificación de canciones. Funciona tarareando canciones; parece ser incluso más preciso que Shazam en nuestras pruebas.",
+  "dans l'identification de chansons. Fonctionne en fredonnant des chansons ; semble être encore plus précis que Shazam lors de nos tests.",
+  "in der Songerkennung. Funktioniert durch Summen von Liedern; scheint in unseren Tests sogar noch genauer als Shazam zu sein."
+ ],
+ "in Image Gen. Unlimited, no signup required; seems to be almost as good as 4o as of now.": [
+  "在图像生成中。无限使用，无需注册；目前看来几乎和 4o 一样好。",
+  "画像生成に。無制限、サインアップ不要。現時点では4oとほぼ同等と思われます。",
+  "이미지 생성에서. 무제한, 가입 필요 없음; 현재로서는 4o만큼이나 좋아 보입니다.",
+  "en Gen de imágenes. Ilimitado, sin necesidad de registro; parece ser casi tan bueno como 4o hasta ahora.",
+  "dans la génération d'images. Illimité, sans inscription requise ; semble être presque aussi bon que 4o pour l'instant.",
+  "in der Bildgenerierung. Unbegrenzt, keine Anmeldung erforderlich; scheint derzeit fast so gut wie 4o zu sein."
+ ],
+ "in Reddit Tools. Privacy-friendly Reddit frontend, works without an account.": [
+  "在 Reddit 工具中。隐私友好的 Reddit 前端，无需账号即可使用。",
+  "Reddit ツールにて。プライバシーに配慮した Reddit フロントエンドで、アカウントなしでも動作します。",
+  "在 Reddit 工具中。隐私友好的 Reddit 前端，无需账号即可使用。",
+  "en las herramientas de Reddit. Frontend de Reddit respetuoso con la privacidad, funciona sin cuenta.",
+  "dans les outils Reddit. Interface Reddit respectueuse de la vie privée, fonctionne sans compte.",
+  "in den Reddit-Tools. Privatsphäre-freundliches Reddit-Frontend, funktioniert ohne Account."
+ ],
+ "in Typing Lessons. Custom touch typing practice, has nice UI, multiplayer, profiles, themes, etc.": [
+  "在打字课程中。自定义盲打练习，拥有良好的 UI、多人模式、个人资料、主题等。",
+  "タイピングレッスンにて。カスタムタッチタイピング練習、優れた UI、マルチプレイヤー、プロフィール、テーマなどを備えています。",
+  "타이핑 레슨에서. 맞춤형 터치 타이핑 연습, 멋진 UI, 멀티플레이어, 프로필, 테마 등을 제공합니다.",
+  "en lecciones de mecanografía. Práctica de mecanografía personalizada, tiene una buena interfaz, multijugador, perfiles, temas, etc.",
+  "dans les leçons de dactylographie. Pratique de dactylographie personnalisée, possède une belle interface, mode multijoueur, profils, thèmes, etc.",
+  "in Schreibübungen. Benutzerdefiniertes Blindschreibtraining, mit schönem UI, Multiplayer, Profilen, Themes usw."
+ ],
+ "in Android YouTube Downloaders. Open-source downloader that supports many sites.": [
+  "在 Android YouTube 下载器中。支持许多网站的开源下载器。",
+  "Android YouTube ダウンローダーにて。多くのサイトをサポートするオープンソースのダウンローダー。",
+  "Android YouTube 다운로더에서. 많은 사이트를 지원하는 오픈 소스 다운로더.",
+  "en descargadores de YouTube para Android. Descargador de código abierto que admite muchos sitios.",
+  "dans les téléchargeurs YouTube pour Android. Téléchargeur open-source qui prend en charge de nombreux sites.",
+  "in Android YouTube Downloadern. Open-Source-Downloader, der viele Websites unterstützt."
+ ],
+ "in Android Battery Tools. Battery saving app that many people have had good results with in our testing.": [
+  "在 Android 电池工具中。一款在我们的测试中让许多人获得良好效果的省电应用。",
+  "Android バッテリーツールにて。当社のテストで多くの人が良好な結果を得たバッテリー節約アプリ。",
+  "Android 배터리 도구에서. 많은 사람들이 우리의 테스트에서 좋은 결과를 얻은 배터리 절약 앱.",
+  "en herramientas de batería para Android. Aplicación de ahorro de batería con la que mucha gente ha obtenido buenos resultados en nuestras pruebas.",
+  "dans les outils de batterie Android. Application d'économie de batterie avec laquelle beaucoup de gens ont obtenu de bons résultats lors de nos tests.",
+  "in Android Battery Tools. Eine Akku-Spar-App, mit der viele Nutzer in unseren Tests gute Ergebnisse erzielt haben."
+ ],
+ "in Android Social Media. Open-source Twitch client that seems to work well for people.": [
+  "在 Android 社交媒体中。一款似乎对用户效果很好的开源 Twitch 客户端。",
+  "Android ソーシャルメディアにて。多くのユーザーにうまく機能していると思われるオープンソースの Twitch クライアント。",
+  "Android 소셜 미디어에서. 사용자들에게 잘 작동하는 것으로 보이는 오픈 소스 Twitch 클라이언트.",
+  "en redes sociales para Android. Cliente de Twitch de código abierto que parece funcionar bien para la gente.",
+  "dans les réseaux sociaux Android. Client Twitch open-source qui semble bien fonctionner pour les utilisateurs.",
+  "in Android Social Media. Open-Source Twitch-Client, der bei den Nutzern gut anzukommen scheint."
+ ],
+ "in Live Sports. Has fast streams + covers a solid amount of leagues.": [
+  "在体育直播中。拥有快速的流媒体并覆盖了大量的联赛。",
+  "ライブスポーツにて。高速ストリームを備え、多くのリーグをカバーしています。",
+  "라이브 스포츠에서. 빠른 스트리밍을 제공하며 많은 리그를 다룹니다.",
+  "en deportes en vivo. Tiene transmisiones rápidas y cubre una sólida cantidad de ligas.",
+  "dans le sport en direct. Propose des flux rapides et couvre un grand nombre de ligues.",
+  "in Live-Sport. Hat schnelle Streams + deckt eine solide Anzahl an Ligen ab."
+ ],
+ "in Audio Metadata. Big catalog, good for batch metadata automation and sorting.": [
+  "在音频元数据中。目录庞大，适合批量元数据自动化和排序。",
+  "オーディオメタデータにて。膨大なカタログがあり、メタデータのバッチ自動化やソートに最適です。",
+  "오디오 메타데이터에서. 방대한 카탈로그를 보유하여 대량의 메타데이터 자동화 및 정렬에 좋습니다.",
+  "en metadatos de audio. Gran catálogo, bueno para la automatización y clasificación de metadatos por lotes.",
+  "dans les métadonnées audio. Grand catalogue, idéal pour l'automatisation et le tri par lots des métadonnées.",
+  "in Audio-Metadaten. Großer Katalog, gut für die Batch-Metadaten-Automatisierung und Sortierung."
+ ],
+ "in Drinks section. Open-source, ad-free, and": [
+  "在饮品板块。开源、无广告且",
+  "ドリンクセクションにて。オープンソース、広告なし、そして",
+  "음료 섹션에서. 오픈 소스, 광고 없음, 그리고",
+  "en la sección de bebidas. Código abierto, sin anuncios y",
+  "dans la section boissons. Open-source, sans publicité et",
+  "im Getränke-Bereich. Open-Source, werbefrei und"
+ ],
+ "brew tracking app.": [
+  "酿造追踪应用。",
+  "醸造トラッキングアプリ。",
+  "양조 추적 앱.",
+  "aplicación de seguimiento de elaboración.",
+  "application de suivi de brassage.",
+  "Brauverfolgungs-App."
+ ],
+ "in Crossword section. Feature-rich, custom UI, active userbase and new puzzles daily.": [
+  "在填字游戏板块。功能丰富，自定义UI，活跃的用户群，每天都有新谜题。",
+  "クロスワードセクションにあります。機能が豊富で、カスタムUI、活発なユーザー層、毎日新しいパズルが登場します。",
+  "크로스워드 섹션에 있음. 기능이 풍부하고, 커스텀 UI, 활발한 사용자층 및 매일 새로운 퍼즐 제공.",
+  "en la sección de Crucigramas. Rico en funciones, interfaz de usuario personalizada, base de usuarios activa y nuevos acertijos diariamente.",
+  "dans la section Mots croisés. Riche en fonctionnalités, interface utilisateur personnalisée, base d'utilisateurs active et nouveaux puzzles quotidiennement.",
+  "im Kreuzworträtsel-Bereich. Funktionsreich, benutzerdefinierte UI, aktive Nutzerbasis und täglich neue Rätsel."
+ ],
+ "in Computer Science. Well-respected Harvard Computer Science Course.": [
+  "在计算机科学领域。备受推崇的哈佛计算机科学课程。",
+  "コンピュータサイエンス分野。尊敬されているハーバード大学のコンピュータサイエンスのコース。",
+  "컴퓨터 과학 분야. 존경받는 하버드 컴퓨터 과학 과정.",
+  "en Ciencias de la Computación. Curso de Ciencias de la Computación de Harvard muy respetado.",
+  "en Informatique. Cours d'informatique de Harvard très respecté.",
+  "in der Informatik. Hoch angesehener Harvard Computer Science Kurs."
+ ],
+ "Removed nsw2u, nswdl, ps4pkg, and game-2u as they've been targeted and": [
+  "已移除 nsw2u, nswdl, ps4pkg, 和 game-2u，因为它们已被针对并",
+  "nsw2u, nswdl, ps4pkg, および game-2u を削除しました。これらは標的にされており、",
+  "nsw2u, nswdl, ps4pkg, 및 game-2u를 제거했습니다. 이들은 표적이 되었으며",
+  "Se eliminaron nsw2u, nswdl, ps4pkg y game-2u ya que han sido blanco de",
+  "Supprimés nsw2u, nswdl, ps4pkg et game-2u car ils ont été ciblés et",
+  "nsw2u, nswdl, ps4pkg und game-2u wurden entfernt, da sie ins Visier genommen wurden und"
+ ],
+ "by the FBI.": [
+  "被 FBI 盯上。",
+  "FBIによって。",
+  "FBI에 의해.",
+  "por el FBI.",
+  "par le FBI.",
+  "vom FBI."
+ ],
+ "Removed InstallGentoo Wiki as it's been taken over by trolls. As of now the site should be avoided (NSFL content), but we'll consider re-adding if the situation ever gets handled.": [
+  "已移除 InstallGentoo Wiki，因为它已被喷子接管。目前应避免访问该网站（包含 NSFL 内容），但如果情况得到解决，我们会考虑重新添加。",
+  "InstallGentoo Wiki を削除しました。トロールに占拠されたためです。現在、サイトは避けるべきです（NSFL コンテンツあり）。ただし、状況が改善されれば再追加を検討します。",
+  "InstallGentoo Wiki를 제거했습니다. 트롤들에게 점령당했기 때문입니다. 현재 사이트는 피해야 합니다 (NSFL 콘텐츠 포함), 하지만 상황이 해결되면 다시 추가하는 것을 고려하겠습니다.",
+  "Se eliminó InstallGentoo Wiki ya que ha sido tomado por trolls. Por ahora se debe evitar el sitio (contenido NSFL), pero consideraremos volver a añadirlo si la situación se resuelve.",
+  "InstallGentoo Wiki a été supprimé car il a été pris en charge par des trolls. Pour l'instant, le site doit être évité (contenu NSFL), mais nous envisagerons de le rajouter si la situation est réglée.",
+  "InstallGentoo Wiki wurde entfernt, da es von Trollen übernommen wurde. Derzeit sollte die Seite gemieden werden (NSFL-Inhalte), aber wir werden eine erneute Aufnahme in Betracht ziehen, falls die Situation geklärt wird."
+ ],
+ "Removed HuggingChat as it's": [
+  "已移除 HuggingChat，因为它",
+  "HuggingChat を削除しました。なぜならそれは",
+  "HuggingChat를 제거했습니다. 왜냐하면 그것은",
+  "Se eliminó HuggingChat porque es",
+  "HuggingChat a été supprimé car c'est",
+  "HuggingChat wurde entfernt, weil es"
+ ],
+ "Note that HuggingFace still works; it's only chat that's gone.": [
+  "请注意 HuggingFace 仍可正常工作；只有聊天功能失效了。",
+  "HuggingFace は引き続き利用可能です。チャット機能のみが停止しています。",
+  "HuggingFace는 여전히 작동합니다. 채팅 기능만 사라졌습니다.",
+  "Ten en cuenta que HuggingFace todavía funciona; solo el chat ha dejado de funcionar.",
+  "Notez que HuggingFace fonctionne toujours ; seul le chat a disparu.",
+  "Beachten Sie, dass HuggingFace weiterhin funktioniert; nur der Chat ist weg."
+ ],
+ "Removed Cobalt from YT downloaders as it": [
+  "从 YT 下载器中移除了 Cobalt，因为它",
+  "Cobalt を YT ダウンローダーから削除しました。理由は",
+  "YT 다운로더에서 Cobalt를 제거했습니다. 이유는",
+  "Se eliminó Cobalt de los descargadores de YT porque",
+  "Retrait de Cobalt des téléchargeurs YT car il",
+  "Cobalt wurde aus den YT-Downloadern entfernt, da es"
+ ],
+ "Note that it still supports other video sites, so we've kept it in other sections it fits in.": [
+  "请注意，它仍然支持其他视频网站，因此我们将其保留在其他适用的板块中。",
+  "他の動画サイトは引き続きサポートしているため、他の適切なセクションには残しています。",
+  "다른 비디오 사이트도 여전히 지원하므로, 적합한 다른 섹션에는 유지했습니다.",
+  "Ten en cuenta que todavía es compatible con otros sitios de video, por lo que lo hemos mantenido en otras secciones donde encaja.",
+  "Notez qu'il prend toujours en charge d'autres sites vidéo, nous l'avons donc conservé dans d'autres sections appropriées.",
+  "Bitte beachten Sie, dass es weiterhin andere Videoseiten unterstützt, daher haben wir es in anderen passenden Abschnitten beibehalten."
+ ],
+ "Removed Masquerade Repacks as they've": [
+  "移除了 Masquerade Repacks，因为它们已经",
+  "Masquerade Repacks を削除しました。理由は",
+  "Masquerade Repacks를 제거했습니다. 이유는",
+  "Se eliminaron los Masquerade Repacks porque",
+  "Retrait des Masquerade Repacks car ils ont",
+  "Masquerade Repacks wurden entfernt, da sie"
+ ],
+ "note that Kaos itself is still going strong.": [
+  "请注意，Kaos 本身仍在蓬勃发展。",
+  "Kaos 自体は依然として精力的に活動しています。",
+  "Kaos 자체는 여전히 활발하게 운영되고 있습니다.",
+  "Ten en cuenta que Kaos sigue funcionando con fuerza.",
+  "Notez que Kaos est toujours en pleine activité.",
+  "Beachten Sie, dass Kaos selbst weiterhin stark ist."
+ ],
+ "August 2026 updates • Aug 1": [
+  "2026 年 8 月更新 • 8 月 1 日",
+  "2026年8月アップデート • 8月1日",
+  "2026년 8월 업데이트 • 8월 1일",
+  "Actualizaciones de agosto de 2026 • 1 de agosto",
+  "Mises à jour d'août 2026 • 1er août",
+  "Updates August 2026 • 1. Aug"
+ ],
+ "you can now search entire URLs or text inside URLs. Disabled by default, press the link icon in the search bar to enable. TY to @Lou, @Manu, & @Bread for making this happen.": [
+  "你现在可以搜索整个 URL 或 URL 内的文本。默认禁用，点击搜索栏中的链接图标即可启用。感谢 @Lou, @Manu, & @Bread 的实现。",
+  "URL全体またはURL内のテキストを検索できるようになりました。デフォルトでは無効になっています。検索バーのリンクアイコンを押すと有効になります。実現してくれた @Lou, @Manu, & @Bread に感謝します。",
+  "이제 전체 URL 또는 URL 내부의 텍스트를 검색할 수 있습니다. 기본적으로 비활성화되어 있으며, 검색창의 링크 아이콘을 누르면 활성화됩니다. 이를 가능하게 해준 @Lou, @Manu, & @Bread에게 감사드립니다.",
+  "Ahora puedes buscar URLs completas o texto dentro de las URLs. Desactivado por defecto, presiona el icono de enlace en la barra de búsqueda para activarlo. Gracias a @Lou, @Manu, & @Bread por hacer esto posible.",
+  "Vous pouvez désormais rechercher des URL entières ou du texte à l'intérieur des URL. Désactivé par défaut, appuyez sur l'icône de lien dans la barre de recherche pour l'activer. Merci à @Lou, @Manu, & @Bread pour avoir réalisé cela.",
+  "Sie können nun ganze URLs oder Text innerhalb von URLs suchen. Standardmäßig deaktiviert; drücken Sie das Link-Symbol in der Suchleiste, um es zu aktivieren. Danke an @Lou, @Manu, & @Bread für die Umsetzung."
+ ],
+ "for FMHY, should work well with natural language. TY to @Zenith for making this.": [
+  "对于 FMHY，使用自然语言应该效果很好。感谢 @Zenith 的制作。",
+  "FMHY向けに、自然言語でもうまく機能するはずです。作成してくれた @Zenith に感謝します。",
+  "FMHY의 경우 자연어로도 잘 작동할 것입니다. 제작해 준 @Zenith에게 감사드립니다.",
+  "Para FMHY, debería funcionar bien con lenguaje natural. Gracias a @Zenith por hacer esto.",
+  "Pour FMHY, cela devrait bien fonctionner avec le langage naturel. Merci à @Zenith pour la création.",
+  "Für FMHY sollte es mit natürlicher Sprache gut funktionieren. Danke an @Zenith für die Erstellung."
+ ],
+ "Added a new theme called": [
+  "添加了一个名为的新主题",
+  "新しいテーマ「」を追加しました",
+  "\"\"라는 이름의 새로운 테마를 추가했습니다",
+  "Se ha añadido un nuevo tema llamado",
+  "Ajout d'un nouveau thème appelé",
+  "Ein neues Theme namens wurde hinzugefügt"
  ]
 }
