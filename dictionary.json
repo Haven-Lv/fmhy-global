@@ -123990,5 +123990,261 @@
   "sección. Gracias a RansomQ por hacer esto.",
   "section. Merci à RansomQ d'avoir fait cela.",
   "Abschnitt. Danke an RansomQ für die Durchführung."
+ ],
+ "updated descriptions, and added platform icons. Thank you to goose126 for doing this.": [
+  "更新了描述，并添加了平台图标。感谢 goose126 的贡献。",
+  "更新された説明とプラットフォームアイコンを追加しました。これを行ってくれた goose126 に感謝します。",
+  "업데이트된 설명과 플랫폼 아이콘을 추가했습니다. 이를 수행해 준 goose126에게 감사드립니다.",
+  "se actualizaron las descripciones y se agregaron iconos de plataforma. Gracias a goose126 por hacer esto.",
+  "descriptions mises à jour et ajout d'icônes de plateforme. Merci à goose126 pour cela.",
+  "aktualisierte Beschreibungen und hinzugefügte Plattform-Icons. Danke an goose126 für die Arbeit."
+ ],
+ "moved it out of storage into its own section. Thank you to Waflenoob for doing this.": [
+  "将其从存储中移出，放入了独立章节。感谢 Waflenoob 的贡献。",
+  "ストレージから移動し、独自のセクションに配置しました。これを行ってくれた Waflenoob に感謝します。",
+  "저장소에서 꺼내 별도의 섹션으로 이동했습니다. 이를 수행해 준 Waflenoob에게 감사드립니다.",
+  "lo moví de almacenamiento a su propia sección. Gracias a Waflenoob por hacer esto.",
+  "déplacé du stockage vers sa propre section. Merci à Waflenoob pour cela.",
+  "aus dem Speicher in einen eigenen Bereich verschoben. Danke an Waflenoob für die Arbeit."
+ ],
+ "Cleaned up formatting in": [
+  "清理了...中的格式",
+  "「...」のフォーマットを整理しました",
+  "...의 형식을 정리했습니다",
+  "Limpieza de formato en",
+  "Nettoyage du formatage dans",
+  "Formatierung bereinigt in"
+ ],
+ "in Browser Privacy. Custom privacy-focused version of Firefox, easily accessible, has good configs, and is well liked.": [
+  "在浏览器隐私中。Firefox 的自定义隐私版本，易于访问，配置良好，深受喜爱。",
+  "ブラウザのプライバシーにて。Firefox のカスタムプライバシー版で、アクセスしやすく、設定も良好で、人気があります。",
+  "브라우저 개인정보 보호 섹션에서. Firefox의 맞춤형 개인정보 보호 버전으로, 접근성이 좋고 설정이 잘 되어 있으며 인기가 많습니다.",
+  "en Privacidad del Navegador. Versión personalizada de Firefox centrada en la privacidad, de fácil acceso, con buenas configuraciones y muy apreciada.",
+  "dans la confidentialité du navigateur. Version personnalisée de Firefox axée sur la confidentialité, facile d'accès, avec de bonnes configurations et très appréciée.",
+  "in Browser-Privatsphäre. Benutzerdefinierte, auf Datenschutz fokussierte Firefox-Version, leicht zugänglich, hat gute Konfigurationen und ist sehr beliebt."
+ ],
+ "in Email Privacy. Encrypted email, gives 1GB free, preferred over things like Proton Mail by some.": [
+  "在电子邮件隐私中。加密电子邮件，提供 1GB 免费空间，被一些人认为优于 Proton Mail 等工具。",
+  "メールのプライバシーにて。暗号化メールで 1GB の無料容量を提供しており、Proton Mail などよりも好む人もいます。",
+  "이메일 개인정보 보호 섹션에서. 암호화된 이메일을 제공하며 1GB의 무료 용량을 주며, 일부 사용자들은 Proton Mail 같은 서비스보다 선호합니다.",
+  "en Privacidad de Correo Electrónico. Correo cifrado, ofrece 1GB gratis, preferido por algunos sobre cosas como Proton Mail.",
+  "dans la confidentialité des e-mails. E-mail chiffré, offre 1 Go gratuit, préféré par certains par rapport à des services comme Proton Mail.",
+  "in E-Mail-Privatsphäre. Verschlüsselter E-Mail-Dienst, bietet 1 GB kostenlos, wird von einigen gegenüber Diensten wie Proton Mail bevorzugt."
+ ],
+ "in Mobile Discord Clients. Modded client for both Android + iOS with plugin support, has been working well for those who have been testing it.": [
+  "在移动端 Discord 客户端中。支持插件的 Android + iOS 修改版客户端，对于测试人员来说运行良好。",
+  "モバイル Discord クライアントにて。プラグインをサポートする Android + iOS 両対応の改造クライアントで、テスト中のユーザーにはうまく動作しています。",
+  "모바일 Discord 클라이언트 섹션에서. 플러그인을 지원하는 Android + iOS용 모드 클라이언트로, 테스트 중인 사용자들에게 잘 작동하고 있습니다.",
+  "en Clientes de Discord para Móviles. Cliente modificado para Android + iOS con soporte para plugins, ha funcionado bien para quienes lo han estado probando.",
+  "dans les clients Discord mobiles. Client modifié pour Android + iOS avec support de plugins, fonctionne bien pour ceux qui l'ont testé.",
+  "in Mobile Discord Clients. Modifizierter Client für Android + iOS mit Plugin-Unterstützung, läuft bei denjenigen, die es testen, gut."
+ ],
+ "in Android Streaming. Was already starred in iOS, but Android users seem to be finding it useful. Has plugin support (including stremio), a nice UI, and weekly updates.": [
+  "在 Android 流媒体中。之前在 iOS 中已被收藏，但 Android 用户似乎也觉得它很有用。支持插件（包括 stremio），界面美观，且每周更新。",
+  "Android ストリーミングにて。iOS ではすでにスターが付いていましたが、Android ユーザーにも便利だと感じられているようです。プラグイン（stremio を含む）をサポートし、UI も美しく、毎週更新されています。",
+  "Android 스트리밍 섹션에서. iOS에서는 이미 즐겨찾기에 추가되었지만, Android 사용자들도 유용하다고 느끼는 것 같습니다. 플러그인(stremio 포함)을 지원하며, UI가 깔끔하고 매주 업데이트됩니다.",
+  "en Streaming de Android. Ya estaba marcado en iOS, pero los usuarios de Android parecen encontrarlo útil. Tiene soporte para plugins (incluyendo stremio), una interfaz agradable y actualizaciones semanales.",
+  "dans le streaming Android. Déjà mis en favoris sur iOS, mais les utilisateurs d'Android semblent aussi le trouver utile. Prend en charge les plugins (y compris stremio), possède une belle interface et des mises à jour hebdomadaires.",
+  "in Android Streaming. War bereits in iOS favorisiert, aber Android-Nutzer scheinen es ebenfalls nützlich zu finden. Unterstützt Plugins (einschließlich stremio), hat ein schönes UI und wöchentliche Updates."
+ ],
+ "in AI section. Both are unlimited, and their models seem to be working well for people.": [
+  "在 AI 章节中。两者都是无限使用的，且它们的模型对用户来说表现良好。",
+  "AI セクションにて。どちらも無制限で、モデルもユーザーにとってうまく機能しているようです。",
+  "AI 섹션에서. 둘 다 무제한이며, 모델들이 사용자들에게 잘 작동하는 것으로 보입니다.",
+  "en la sección de IA. Ambos son ilimitados y sus modelos parecen funcionar bien para la gente.",
+  "dans la section IA. Les deux sont illimités et leurs modèles semblent bien fonctionner pour les utilisateurs.",
+  "im KI-Bereich. Beide sind unbegrenzt und ihre Modelle scheinen für die Nutzer gut zu funktionieren."
+ ],
+ "in Privacy Indexes. In-depth and well respected online anonymity guide.": [
+  "在隐私索引中。深入且备受推崇的在线匿名指南。",
+  "プライバシーインデックスに掲載。詳細かつ定評のあるオンライン匿名性ガイド。",
+  "개인정보 보호 인덱스에 포함. 심도 있고 존경받는 온라인 익명성 가이드.",
+  "en Índices de Privacidad. Guía de anonimato en línea profunda y respetada.",
+  "dans les Index de Confidentialité. Guide d'anonymat en ligne approfondi et respecté.",
+  "in Privacy Indexes. Tiefgehender und hochgeschätzter Online-Anonymitätsleitfaden."
+ ],
+ "in FOSS section. Database that helps determine if something is truly FOSS or not.": [
+  "在 FOSS 部分。帮助确定某物是否真正属于 FOSS 的数据库。",
+  "FOSSセクションに掲載。あるものが真にFOSSであるかどうかを判断するのに役立つデータベース。",
+  "FOSS 섹션에 포함. 어떤 것이 진정한 FOSS인지 여부를 판단하는 데 도움이 되는 데이터베이스.",
+  "en la sección FOSS. Base de datos que ayuda a determinar si algo es realmente FOSS o no.",
+  "dans la section FOSS. Base de données qui aide à déterminer si quelque chose est véritablement FOSS ou non.",
+  "im FOSS-Bereich. Datenbank, die hilft festzustellen, ob etwas wirklich FOSS ist oder nicht."
+ ],
+ "in Userscript Managers. Open-source, MV3 compatible, allows background + scheduled scripts, considered by some to be the best current script manager.": [
+  "在用户脚本管理器中。开源、兼容 MV3、允许后台 + 定时脚本，被一些人认为是目前最好的脚本管理器。",
+  "ユーザースクリプトマネージャーに掲載。オープンソース、MV3対応、バックグラウンド＋スケジュール実行スクリプトが可能で、現時点で最高のスクリプトマネージャーと考える人もいる。",
+  "Userscript 매니저에 포함. 오픈 소스, MV3 호환, 백그라운드 + 예약된 스크립트를 허용하며, 일부에서는 현재 최고의 스크립트 매니저로 간주됨.",
+  "en Gestores de Userscript. Código abierto, compatible con MV3, permite scripts en segundo plano + programados, considerado por algunos como el mejor gestor de scripts actual.",
+  "dans les Gestionnaires de Userscript. Open-source, compatible MV3, permet les scripts en arrière-plan + programmés, considéré par certains comme le meilleur gestionnaire de scripts actuel.",
+  "in Userscript-Managern. Open Source, MV3-kompatibel, erlaubt Hintergrund- + geplante Skripte, wird von einigen als der derzeit beste Skript-Manager angesehen."
+ ],
+ "in Ebook Readers. Customizable, supports many formats and platforms, gives free cloud storage w/ progress sync.": [
+  "在电子书阅读器中。可定制，支持多种格式和平台，提供带有进度同步功能的免费云存储。",
+  "電子書籍リーダーに掲載。カスタマイズ可能で、多くのフォーマットとプラットフォームをサポートし、進捗同期機能付きの無料クラウドストレージを提供。",
+  "Ebook 리더에 포함. 사용자 정의 가능, 많은 형식과 플랫폼을 지원하며, 진행 상황 동기화가 포함된 무료 클라우드 스토리지를 제공함.",
+  "en Lectores de Ebooks. Personalizable, admite muchos formatos y plataformas, ofrece almacenamiento gratuito en la nube con sincronización de progreso.",
+  "dans les Lecteurs d'Ebooks. Personnalisable, prend en charge de nombreux formats et plateformes, offre un stockage cloud gratuit avec synchronisation de la progression.",
+  "in Ebook-Readern. Anpassbar, unterstützt viele Formate und Plattformen, bietet kostenlosen Cloud-Speicher mit Fortschrittssynchronisierung."
+ ],
+ "in Browser Game Sites. Has a clean UI + one of the bigger libraries of oldschool flash games.": [
+  "在浏览器游戏网站中。拥有简洁的 UI + 较大的复古 Flash 游戏库之一。",
+  "ブラウザゲームサイトに掲載。クリーンなUI + 最大級のレトロなFlashゲームライブラリの一つを持つ。",
+  "브라우저 게임 사이트에 포함. 깔끔한 UI + 가장 큰 올드스쿨 플래시 게임 라이브러리 중 하나를 보유함.",
+  "en Sitios de Juegos de Navegador. Tiene una interfaz limpia + una de las bibliotecas más grandes de juegos Flash clásicos.",
+  "dans les Sites de Jeux de Navigateur. Possède une interface utilisateur propre + l'une des plus grandes bibliothèques de jeux Flash rétro.",
+  "in Browser-Spielseiten. Hat ein sauberes UI + eine der größten Bibliotheken an Oldschool-Flash-Spielen."
+ ],
+ "in Paywall Bypass. Based on Bypass Paywalls Clean, requires no extension.": [
+  "在付费墙绕过中。基于 Bypass Paywalls Clean，无需扩展程序。",
+  "ペイウォール回避に掲載。Bypass Paywalls Cleanに基づいており、拡張機能は不要。",
+  "Paywall Bypass에 포함. Bypass Paywalls Clean을 기반으로 하며, 확장 프로그램이 필요 없음.",
+  "en Bypass de Paywall. Basado en Bypass Paywalls Clean, no requiere extensión.",
+  "dans le contournement de Paywall. Basé sur Bypass Paywalls Clean, ne nécessite aucune extension.",
+  "in Paywall Bypass. Basiert auf Bypass Paywalls Clean, erfordert keine Erweiterung."
+ ],
+ "in Redirect Bypass. Fast, well maintained, and works on lots of sites.": [
+  "在重定向绕过中。快速、维护良好，适用于许多网站。",
+  "リダイレクト回避に掲載。高速でメンテナンスが行き届いており、多くのサイトで動作する。",
+  "Redirect Bypass에 포함. 빠르고 관리가 잘 되며, 많은 사이트에서 작동함.",
+  "en Bypass de Redirección. Rápido, bien mantenido y funciona en muchos sitios.",
+  "dans le contournement de Redirection. Rapide, bien entretenu et fonctionne sur de nombreux sites.",
+  "in Redirect Bypass. Schnell, gut gepflegt und funktioniert auf vielen Websites."
+ ],
+ "in Dictionary section. Well respected dictionary with lots of active contributors.": [
+  "在词典部分。备受推崇的词典，拥有大量活跃贡献者。",
+  "辞書セクションに掲載。多くの活発な貢献者がいる、定評のある辞書。",
+  "사전 섹션에 포함. 많은 활성 기여자가 있는 존경받는 사전.",
+  "en la sección de Diccionario. Diccionario muy respetado con muchos colaboradores activos.",
+  "dans la section Dictionnaire. Dictionnaire très respecté avec de nombreux contributeurs actifs.",
+  "im Wörterbuch-Bereich. Hochgeschätztes Wörterbuch mit vielen aktiven Mitwirkenden."
+ ],
+ "in VPN section. Both are confirmed": [
+  "在 VPN 部分。两者均已确认",
+  "VPNセクションに。両方とも確認済み",
+  "VPN 섹션에 있음. 둘 다 확인됨",
+  "en la sección VPN. Ambos están confirmados",
+  "dans la section VPN. Les deux sont confirmés",
+  "im VPN-Bereich. Beide sind bestätigt"
+ ],
+ "accept multiple payment types, and require no email.": [
+  "接受多种付款方式，且无需电子邮件。",
+  "複数の支払い方法を受け付け、メールアドレスも不要です。",
+  "여러 결제 수단을 수락하며, 이메일이 필요하지 않습니다.",
+  "acepta múltiples tipos de pago y no requiere correo electrónico.",
+  "accepte plusieurs modes de paiement et ne nécessite pas d'e-mail.",
+  "akzeptiert mehrere Zahlungsarten und erfordert keine E-Mail."
+ ],
+ "Re-starred": [
+  "重新加星",
+  "再スター付き",
+  "다시 별표 표시됨",
+  "Volver a marcar con estrella",
+  "Remis en favori",
+  "Erneut markiert"
+ ],
+ "in Proxy Sites. Working well again, has built-in adblock + Tor support.": [
+  "在代理网站中。再次运行良好，具有内置广告拦截 + Tor 支持。",
+  "プロキシサイトに。再び順調に動作しており、アドブロックとTorをサポートしています。",
+  "프록시 사이트에 있음. 다시 잘 작동하며, 내장 광고 차단 + Tor 지원 기능이 있음.",
+  "en Sitios Proxy. Funciona bien de nuevo, tiene bloqueo de anuncios integrado + soporte para Tor.",
+  "dans les sites Proxy. Fonctionne bien à nouveau, dispose d'un bloqueur de publicités intégré + du support Tor.",
+  "in Proxy-Seiten. Funktioniert wieder gut, hat integrierten Adblock + Tor-Unterstützung."
+ ],
+ "Removed P-Stream as their owners have decided to": [
+  "移除了 P-Stream，因为其所有者已决定",
+  "P-Streamを削除しました。オーナーが〜することに決めたため",
+  "P-Stream을 제거했습니다. 소유자가 ~하기로 결정했기 때문입니다.",
+  "Se eliminó P-Stream porque sus propietarios han decidido",
+  "Supprimé P-Stream car leurs propriétaires ont décidé de",
+  "P-Stream wurde entfernt, da die Eigentümer beschlossen haben zu"
+ ],
+ "Removed Tampermonkey as it's had various issues over the years with things like their privacy policy, going closed-source, updates causing data loss, etc. and there's better options anyways (ScriptCat, Violentmonkey, Firemonkey).": [
+  "移除了 Tampermonkey，因为它多年来在隐私政策、变为闭源、更新导致数据丢失等方面存在各种问题，而且反正也有更好的选择 (ScriptCat, Violentmonkey, Firemonkey)。",
+  "Tampermonkeyを削除しました。プライバシーポリシー、クローズドソース化、アップデートによるデータ損失など、長年にわたり様々な問題が発生しており、他にも優れた選択肢（ScriptCat, Violentmonkey, Firemonkey）があるためです。",
+  "Tampermonkey를 제거했습니다. 개인정보 보호정책, 폐쇄 소스 전환, 업데이트로 인한 데이터 손실 등 수년간 다양한 문제가 있었으며, 어차피 더 나은 옵션들(ScriptCat, Violentmonkey, Firemonkey)이 있기 때문입니다.",
+  "Se eliminó Tampermonkey ya que ha tenido varios problemas a lo largo de los años con cosas como su política de privacidad, el paso a código cerrado, actualizaciones que causan pérdida de datos, etc. y de todos modos hay mejores opciones (ScriptCat, Violentmonkey, Firemonkey).",
+  "Supprimé Tampermonkey car il a eu divers problèmes au fil des ans avec des choses comme leur politique de confidentialité, le passage en code fermé, des mises à jour causant des pertes de données, etc. et il existe de meilleures options de toute façon (ScriptCat, Violentmonkey, Firemonkey).",
+  "Tampermonkey wurde entfernt, da es über die Jahre verschiedene Probleme hatte, wie z. B. deren Datenschutzrichtlinie, den Wechsel zu Closed-Source, Updates, die Datenverlust verursachen, usw., und es ohnehin bessere Optionen gibt (ScriptCat, Violentmonkey, Firemonkey)."
+ ],
+ "Removed RTINGS as they've gone": [
+  "移除了 RTINGS，因为他们已经",
+  "RTINGSを削除しました。彼らが〜したため",
+  "RTINGS를 제거했습니다. 그들이 ~했기 때문입니다.",
+  "Se eliminó RTINGS porque se han ido",
+  "Supprimé RTINGS car ils sont partis",
+  "RTINGS wurde entfernt, da sie gegangen sind"
+ ],
+ "Unstarred ReVanced as Morphe is now stable enough to replace it + has more active development.": [
+  "取消了 ReVanced 的星标，因为 Morphe 现在足够稳定可以取代它 + 拥有更活跃的开发。",
+  "ReVancedのスターを解除しました。Morpheが十分に安定し、置き換えが可能になったため ＋ より活発な開発が行われているため。",
+  "ReVanced의 별표를 해제했습니다. Morphe가 이제 교체할 수 있을 만큼 충분히 안정적이며 + 더 활발한 개발이 이루어지고 있기 때문입니다.",
+  "Se quitó la estrella a ReVanced ya que Morphe ahora es lo suficientemente estable como para reemplazarlo + tiene un desarrollo más activo.",
+  "Retrait de l'étoile de ReVanced car Morphe est désormais assez stable pour le remplacer + bénéficie d'un développement plus actif.",
+  "ReVanced wurde nicht mehr markiert, da Morphe nun stabil genug ist, um es zu ersetzen + eine aktivere Entwicklung aufweist."
+ ],
+ "in Emulation. Automate ROM Covers / Metadata.": [
+  "在模拟器中。自动化 ROM 封面 / 元数据。",
+  "エミュレーションにて。ROMカバー/メタデータを自動化。",
+  "에뮬레이션에서. ROM 커버 / 메타데이터 자동화.",
+  "en Emulación. Automatiza portadas de ROM / metadatos.",
+  "en Émulation. Automatise les couvertures de ROM / métadonnées.",
+  "in Emulation. Automatisiere ROM-Cover / Metadaten."
+ ],
+ "in ROM Sites. One of the oldest sites for fan translations.": [
+  "在 ROM 网站中。最古老的粉丝翻译网站之一。",
+  "ROMサイトにて。ファン翻訳の最も古いサイトの一つ。",
+  "ROM 사이트에서. 팬 번역을 위한 가장 오래된 사이트 중 하나.",
+  "en Sitios de ROM. Uno de los sitios más antiguos de traducciones de fans.",
+  "en Sites de ROM. L'un des sites les plus anciens pour les traductions de fans.",
+  "in ROM-Seiten. Eine der ältesten Seiten für Fan-Übersetzungen."
+ ],
+ "in Live Sports. A live sports site that isn't flooded with ads like most are.": [
+  "在体育直播中。一个不像大多数网站那样充斥着广告的体育直播网站。",
+  "ライブスポーツにて。他の多くのサイトのように広告で溢れていないライブスポーツサイト。",
+  "라이브 스포츠에서. 대부분의 사이트처럼 광고가 넘쳐나지 않는 라이브 스포츠 사이트.",
+  "en Deportes en vivo. Un sitio de deportes en vivo que no está inundado de anuncios como la mayoría.",
+  "en Sports en direct. Un site de sport en direct qui n'est pas inondé de publicités comme la plupart.",
+  "in Live-Sport. Eine Live-Sport-Seite, die nicht mit Werbung überflutet ist wie die meisten anderen."
+ ],
+ "in Sports Streaming. Full Match replays.": [
+  "在体育流媒体中。完整的比赛重播。",
+  "スポーツストリーミングにて。試合のフルリプレイ。",
+  "스포츠 스트리밍에서. 전체 경기 다시보기.",
+  "en Streaming de deportes. Repeticiones de partidos completos.",
+  "en Streaming sportif. Replays de matchs complets.",
+  "in Sport-Streaming. Vollständige Spielwiederholungen."
+ ],
+ "in VFX Sites. Popular site for video effects and software.": [
+  "在 VFX 网站中。流行的视频特效和软件网站。",
+  "VFXサイトにて。ビデオエフェクトとソフトウェアの人気のサイト。",
+  "VFX 사이트에서. 비디오 효과 및 소프트웨어로 유명한 사이트.",
+  "en Sitios de VFX. Sitio popular de efectos de video y software.",
+  "en Sites de VFX. Site populaire pour les effets vidéo et les logiciels.",
+  "in VFX-Seiten. Beliebte Seite für Videoeffekte und Software."
+ ],
+ "in debloaters. Gives good explanations for its tweaks, making it safer for new users.": [
+  "在去臃肿工具中。对其优化提供了很好的解释，使新用户使用起来更安全。",
+  "debloatersにて。チューニングに関する優れた説明があり、初心者でもより安全に使用できます。",
+  "debloaters에서. 트윅에 대한 좋은 설명을 제공하여 초보 사용자가 더 안전하게 사용할 수 있습니다.",
+  "en debloaters. Ofrece buenas explicaciones para sus ajustes, lo que lo hace más seguro para los nuevos usuarios.",
+  "en debloaters. Donne de bonnes explications pour ses optimisations, ce qui le rend plus sûr pour les nouveaux utilisateurs.",
+  "in debloaters. Bietet gute Erklärungen für seine Tweaks, was es für neue Benutzer sicherer macht."
+ ],
+ "in Linux. Beginner distro guides.": [
+  "在 Linux 中。面向初学者的发行版指南。",
+  "Linuxにて。初心者向けディストロガイド。",
+  "Linux에서. 초보자를 위한 배포판 가이드.",
+  "en Linux. Guías de distribuciones para principiantes.",
+  "en Linux. Guides de distributions pour débutants.",
+  "in Linux. Einsteiger-Distro-Guides."
+ ],
+ "Removed Bromite as they've": [
+  "已移除 Bromite，因为他们已经",
+  "Bromiteを削除しました。彼らは既に",
+  "Bromite를 제거했습니다. 그들이 이미",
+  "Se eliminó Bromite porque han",
+  "Bromite a été supprimé car ils ont",
+  "Bromite wurde entfernt, da sie"
  ]
 }
