@@ -17,7 +17,7 @@ export async function dispatch(env, scheduledTime) {
         Accept: "application/vnd.github+json",
       },
       body: JSON.stringify({ ref: "main", inputs: { force: false } }),
-      redirect: "error",
+      redirect: "manual",
     },
   );
   if (!response.ok) throw Error("GitHub dispatch HTTP " + response.status);
