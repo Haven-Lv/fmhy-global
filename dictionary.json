@@ -122958,5 +122958,333 @@
   "También convertimos \"Special Interest\" en su propia categoría principal para organizar mejor el TOC.",
   "Nous avons également transformé \"Special Interest\" en sa propre catégorie principale pour mieux organiser la TOC.",
   "Wir haben auch \"Special Interest\" in eine eigene Hauptkategorie umgewandelt, um das Inhaltsverzeichnis (TOC) besser zu organisieren."
+ ],
+ "Re-ordered": [
+  "重新排序",
+  "並べ替え済み",
+  "重新排序",
+  "Reordenado",
+  "Réordonné",
+  "Neu geordnet"
+ ],
+ "based on poll results from our Discord. Weeb Central has moved to the #1 spot, and MangaFire + MangaNato have both been starred. Thank you to everyone who voted.": [
+  "根据我们 Discord 的投票结果。Weeb Central 已升至第 1 位，MangaFire + MangaNato 均已被收藏。感谢所有投票的人。",
+  "Discordの投票結果に基づいています。Weeb Centralが1位に昇格し、MangaFireとMangaNatoの両方がスター付きになりました。投票してくださった皆様、ありがとうございます。",
+  "Discord 투표 결과에 따라 재정렬되었습니다. Weeb Central이 1위로 올라갔으며, MangaFire + MangaNato가 모두 즐겨찾기에 추가되었습니다. 투표해 주신 모든 분들께 감사드립니다.",
+  "Basado en los resultados de la encuesta de nuestro Discord. Weeb Central ha subido al puesto nº 1, y MangaFire + MangaNato han sido destacados. Gracias a todos los que votaron.",
+  "Basé sur les résultats du sondage de notre Discord. Weeb Central est passé à la 1ère place, et MangaFire + MangaNato ont tous deux été mis en favoris. Merci à tous ceux qui ont voté.",
+  "Basierend auf den Umfrageergebnissen unseres Discords. Weeb Central ist auf Platz 1 aufgestiegen, und MangaFire + MangaNato wurden beide markiert. Vielen Dank an alle, die abgestimmt haben."
+ ],
+ "Cleaned up multiple Audio Streaming sections and added new ones to improve organization, including:": [
+  "清理了多个音频流媒体板块并添加了新板块以优化组织结构，包括：",
+  "整理された複数のオーディオストリーミングセクションと、整理を改善するために追加された新しいセクション：",
+  "여러 오디오 스트리밍 섹션을 정리하고 조직력을 개선하기 위해 새로운 섹션을 추가했습니다:",
+  "Se han limpiado varias secciones de streaming de audio y se han añadido nuevas para mejorar la organización, incluyendo:",
+  "Nettoyage de plusieurs sections de streaming audio et ajout de nouvelles sections pour améliorer l'organisation, notamment :",
+  "Mehrere Audio-Streaming-Bereiche wurden bereinigt und neue hinzugefügt, um die Organisation zu verbessern, darunter:"
+ ],
+ "Thank you to @AnarchyDR for this work.": [
+  "感谢 @AnarchyDR 的工作。",
+  "@AnarchyDR 氏の作業に感謝します。",
+  "@AnarchyDR 님의 작업에 감사드립니다.",
+  "Gracias a @AnarchyDR por este trabajo.",
+  "Merci à @AnarchyDR pour ce travail.",
+  "Danke an @AnarchyDR für diese Arbeit."
+ ],
+ "Updated the": [
+  "更新了",
+  "更新しました",
+  "업데이트되었습니다",
+  "Actualizado el",
+  "Mis à jour le",
+  "Aktualisierte"
+ ],
+ "Table of Contents to make it less cluttered and easier to navigate.": [
+  "目录，使其不再杂乱，更易于导航。",
+  "目次を整理し、煩雑さを軽減してナビゲートしやすくしました。",
+  "목차를 업데이트하여 덜 복잡하고 탐색하기 쉽게 만들었습니다.",
+  "Índice para que sea menos desordenado y más fácil de navegar.",
+  "Table des matières pour la rendre moins encombrée et plus facile à naviguer.",
+  "Inhaltsverzeichnis, um es weniger unübersichtlich und einfacher zu navigieren zu machen."
+ ],
+ "Cleaned up": [
+  "清理了",
+  "整理しました",
+  "정리했습니다",
+  "Limpieza de",
+  "Nettoyage de",
+  "Bereinigung von"
+ ],
+ "fixed labels, removed dead sites, and moved any sites only serving as EmulatorJS / NeptunJS frontends to storage.": [
+  "修复了标签，移除了失效网站，并将仅作为 EmulatorJS / NeptunJS 前端的网站移至存储区。",
+  "ラベルを修正し、機能していないサイトを削除し、EmulatorJS / NeptunJS のフロントエンドとしてのみ機能しているサイトをストレージに移動しました。",
+  "라벨을 수정하고, 죽은 사이트를 제거했으며, EmulatorJS / NeptunJS 프론트엔드로만 작동하는 사이트를 저장소로 이동했습니다.",
+  "etiquetas corregidas, sitios muertos eliminados y cualquier sitio que solo sirva como frontend de EmulatorJS / NeptunJS movido a almacenamiento.",
+  "étiquettes corrigées, suppression des sites morts et déplacement de tout site servant uniquement de frontend EmulatorJS / NeptunJS vers le stockage.",
+  "korrigierte Labels, entfernte tote Seiten und alle Seiten, die nur als EmulatorJS / NeptunJS-Frontends dienen, in den Speicher verschoben."
+ ],
+ "We removed the \"No Torrenting\" label from Proton VPN as you can now set it up with an OpenVPN config that allows you to torrent for free. Note that these expire and must be regenerated periodically. The guide is listed next to": [
+  "我们从 Proton VPN 中移除了“禁止 BT 下载”标签，因为您现在可以使用允许免费进行 BT 下载的 OpenVPN 配置进行设置。请注意，这些配置会过期，必须定期重新生成。指南列在",
+  "「No Torrenting」ラベルを Proton VPN から削除しました。OpenVPN 設定を使用して、無料で torrent を利用できるようになりました。なお、これらは期限切れになるため、定期的に再生成する必要があります。ガイドは次へ記載されています：",
+  "Proton VPN에서 \"No Torrenting\" 라벨을 제거했습니다. 이제 무료로 토렌트를 사용할 수 있는 OpenVPN 설정으로 구성할 수 있습니다. 이 설정은 만료되므로 주기적으로 재생성해야 한다는 점에 유의하십시오. 가이드는 다음 옆에 나열되어 있습니다:",
+  "Hemos eliminado la etiqueta \"No Torrenting\" de Proton VPN, ya que ahora puedes configurarlo con una configuración de OpenVPN que te permite descargar torrents de forma gratuita. Ten en cuenta que estas expiran y deben regenerarse periódicamente. La guía se encuentra junto a",
+  "Nous avons supprimé l'étiquette « No Torrenting » de Proton VPN car vous pouvez désormais le configurer avec une configuration OpenVPN qui vous permet de télécharger des torrents gratuitement. Notez que celles-ci expirent et doivent être régénérées périodiquement. Le guide est répertorié à côté de",
+  "Wir haben das Label „No Torrenting“ von Proton VPN entfernt, da Sie es nun mit einer OpenVPN-Konfiguration einrichten können, die das Torrenting kostenlos ermöglicht. Bitte beachten Sie, dass diese ablaufen und regelmäßig neu generiert werden müssen. Die Anleitung ist neben aufgeführt:"
+ ],
+ "TY to Wispy and others for figuring this out.": [
+  "感谢 Wispy 及其他发现此方法的人。",
+  "Wispy 氏をはじめ、これを発見してくれた方々に感謝します。",
+  "Wispy 및 이를 알아낸 다른 분들께 감사드립니다.",
+  "Gracias a Wispy y a otros por descubrir esto.",
+  "Merci à Wispy et aux autres pour avoir trouvé cela.",
+  "Danke an Wispy und andere für das Entdecken dieser Lösung."
+ ],
+ "section to Gaming.": [
+  "游戏部分。",
+  "Gaming セクション。",
+  "Gaming 섹션.",
+  "la sección de Gaming.",
+  "la section Gaming.",
+  "dem Bereich Gaming."
+ ],
+ "Fixed messy formatting in Game Optimization.": [
+  "修复了游戏优化中的混乱格式。",
+  "Game Optimization の乱れたフォーマットを修正しました。",
+  "Game Optimization의 지저분한 형식을 수정했습니다.",
+  "Se corrigió el formato desordenado en Game Optimization.",
+  "Correction du formatage désordonné dans Game Optimization.",
+  "Unordentliches Format in Game Optimization behoben."
+ ],
+ "Stars Added ⭐": [
+  "添加了星标 ⭐",
+  "スターを追加 ⭐",
+  "별 추가됨 ⭐",
+  "Estrellas añadidas ⭐",
+  "Étoiles ajoutées ⭐",
+  "Sterne hinzugefügt ⭐"
+ ],
+ "Starred": [
+  "已加星标",
+  "スター付き",
+  "즐겨찾기됨",
+  "Marcado con estrella",
+  "Étoilé",
+  "Markiert"
+ ],
+ "in Download Managers. Open-source, fast, cross-platform, supports resumable downloads, and has an active dev team.": [
+  "在下载管理器中。开源、快速、跨平台、支持断点续传，并拥有活跃的开发团队。",
+  "ダウンロードマネージャーにて。オープンソース、高速、クロスプラットフォーム、レジューム機能に対応、アクティブな開発チームが運営。",
+  "다운로드 관리자에서. 오픈 소스, 빠름, 크로스 플랫폼, 이어받기 지원, 활발한 개발 팀 보유.",
+  "en los Gestores de Descargas. Código abierto, rápido, multiplataforma, admite descargas reanudables y cuenta con un equipo de desarrollo activo.",
+  "dans les Gestionnaires de téléchargement. Open-source, rapide, multiplateforme, prend en charge les téléchargements reprenables et dispose d'une équipe de développement active.",
+  "in Download-Managern. Open Source, schnell, plattformübergreifend, unterstützt fortsetzbare Downloads und verfügt über ein aktives Entwicklerteam."
+ ],
+ "Bumped": [
+  "顶贴",
+  "Bump",
+  "Bump",
+  "Bump",
+  "Bump",
+  "Bump"
+ ],
+ "to the new #1 spot over Myrient in ROM sites. Croc covers multiple sites, has a better UI, and a new \"rompack\" feature.": [
+  "在 ROM 网站上超越 Myrient 成为新的第一名。Croc 覆盖了多个网站，拥有更好的 UI，以及全新的 \"rompack\" 功能。",
+  "ROMサイトでMyrientを抜き、新たに第1位に。Crocは複数のサイトをカバーし、より優れたUIと新しい「rompack」機能を備えています。",
+  "ROM 사이트에서 Myrient를 제치고 새로운 1위를 차지했습니다. Croc은 여러 사이트를 지원하며, 더 나은 UI와 새로운 \"rompack\" 기능을 갖추고 있습니다.",
+  "en el puesto número 1 de los sitios de ROM, superando a Myrient. Croc cubre múltiples sitios, tiene una mejor interfaz de usuario y una nueva función \"rompack\".",
+  "à la nouvelle première place devant Myrient sur les sites de ROM. Croc couvre plusieurs sites, possède une meilleure interface utilisateur et une nouvelle fonctionnalité \"rompack\".",
+  "auf Platz 1 der ROM-Seiten, vor Myrient. Croc deckt mehrere Seiten ab, hat ein besseres UI und eine neue „rompack“-Funktion."
+ ],
+ "in Torrent Streaming Apps. A feature-rich new client with addons similar to Stremio (like Torrentio), Jackett integration, and Debrid support.": [
+  "在 Torrent 流媒体应用中。一个功能丰富的全新客户端，具有类似于 Stremio（如 Torrentio）的插件、Jackett 集成和 Debrid 支持。",
+  "Torrentストリーミングアプリにて。Stremio（Torrentioなど）に似たアドオン、Jackett統合、Debridサポートを備えた、機能豊富な新しいクライアント。",
+  "Torrent 스트리밍 앱에서. Stremio(Torrentio와 유사)와 같은 애드온, Jackett 통합 및 Debrid 지원을 갖춘 기능이 풍부한 새로운 클라이언트입니다.",
+  "en aplicaciones de streaming por Torrent. Un nuevo cliente rico en funciones con complementos similares a Stremio (como Torrentio), integración de Jackett y soporte para Debrid.",
+  "dans les applications de streaming Torrent. Un nouveau client riche en fonctionnalités avec des modules complémentaires similaires à Stremio (comme Torrentio), l'intégration de Jackett et la prise en charge de Debrid.",
+  "in Torrent-Streaming-Apps. Ein funktionsreicher neuer Client mit Add-ons ähnlich wie Stremio (wie Torrentio), Jackett-Integration und Debrid-Unterstützung."
+ ],
+ "in Specialized Chatbots. Excellent for document-based chatting and note-taking. It handles audio/video overviews well and can generate quizzes and flashcards.": [
+  "在专业聊天机器人中。非常适合基于文档的聊天和笔记记录。它能很好地处理音频/视频概览，并可以生成测验和闪卡。",
+  "特化型チャットボットにて。ドキュメントベースのチャットやノート作成に最適。音声/動画の概要把握にも優れ、クイズやフラッシュカードの生成も可能です。",
+  "전문 채팅 봇 분야에서. 문서 기반 채팅 및 노트 필기에 탁월합니다. 오디오/비디오 개요를 잘 처리하며 퀴즈와 플래시카드를 생성할 수 있습니다.",
+  "en chatbots especializados. Excelente para el chat basado en documentos y la toma de notas. Maneja bien los resúmenes de audio/video y puede generar cuestionarios y tarjetas de memoria.",
+  "dans les chatbots spécialisés. Excellent pour le chat basé sur des documents et la prise de notes. Il gère bien les résumés audio/vidéo et peut générer des quiz et des flashcards.",
+  "bei spezialisierten Chatbots. Hervorragend für das Chatten auf Dokumentenbasis und das Notizenmachen. Es verarbeitet Audio-/Video-Übersichten gut und kann Quizze und Karteikarten erstellen."
+ ],
+ "in Anime Streaming. Features a nice UI and utilizes unique, fast hosts.": [
+  "在动漫流媒体中。拥有精美的 UI 并利用独特的快速主机。",
+  "アニメストリーミングにて。優れたUIを備え、ユニークで高速なホストを活用しています。",
+  "애니메이션 스트리밍에서. 멋진 UI를 갖추고 있으며 독특하고 빠른 호스트를 활용합니다.",
+  "en streaming de anime. Cuenta con una interfaz de usuario agradable y utiliza hosts únicos y rápidos.",
+  "dans le streaming d'anime. Présente une belle interface utilisateur et utilise des hôtes uniques et rapides.",
+  "beim Anime-Streaming. Verfügt über ein schönes UI und nutzt einzigartige, schnelle Hosts."
+ ],
+ "in Live TV / Sports. Fast streams, huge library, and solid quality. Note that Darkness TV is the original; PlayTorrio has improved the UI.": [
+  "在电视直播 / 体育中。流媒体速度快，库庞大，质量稳定。请注意 Darkness TV 是原版；PlayTorrio 改进了 UI。",
+  "ライブTV / スポーツにて。高速ストリーム、膨大なライブラリ、そして安定した品質。Darkness TVがオリジナルであり、PlayTorrioはUIを改善しています。",
+  "라이브 TV / 스포츠에서. 빠른 스트림, 방대한 라이브러리, 그리고 탄탄한 품질. Darkness TV가 원본이며, PlayTorrio는 UI를 개선했습니다.",
+  "en TV en vivo / Deportes. Transmisiones rápidas, una biblioteca enorme y una calidad sólida. Ten en cuenta que Darkness TV es el original; PlayTorrio ha mejorado la interfaz de usuario.",
+  "en TV en direct / Sport. Flux rapides, une immense bibliothèque et une qualité solide. Notez que Darkness TV est l'original ; PlayTorrio a amélioré l'interface utilisateur.",
+  "bei Live-TV / Sport. Schnelle Streams, riesige Bibliothek und solide Qualität. Beachten Sie, dass Darkness TV das Original ist; PlayTorrio hat das UI verbessert."
+ ],
+ "in Linux Gaming. An excellent launcher for Epic, GOG, and Prime games; currently better maintained than Lutris.": [
+  "在 Linux 游戏领域。一个出色的 Epic、GOG 和 Prime 游戏启动器；目前维护程度比 Lutris 更好。",
+  "Linuxゲーミングにて。Epic、GOG、Primeゲーム向けの優れたランチャー。現在、Lutrisよりもメンテナンスが行き届いています。",
+  "Linux 게임에서. Epic, GOG 및 Prime 게임을 위한 탁월한 런처입니다. 현재 Lutris보다 유지 관리가 더 잘 되고 있습니다.",
+  "en juegos de Linux. Un excelente lanzador para juegos de Epic, GOG y Prime; actualmente mejor mantenido que Lutris.",
+  "dans le gaming Linux. Un excellent lanceur pour les jeux Epic, GOG et Prime ; actuellement mieux maintenu que Lutris.",
+  "beim Linux-Gaming. Ein ausgezeichneter Launcher für Epic-, GOG- und Prime-Spiele; derzeit besser gepflegt als Lutris."
+ ],
+ "in Reading Recommendations. A comic-focused review and rating aggregator, similar to Metacritic.": [
+  "在阅读推荐中。一个专注于漫画的评论和评分聚合器，类似于 Metacritic。",
+  "「読書のおすすめ」に。Metacriticに似た、コミックに特化したレビュー・評価集計サイト。",
+  "독서 추천에. Metacritic과 유사한 만화 중심의 리뷰 및 평점 애그리게이터.",
+  "en Recomendaciones de Lectura. Un agregador de reseñas y calificaciones centrado en cómics, similar a Metacritic.",
+  "dans Recommandations de lecture. Un agrégateur de critiques et de notes axé sur les bandes dessinées, similaire à Metacritic.",
+  "in Leseempfehlungen. Ein auf Comics spezialisierter Rezensions- und Bewertungsaggregator, ähnlich wie Metacritic."
+ ],
+ "in ROM Sites. A long-standing site with a massive library and fast hosts.": [
+  "在 ROM 站点中。一个拥有海量库和快速主机的老牌网站。",
+  "「ROMサイト」に。膨大なライブラリと高速なホストを備えた、長年続くサイト。",
+  "ROM 사이트에. 방대한 라이브러리와 빠른 호스트를 보유한 유서 깊은 사이트.",
+  "en Sitios de ROM. Un sitio de larga trayectoria con una biblioteca masiva y hosts rápidos.",
+  "dans Sites ROM. Un site de longue date avec une bibliothèque massive et des hôtes rapides.",
+  "in ROM-Seiten. Eine langjährige Website mit einer riesigen Bibliothek und schnellen Hosts."
+ ],
+ "in Live Sports. An aggregator with numerous hosts, a clean UI, and coverage for most major events.": [
+  "在体育直播中。一个拥有众多主机、界面整洁且覆盖大多数重大赛事的聚合器。",
+  "「ライブスポーツ」に。多数のホスト、クリーンなUI、そしてほとんどの主要イベントをカバーするアグリゲーター。",
+  "라이브 스포츠에. 수많은 호스트, 깔끔한 UI, 대부분의 주요 이벤트를 다루는 애그리게이터.",
+  "en Deportes en vivo. Un agregador con numerosos hosts, una interfaz limpia y cobertura de la mayoría de los eventos importantes.",
+  "dans Sports en direct. Un agrégateur avec de nombreux hôtes, une interface épurée et une couverture de la plupart des événements majeurs.",
+  "in Live-Sport. Ein Aggregator mit zahlreichen Hosts, einer sauberen Benutzeroberfläche und Abdeckung der meisten großen Ereignisse."
+ ],
+ "Things Removed": [
+  "移除的内容",
+  "削除されたもの",
+  "삭제된 항목",
+  "Cosas eliminadas",
+  "Éléments supprimés",
+  "Entfernte Dinge"
+ ],
+ "Removed DramaGo as they seem to have shut down.": [
+  "移除了 DramaGo，因为他们似乎已经关闭了。",
+  "DramaGoは閉鎖されたと思われるため、削除しました。",
+  "DramaGo를 제거했습니다. 서비스가 종료된 것으로 보입니다.",
+  "Se eliminó DramaGo ya que parece haber cerrado.",
+  "Suppression de DramaGo car ils semblent avoir fermé.",
+  "DramaGo wurde entfernt, da sie anscheinend geschlossen haben."
+ ],
+ "Unstarred Character.AI due to the ongoing removal of popular characters and user dissatisfaction with increasing restrictions/filters.": [
+  "取消了 Character.AI 的星标，因为热门角色不断被移除，且用户对日益增加的限制/过滤器感到不满。",
+  "人気キャラクターの継続的な削除と、制限・フィルターの増加に対するユーザーの不満により、Character.AIのスターを解除しました。",
+  "인기 캐릭터의 지속적인 삭제와 점점 늘어나는 제한/필터에 대한 사용자 불만으로 인해 Character.AI의 별표를 해제했습니다.",
+  "Se quitó la estrella a Character.AI debido a la eliminación continua de personajes populares y la insatisfacción de los usuarios con el aumento de las restricciones/filtros.",
+  "Retrait de l'étoile de Character.AI en raison de la suppression continue de personnages populaires et de l'insatisfaction des utilisateurs face à l'augmentation des restrictions/filtres.",
+  "Character.AI wurde nicht mehr markiert, da beliebte Charaktere fortlaufend entfernt werden und die Nutzer mit den zunehmenden Einschränkungen/Filtern unzufrieden sind."
+ ],
+ "Help Heal • Sep 11": [
+  "帮助治愈 • 9月11日",
+  "癒しの助け • 9月11日",
+  "치유를 돕기 • 9월 11일",
+  "Ayuda a sanar • 11 de sep.",
+  "Aider à guérir • 11 sept.",
+  "Hilfe beim Heilen • 11. Sep."
+ ],
+ "People always want to know what the point of life is. Why are they on earth? What are we doing here? What's our purpose?": [
+  "人们总是想知道生命的意义是什么。他们为什么在地球上？我们在做什么？我们的目的是什么？",
+  "人々は常に、人生の意味は何なのかを知りたがります。なぜ地球にいるのか？私たちはここで何をしているのか？私たちの目的は何なのか？",
+  "사람들은 항상 삶의 의미가 무엇인지 알고 싶어 합니다. 왜 지구에 있는 걸까요? 우리는 여기서 무엇을 하고 있는 걸까요? 우리의 목적은 무엇일까요?",
+  "La gente siempre quiere saber cuál es el sentido de la vida. ¿Por qué están en la Tierra? ¿Qué estamos haciendo aquí? ¿Cuál es nuestro propósito?",
+  "Les gens veulent toujours savoir quel est le sens de la vie. Pourquoi sont-ils sur Terre ? Que faisons-nous ici ? Quel est notre but ?",
+  "Die Menschen wollen immer wissen, worin der Sinn des Lebens besteht. Warum sind sie auf der Erde? Was machen wir hier? Was ist unser Zweck?"
+ ],
+ "What's the point?": [
+  "意义何在？",
+  "何の意味があるのか？",
+  "意义何在？",
+  "¿Cuál es el punto?",
+  "Quel est l'intérêt ?",
+  "Was ist der Sinn?"
+ ],
+ "For most of my life, I didn't really have any answer, but as I got older, I realized, things weren't about me. I took a step back, and recognized a much bigger picture we're all a part of, and I now know exactly why we're here on earth.": [
+  "在我生命中的大部分时间里，我并没有真正的答案，但随着年龄的增长，我意识到，事情并不关乎我。我退后一步，认识到了我们所有人都是其中的一部分，一个更宏大的图景，而我现在确切地知道我们为什么来到地球上。",
+  "人生の大半、本当の答えは見つからなかった。しかし、年を重ねるにつれ、物事は自分自身のためだけではないと気づいた。一歩引いて見てみると、私たち全員がその一部である、もっと大きな全体像が見えてきた。そして今、私たちはなぜこの地球にいるのか、その理由をはっきりと理解している。",
+  "在我生命的大部分时间里，我并没有真正的答案，但随着年龄的增长，我意识到，事情并不关乎我。我退后一步，认识到了我们所有人都是其中的一部分，一个更宏大的图景，而我现在确切地知道我们为什么来到地球上。",
+  "Durante la mayor parte de mi vida, realmente no tenía ninguna respuesta, pero a medida que envejecí, me di cuenta de que las cosas no se trataban de mí. Di un paso atrás y reconocí un panorama mucho más amplio del que todos formamos parte, y ahora sé exactamente por qué estamos aquí en la tierra.",
+  "Pendant la majeure partie de ma vie, je n'avais pas vraiment de réponse, mais en vieillissant, j'ai réalisé que les choses ne tournaient pas autour de moi. J'ai pris du recul et j'ai reconnu un tableau bien plus vaste dont nous faisons tous partie, et je sais maintenant exactement pourquoi nous sommes ici sur terre.",
+  "Den Großteil meines Lebens hatte ich keine wirkliche Antwort, aber als ich älter wurde, wurde mir klar, dass es nicht um mich ging. Ich trat einen Schritt zurück und erkannte ein viel größeres Gesamtbild, dessen wir alle Teil sind, und jetzt weiß ich genau, warum wir hier auf der Erde sind."
+ ],
+ "As a human, you have a powerful ability, to calm, heal, and help those around you. You have the ability to protect both the people in our world, and the planet itself from harm and distress.": [
+  "作为一个人类，你拥有一种强大的能力，去安抚、治愈和帮助你周围的人。你有能力保护这个世界的人们以及地球本身免受伤害和痛苦。",
+  "人間として、あなたには周囲の人々を落ち着かせ、癒やし、助けるという強力な能力があります。あなたは、この世界の人々と地球そのものの両方を、危害や苦しみから守る能力を持っているのです。",
+  "作为一个人类，你拥有一种强大的能力，去安抚、治愈和帮助你周围的人。你有能力保护这个世界的人们以及地球本身免受伤害和痛苦。",
+  "Como ser humano, tienes una capacidad poderosa para calmar, sanar y ayudar a quienes te rodean. Tienes la capacidad de proteger tanto a las personas de nuestro mundo como al planeta mismo de los daños y la angustia.",
+  "En tant qu'être humain, tu possèdes une capacité puissante de calmer, de guérir et d'aider ceux qui t'entourent. Tu as la capacité de protéger à la fois les habitants de notre monde et la planète elle-même des dommages et de la détresse.",
+  "Als Mensch hast du die kraftvolle Fähigkeit, die Menschen um dich herum zu beruhigen, zu heilen und zu helfen. Du hast die Fähigkeit, sowohl die Menschen in unserer Welt als auch den Planeten selbst vor Schaden und Leid zu schützen."
+ ],
+ "I know there is a huge amount of pain in our world, a lot of anger, a lot of sadness, and believe me when I say, I share the same feelings. However I believe it's important that we each learn to": [
+  "我知道我们的世界充满了巨大的痛苦、愤怒和悲伤，请相信我，我也感同身受。然而，我认为重要的是我们每个人都要学会",
+  "世界には膨大な痛み、怒り、悲しみがあることを知っています。そして、私自身も同じ感情を抱いていることを信じてください。しかし、私たち一人ひとりが、次のようなことを学ぶことが重要だと信じています。",
+  "我知道我们的世界充满了巨大的痛苦、愤怒和悲伤，请相信我，我也感同身受。然而，我认为重要的是我们每个人都要学会",
+  "Sé que hay una enorme cantidad de dolor en nuestro mundo, mucha ira, mucha tristeza, y créeme cuando digo que comparto esos mismos sentimientos. Sin embargo, creo que es importante que cada uno de nosotros aprenda a",
+  "Je sais qu'il y a une immense quantité de douleur dans notre monde, beaucoup de colère, beaucoup de tristesse, et crois-moi quand je dis que je partage ces mêmes sentiments. Cependant, je pense qu'il est important que chacun d'entre nous apprenne à",
+  "Ich weiß, dass es in unserer Welt eine enorme Menge an Schmerz gibt, viel Wut, viel Traurigkeit, und glaub mir, wenn ich sage, dass ich dieselben Gefühle teile. Ich glaube jedoch, dass es wichtig ist, dass wir jeder lernen,"
+ ],
+ "harness that energy into things that are positive and kind": [
+  "将这种能量转化为积极和善良的事物",
+  "そのエネルギーを、ネガティブなものではなく、ポジティブで優しいものへと変えていくこと。",
+  "将这种能量转化为积极和善良的事物",
+  "canalizar esa energía hacia cosas que sean positivas y amables",
+  "canaliser cette énergie vers des choses positives et bienveillantes",
+  "diese Energie in etwas Positives und Gutes umzuwandeln,"
+ ],
+ "not negative or evil.": [
+  "而不是消极或邪恶的事物。",
+  "ネガティブなことや悪意のあることではなく。",
+  "而不是消极或邪恶的事物。",
+  "no negativas o malvadas.",
+  "et non négatives ou malveillantes.",
+  "und nicht in etwas Negatives oder Böses."
+ ],
+ "Remember that a lot of who you are, is your ability to experience things outside of yourself": [
+  "请记住，你很大一部分的自我，在于你体验自身之外事物的能力",
+  "忘れないでください。あなたの本質のかなりの部分は、自分自身以外のものを経験する能力にあるということを。",
+  "请记住，你很大一部分的自我，在于你体验自身之外事物的能力",
+  "Recuerda que gran parte de lo que eres es tu capacidad de experimentar cosas fuera de ti mismo",
+  "Rappelle-toi qu'une grande partie de ce que tu es réside dans ta capacité à expérimenter des choses en dehors de toi-même",
+  "Denk daran, dass ein großer Teil dessen, was du bist, in deiner Fähigkeit liegt, Dinge außerhalb deiner selbst zu erfahren"
+ ],
+ "including other humans.": [
+  "包括其他人类。",
+  "他の人間も含めて。",
+  "包括其他人类。",
+  "incluyendo a otros seres humanos.",
+  "y les autres humains.",
+  "einschließlich anderer Menschen."
+ ],
+ "They are a direct and immediate part of your own reality. Treat their struggles and woes as if they were your own, don't leave people behind, don't leave people unloved. As frustrating as the world can be, it is worth protecting, it is worth loving, it is worth healing together.": [
+  "他们是你自身现实中直接且即时的一部分。将他们的挣扎和苦难视为你自己的，不要抛弃他人，不要让人们感受不到爱。无论世界多么令人沮丧，它都值得保护，值得去爱，值得共同治愈。",
+  "彼らはあなた自身の現実の直接的かつ即時的な一部です。彼らの苦しみや悲しみを自分自身のものとして扱い、人々を置き去りにせず、愛されないままにしないでください。世界がいかに苛立たしいものであっても、守る価値があり、愛する価値があり、共に癒やす価値があるのです。",
+  "그들은 당신 자신의 현실의 직접적이고 즉각적인 일부입니다. 그들의 투쟁과 고통을 당신 자신의 것처럼 대하십시오. 사람들을 뒤에 남겨두지 말고, 사랑받지 못하는 상태로 두지 마십시오. 세상이 아무리 좌절스러울지라도, 세상은 보호할 가치가 있고, 사랑할 가치가 있으며, 함께 치유할 가치가 있습니다.",
+  "Son una parte directa e inmediata de tu propia realidad. Trata sus luchas y penas como si fueran las tuyas, no dejes atrás a la gente, no dejes a las personas sin amor.",
+  "Ils font partie directe et immédiate de votre propre réalité. Traitez leurs luttes et leurs malheurs comme s'ils étaient les vôtres, ne laissez pas les gens derrière vous, ne laissez pas les gens sans amour.",
+  "Sie sind ein direkter und unmittelbarer Teil deiner eigenen Realität. Behandle ihre Kämpfe und Leiden so, als wären sie deine eigenen, lass niemanden zurück, lass niemanden ungeliebt."
+ ],
+ "Life is a beautiful, magnificent thing, even to a jellyfish... The trouble is you won't fight. You've given in, continually dwelling on sickness and death. But there's something just as inevitable as death, and that's life. Life, life, life. Think of all the power that's in the universe, moving the earth, growing the trees. That's the same power within you if you only have the courage and the will to use it.\"": [
+  "生命是美丽而壮丽的，即使是对一只水母来说……问题在于你不会战斗。你屈服了，不断地沉溺于疾病和死亡。但有一种东西和死亡一样不可避免，那就是生命。生命，生命，生命。想想宇宙中所有的力量，推动着地球，生长着树木。只要你有勇气和意志去使用它，那也是你内在的力量。",
+  "生命は美しく、壮大なものです、たとえクラゲであっても……問題は、あなたが戦おうとしないことです。あなたは屈服し、絶えず病と死に耽っています。しかし、死と同じくらい避けられないものがあります。それは生命です。生命、生命、生命。地球を動かし、木々を成長させる、宇宙にあるすべての力を考えてみてください。勇気と意志さえあれば、それはあなたの中にあるのと同じ力なのです。",
+  "삶은 아름답고 장엄한 것입니다, 해파리에게조차도... 문제는 당신이 싸우지 않는다는 것입니다. 당신은 병과 죽음에 끊임없이 몰두하며 굴복했습니다. 하지만 죽음만큼이나 피할 수 없는 것이 있습니다, 그것은 바로 삶입니다. 삶, 삶, 삶. 지구를 움직이고 나무를 키우는 우주의 모든 힘을 생각해 보십시오. 당신에게 그것을 사용할 용기와 의지만 있다면, 그것은 당신 안에 있는 것과 똑같은 힘입니다.",
+  "La vida es algo hermoso y magnífico, incluso para una medusa... El problema es que no lucharás. Te has rendido, viviendo continuamente en la enfermedad y la muerte. Pero hay algo tan inevitable como la muerte, y eso es la vida. La vida, la vida, la vida. Piensa en todo el poder que hay en el universo, moviendo la tierra, haciendo crecer los árboles. Ese es el mismo poder que hay dentro de ti si tan solo tienes el valor y la voluntad de usarlo.",
+  "La vie est une chose belle et magnifique, même pour une méduse... Le problème est que vous ne vous battrez pas. Vous avez cédé, vivant continuellement dans la maladie et la mort. Mais il y a quelque chose d'aussi inévitable que la mort, et c'est la vie. La vie, la vie, la vie. Pensez à toute la puissance qui est dans l'univers, faisant bouger la terre, faisant pousser les arbres. C'est la même puissance qui est en vous si seulement vous avez le courage et la volonté de l'utiliser.",
+  "Das Leben ist eine schöne, prächtige Sache, selbst für eine Qualle... Das Problem ist, dass du nicht kämpfen wirst. Du hast aufgegeben und verharst ständig in Krankheit und Tod. Aber es gibt etwas, das ebenso unvermeidlich ist wie der Tod, und das ist das Leben. Das Leben, das Leben, das Leben. Denk an all die Kraft, die im Universum steckt, die die Erde bewegt, die die Bäume wachsen lässt. Das ist dieselbe Kraft in dir, wenn du nur den Mut und den Willen hast, sie zu nutzen."
+ ],
+ "Charlie Chaplin, Limelight 1952": [
+  "Charlie Chaplin, Limelight 1952",
+  "チャップリン, Limelight 1952",
+  "찰리 채플린, Limelight 1952",
+  "Charlie Chaplin, Limelight 1952",
+  "Charlie Chaplin, Limelight 1952",
+  "Charlie Chaplin, Limelight 1952"
  ]
 }
