@@ -1,0 +1,8 @@
+dist/
+.env*
+.wrangler/
+*.local.*
+__pycache__/
+node_modules/
+.cloudflare/
+wrangler.toml

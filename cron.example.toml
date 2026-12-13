@@ -1,0 +1,14 @@
+name = "fmhy-global-sync"
+main = "sync.mjs"
+compatibility_date = "2026-06-01"
+workers_dev = false
+preview_urls = false
+[triggers]
+crons = ["10,30,50 * * * *"]
+[ai]
+binding = "AI"
+[vars]
+ORIGIN = "https://fmhy-global.pages.dev"
+[[kv_namespaces]]
+binding = "DATA"
+id = "YOUR_KV_NAMESPACE_ID"
