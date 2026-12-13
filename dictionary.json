@@ -122326,5 +122326,389 @@
   "Herramientas de zsh",
   "Outils zsh",
   "zsh-Tools"
+ ],
+ "Literary Awards Database": [
+  "文学奖数据库",
+  "文学賞データベース",
+  "문학상 데이터베이스",
+  "Base de datos de premios literarios",
+  "Base de données de prix littéraires",
+  "Literaturpreis-Datenbank"
+ ],
+ "Online YT-DL Downloader": [
+  "在线 YT-DL 下载器",
+  "オンライン YT-DL ダウンローダー",
+  "온라인 YT-DL 다운로더",
+  "Descargador YT-DL en línea",
+  "Téléchargeur YT-DL en ligne",
+  "Online YT-DL Downloader"
+ ],
+ "Streaming Multiplayer Games / Matchmaking / Tournaments / Signup Required": [
+  "流媒体多人游戏 / 匹配 / 锦标赛 / 需要注册",
+  "ストリーミング・マルチプレイヤーゲーム / マッチメイキング / トーナメント / サインアップが必要",
+  "스트리밍 멀티플레이어 게임 / 매치메이킹 / 토너먼트 / 가입 필요",
+  "Juegos multijugador en streaming / Emparejamiento / Torneos / Requiere registro",
+  "Jeux multijoueurs en streaming / Matchmaking / Tournois / Inscription requise",
+  "Streaming-Multiplayer-Spiele / Matchmaking / Turniere / Anmeldung erforderlich"
+ ],
+ "Kitsune": [
+  "Kitsune",
+  "Kitsune",
+  "Kitsune",
+  "Kitsune",
+  "Kitsune",
+  "Kitsune"
+ ],
+ "MyBib": [
+  "MyBib",
+  "MyBib",
+  "MyBib",
+  "MyBib",
+  "MyBib",
+  "MyBib"
+ ],
+ "Citation Generators / Chrome": [
+  "引用生成器 / Chrome",
+  "引用ジェネレーター / Chrome",
+  "인용 생성기 / Chrome",
+  "Generadores de citas / Chrome",
+  "Générateurs de citations / Chrome",
+  "Zitierhilfen / Chrome"
+ ],
+ "Teoria": [
+  "Teoria",
+  "Teoria",
+  "Teoria",
+  "Teoria",
+  "Teoria",
+  "Teoria"
+ ],
+ "Plik": [
+  "Plik",
+  "Plik",
+  "Plik",
+  "Plik",
+  "Plik",
+  "Plik"
+ ],
+ "HTTP Downloader": [
+  "HTTP 下载器",
+  "HTTP ダウンローダー",
+  "HTTP 다운로더",
+  "Descargador HTTP",
+  "Téléchargeur HTTP",
+  "HTTP-Downloader"
+ ],
+ "Download Manager for HTTP / FTP / SFTP / Firefox / Chrome / Windows / GitHub": [
+  "HTTP / FTP / SFTP / Firefox / Chrome / Windows / GitHub 下载管理器",
+  "HTTP / FTP / SFTP / Firefox / Chrome / Windows / GitHub 用ダウンロードマネージャー",
+  "HTTP / FTP / SFTP / Firefox / Chrome / Windows / GitHub용 다운로드 매니저",
+  "Gestor de descargas para HTTP / FTP / SFTP / Firefox / Chrome / Windows / GitHub",
+  "Gestionnaire de téléchargement pour HTTP / FTP / SFTP / Firefox / Chrome / Windows / GitHub",
+  "Download-Manager für HTTP / FTP / SFTP / Firefox / Chrome / Windows / GitHub"
+ ],
+ "Cinevid": [
+  "Cinevid",
+  "Cinevid",
+  "Cinevid",
+  "Cinevid",
+  "Cinevid",
+  "Cinevid"
+ ],
+ "Status": [
+  "状态",
+  "ステータス",
+  "상태",
+  "Estado",
+  "Statut",
+  "Status"
+ ],
+ "TV / Sports / Status": [
+  "电视 / 体育 / 状态",
+  "TV / スポーツ / ステータス",
+  "TV / 스포츠 / 상태",
+  "TV / Deportes / Estado",
+  "TV / Sports / Statut",
+  "TV / Sport / Status"
+ ],
+ "CNVMP3": [
+  "CNVMP3",
+  "CNVMP3",
+  "CNVMP3",
+  "CNVMP3",
+  "CNVMP3",
+  "CNVMP3"
+ ],
+ "TorrentProject": [
+  "TorrentProject",
+  "TorrentProject",
+  "TorrentProject",
+  "TorrentProject",
+  "TorrentProject",
+  "TorrentProject"
+ ],
+ "Protect EU Digital Privacy • Sep 4": [
+  "保护欧盟数字隐私 • 9月4日",
+  "EUのデジタルプライバシーを保護 • 9月4日",
+  "EU 디지털 개인정보 보호 • 9월 4일",
+  "Proteja la privacidad digital de la UE • 4 de sep.",
+  "Protéger la confidentialité numérique de l'UE • 4 sept.",
+  "Schützen Sie die digitale Privatsphäre der EU • 4. Sep."
+ ],
+ "The EU (still) wants to scan your private messages and photos.": [
+  "欧盟（仍然）想要扫描您的私人消息和照片。",
+  "EU（依然）はあなたのプライベートなメッセージや写真をスキャンしたいと考えています。",
+  "EU(는 여전히) 당신의 개인 메시지와 사진을 스캔하기를 원합니다.",
+  "La UE (todavía) quiere escanear sus mensajes y fotos privados.",
+  "L'UE (veut toujours) scanner vos messages et photos privés.",
+  "Die EU (will immer noch) Ihre privaten Nachrichten und Fotos scannen."
+ ],
+ "The \"Chat Control\" proposal would mandate scanning of all private digital communications, including encrypted messages and photos. This threatens fundamental privacy rights and digital security for all EU citizens.": [
+  "“聊天控制”提案将强制扫描所有私人数字通信，包括加密消息和照片。这威胁到所有欧盟公民的基本隐私权和数字安全。",
+  "「チャット・コントロール」案は、暗号化されたメッセージや写真を含む、すべてのプライベートなデジタル通信のスキャンを義務付けるものです。これは、すべてのEU市民の基本的なプライバシー権とデジタルセキュリティを脅かすものです。",
+  "\"Chat Control\" 제안은 암호화된 메시지와 사진을 포함한 모든 개인 디지털 통신을 스캔하도록 의무화할 것입니다. 이는 모든 EU 시민의 기본적 프라이버시 권리와 디지털 보안을 위협합니다.",
+  "La propuesta de \"Chat Control\" obligaría a escanear todas las comunicaciones digitales privadas, incluidos los mensajes y fotos cifrados. Esto amenaza los derechos fundamentales a la privacidad y la seguridad digital de todos los ciudadanos de la UE.",
+  "La proposition « Chat Control » imposerait le scan de toutes les communications numériques privées, y compris les messages et les photos cryptés. Cela menace les droits fondamentaux à la vie privée et à la sécurité numérique de tous les citoyens de l'UE.",
+  "Der Vorschlag zur „Chat Control“ würde das Scannen sämtlicher privater digitaler Kommunikation vorschreiben, einschließlich verschlüsselter Nachrichten und Fotos. Dies bedroht die grundlegenden Privatsphäre-Rechte und die digitale Sicherheit aller EU-Bürger."
+ ],
+ "Every photo, every message, and every file you send will be automatically scanned—without your consent or suspicion. This is not about catching criminals; it is": [
+  "您发送的每一张照片、每一条消息和每一个文件都将被自动扫描——无需您的同意或怀疑。这并不是为了抓捕罪犯；这是",
+  "あなたが送るすべての写真、すべてのメッセージ、すべてのファイルが、同意や疑いなしに自動的にスキャンされます。これは犯罪者を捕まえるためのものではなく、",
+  "당신이 보내는 모든 사진, 모든 메시지, 모든 파일이 당신의 동의나 의심 없이 자동으로 스캔될 것입니다. 이것은 범죄자를 잡기 위한 것이 아니라,",
+  "Cada foto, cada mensaje y cada archivo que envíes será escaneado automáticamente, sin tu consentimiento ni sospecha. No se trata de atrapar criminales; se trata de",
+  "Chaque photo, chaque message et chaque fichier que vous envoyez sera automatiquement scanné — sans votre consentement ni soupçon. Il ne s'agit pas d'attraper des criminels ; il s'agit de",
+  "Jedes Foto, jede Nachricht und jede Datei, die Sie senden, wird automatisch gescannt – ohne Ihre Zustimmung oder einen Verdacht. Es geht nicht darum, Kriminelle zu fassen; es ist"
+ ],
+ "mass surveillance": [
+  "大规模监控",
+  "大量監視",
+  "대규모 감시",
+  "vigilancia masiva",
+  "surveillance de masse",
+  "Massenüberwachung"
+ ],
+ "imposed on all 450 million citizens of the European Union.": [
+  "强加给欧盟所有4.5亿公民。",
+  "EUの4億5000万人の全市民に課されるものです。",
+  "EU의 4억 5천만 명의 모든 시민에게 강요되는 것입니다.",
+  "impuesta a los 450 millones de ciudadanos de la Unión Europea.",
+  "imposée aux 450 millions de citoyens de l'Union européenne.",
+  "die allen 450 Millionen Bürgern der Europäischen Union aufgezwungen wird."
+ ],
+ "EU politicians": [
+  "欧盟政治家",
+  "EUの政治家",
+  "EU 정치인",
+  "Políticos de la UE",
+  "Les politiciens de l'UE",
+  "EU-Politiker"
+ ],
+ "exempt themselves": [
+  "使自己免于",
+  "自身を免除する",
+  "스스로를 면제한다",
+  "se eximen",
+  "s'exemptent",
+  "befreien sich selbst"
+ ],
+ "from this surveillance under \"professional secrecy\" rules. They get privacy. You and your family do not. If you're in the EU, please consider contacting Members of the European Parliament (MEPs) using the info provided on the site below:": [
+  "根据“职业保密”规则，免于这种监控。他们享有隐私。而您和您的家人却没有。如果您在欧盟，请考虑使用下方网站提供的联系方式联系欧洲议会议员 (MEPs)：",
+  "「職業上の秘密」規則に基づき、この監視から免除されます。彼らにはプライバシーがありますが、あなたやあなたの家族にはありません。EUにお住まいの方は、以下のサイトに記載されている情報を使用して、欧州議会議員 (MEP) に連絡することを検討してください。",
+  "\"직업적 비밀\" 규칙에 따라 이 감시로부터 면제됩니다. 그들은 프라이버시를 보장받지만, 당신과 당신의 가족은 그렇지 못합니다. 만약 당신이 EU에 있다면, 아래 사이트에 제공된 정보를 사용하여 유럽 의회 의원(MEP)에게 연락하는 것을 고려해 주십시오.",
+  "se eximen de esta vigilancia bajo las reglas de \"secreto profesional\". Ellos tienen privacidad. Usted y su familia no. Si se encuentra en la UE, considere ponerse en contacto con los Miembros del Parlamento Europeo (MEP) utilizando la información proporcionada en el sitio web a continuación:",
+  "s'exemptent de cette surveillance en vertu des règles de « secret professionnel ». Ils bénéficient de la vie privée. Pas vous, ni votre famille. Si vous êtes dans l'UE, veuillez envisager de contacter les députés européens (MEP) en utilisant les informations fournies sur le site ci-dessous :",
+  "von dieser Überwachung unter den Regeln des „Berufsgeheimnisses“. Sie erhalten Privatsphäre. Sie und Ihre Familie nicht. Wenn Sie in der EU sind, ziehen Sie bitte in Betracht, die Mitglieder des Europäischen Parlaments (MEPs) unter Verwendung der unten auf der Website angegebenen Informationen zu kontaktieren:"
+ ],
+ "There is also a Change.org petition": [
+  "还有一个 Change.org 请愿",
+  "Change.org の署名活動もあります",
+  "Change.org 청원이 있습니다",
+  "También hay una petición en Change.org",
+  "Il y a aussi une pétition sur Change.org",
+  "Es gibt auch eine Change.org-Petition"
+ ],
+ "if you'd like to sign it.": [
+  "如果你想签署的话。",
+  "署名したい場合は。",
+  "서명하고 싶으시다면.",
+  "si desea firmarla.",
+  "si vous souhaitez la signer.",
+  "wenn Sie sie unterzeichnen möchten."
+ ],
+ "Discussion:": [
+  "讨论：",
+  "議論：",
+  "토론:",
+  "Discusión:",
+  "Discussion :",
+  "Diskussion:"
+ ],
+ "Internet Archive was hacked • Oct 9": [
+  "Internet Archive 被黑客攻击 • 10月9日",
+  "Internet Archive がハッキングされました • 10月9日",
+  "Internet Archive가 해킹되었습니다 • 10월 9일",
+  "Internet Archive fue hackeado • 9 de oct.",
+  "Internet Archive a été piraté • 9 oct.",
+  "Internet Archive wurde gehackt • 9. Okt."
+ ],
+ "nbats": [
+  "nbats",
+  "nbats",
+  "nbats",
+  "nbats",
+  "nbats",
+  "nbats"
+ ],
+ "Internet Archive was hacked today, all 31 million accounts have had their details leaked. If you have an account it's": [
+  "Internet Archive 今天遭到黑客攻击，所有 3100 万个账户的详细信息已被泄露。如果您拥有账户，",
+  "Internet Archiveが今日ハッキングされ、3100万件すべての口座の詳細情報が流出しました。アカウントをお持ちの場合は、",
+  "Internet Archive가 오늘 해킹되어 3,100만 개의 모든 계정 정보가 유출되었습니다. 계정이 있다면",
+  "Internet Archive fue hackeado hoy, los detalles de las 31 millones de cuentas se han filtrado. Si tiene una cuenta,",
+  "Internet Archive a été piraté aujourd'hui, les détails de ses 31 millions de comptes ont été divulgués. Si vous avez un compte,",
+  "Internet Archive wurde heute gehackt, die Daten von allen 31 Millionen Konten wurden geleakt. Wenn Sie ein Konto haben,"
+ ],
+ "highly": [
+  "强烈",
+  "強く",
+  "매우",
+  "altamente",
+  "fortement",
+  "dringend"
+ ],
+ "recommended to change your password on the site, as well as anywhere else you are using the same login details.": [
+  "建议更改该网站上的密码，以及任何其他使用相同登录详情的地方。",
+  "サイト上のパスワード、および同じログイン情報を使用している他の場所のパスワードを変更することを推奨します。",
+  "사이트의 비밀번호와 동일한 로그인 정보를 사용하는 다른 곳의 비밀번호를 변경할 것을 권장합니다.",
+  "se recomienda cambiar su contraseña en el sitio, así como en cualquier otro lugar donde utilice los mismos datos de inicio de sesión.",
+  "il est fortement recommandé de changer votre mot de passe sur le site, ainsi que partout ailleurs où vous utilisez les mêmes identifiants de connexion.",
+  "wird dringend empfohlen, Ihr Passwort auf der Website sowie überall sonst zu ändern, wo Sie dieselben Anmeldedaten verwenden."
+ ],
+ "Android will become a locked-down platform in less than 200 days. • Feb 26": [
+  "Android 将在不到 200 天内变成一个封闭平台。 • 2 月 26 日",
+  "Androidは200日以内にロックダウンされたプラットフォームになります。 • 2月26日",
+  "Android은 200일 이내에 폐쇄형 플랫폼이 될 것입니다. • 2월 26일",
+  "Android se convertirá en una plataforma cerrada en menos de 200 días. • 26 de feb.",
+  "Android deviendra une plateforme verrouillée dans moins de 200 jours. • 26 fév.",
+  "Android wird in weniger als 200 Tagen zu einer geschlossenen Plattform."
+ ],
+ "Android will become a locked-down platform in less than 200 days.": [
+  "Android 将在不到 200 天内变成一个封闭平台。",
+  "Androidは200日以内にロックダウンされたプラットフォームになります。",
+  "Android은 200일 이내에 폐쇄형 플랫폼이 될 것입니다.",
+  "Android se convertirá en una plataforma cerrada en menos de 200 días.",
+  "Android deviendra une plateforme verrouillée dans moins de 200 jours.",
+  "Android wird in weniger als 200 Tagen zu einer geschlossenen Plattform werden."
+ ],
+ "In August 2025, Google announced that as of September 2026, it will no longer be possible to develop apps for the Android platform": [
+  "2025 年 8 月，Google 宣布，从 2026 年 9 月起，将无法再为 Android 平台开发应用程序",
+  "2025年8月、Googleは、2026年9月以降、Androidプラットフォーム向けのアプリ開発ができなくなることを発表しました",
+  "2025년 8월, Google은 2026년 9월부터 Android 플랫폼용 앱을 개발하는 것이 불가능해질 것이라고 발표했습니다",
+  "En agosto de 2025, Google anunció que a partir de septiembre de 2026, ya no será posible desarrollar aplicaciones para la plataforma Android",
+  "En août 2025, Google a annoncé qu'à partir de septembre 2026, il ne sera plus possible de développer des applications pour la plateforme Android",
+  "Im August 2025 gab Google bekannt, dass es ab September 2026 nicht mehr möglich sein wird, Apps für die Android-Plattform zu entwickeln"
+ ],
+ "without first registering centrally with Google": [
+  "除非先向 Google 进行中央注册",
+  "Googleに中央登録を行うことなく",
+  "Google에 중앙 등록을 먼저 하지 않고는",
+  "sin registrarse primero centralmente con Google",
+  "sans s'enregistrer d'abord de manière centralisée auprès de Google",
+  "ohne sich zuvor zentral bei Google zu registrieren"
+ ],
+ "This registration will involve:": [
+  "此注册将涉及：",
+  "この登録には以下が含まれます：",
+  "이 등록에는 다음 사항이 포함됩니다:",
+  "Este registro implicará:",
+  "Cet enregistrement impliquera :",
+  "Diese Registrierung wird Folgendes beinhalten:"
+ ],
+ "Paying a fee to Google": [
+  "向 Google 支付费用",
+  "Googleへの手数料の支払い",
+  "Google에 수수료 지불",
+  "Pagar una tarifa a Google",
+  "Payer des frais à Google",
+  "Zahlung einer Gebühr an Google"
+ ],
+ "Agreeing to Google’s Terms and Conditions": [
+  "同意 Google 的条款和条件",
+  "Googleの利用規約への同意",
+  "Google의 이용 약관 동의",
+  "Aceptar los Términos y Condiciones de Google",
+  "Accepter les conditions générales de Google",
+  "Zustimmung zu den Geschäftsbedingungen von Google"
+ ],
+ "Providing government identification": [
+  "提供政府身份证件",
+  "政府発行の身分証明書の提供",
+  "정부 발행 신분증 제공",
+  "Proporcionar identificación gubernamental",
+  "Fournir une pièce d'identité gouvernementale",
+  "Bereitstellung eines staatlichen Identitätsnachweises"
+ ],
+ "Uploading evidence of the developer’s private signing key": [
+  "正在上传开发者的私钥证据",
+  "開発者のプライベート署名鍵の証拠をアップロードしています",
+  "개발자의 개인 서명 키 증거를 업로드 중",
+  "Subiendo evidencia de la clave de firma privada del desarrollador",
+  "Téléchargement des preuves de la clé de signature privée du développeur",
+  "Hochladen von Beweisen für den privaten Signierungsschlüssel des Entwicklers"
+ ],
+ "Listing all current and future application identifiers": [
+  "列出所有当前及未来的应用程序标识符",
+  "現在および将来のすべてのアプリケーション識別子をリストアップしています",
+  "모든 현재 및 미래의 애플리케이션 식별자 나열",
+  "Enumerando todos los identificadores de aplicaciones actuales y futuros",
+  "Énumération de tous les identifiants d'application actuels et futurs",
+  "Auflistung aller aktuellen und zukünftigen Anwendungs-IDs"
+ ],
+ "What this means for you": [
+  "这对您意味着什么",
+  "これがあなたにとって何を意味するか",
+  "이것이 귀하에게 의미하는 바",
+  "Qué significa esto para usted",
+  "Ce que cela signifie pour vous",
+  "Was das für Sie bedeutet"
+ ],
+ "You will no longer be able to choose what software you run on your phone. You will be forced only to use apps that Google has deemed okay for you to install.": [
+  "您将不再能够选择在手机上运行什么软件。您将被迫只能使用 Google 认为可以为您安装的应用程序。",
+  "スマートフォンで実行するソフトウェアを自由に選択できなくなります。Googleがインストールを許可したアプリのみを使用することを強制されるようになります。",
+  "더 이상 휴대폰에서 실행할 소프트웨어를 선택할 수 없게 됩니다. Google이 설치해도 좋다고 판단한 앱만 사용하도록 강제될 것입니다.",
+  "Ya no podrá elegir qué software ejecutar en su teléfono. Se verá obligado a utilizar únicamente las aplicaciones que Google haya considerado adecuadas para que usted las instale.",
+  "Vous ne pourrez plus choisir les logiciels que vous exécutez sur votre téléphone. Vous serez contraint de n'utiliser que les applications que Google aura jugées autorisées pour votre installation.",
+  "Sie können nicht mehr selbst wählen, welche Software Sie auf Ihrem Telefon ausführen. Sie werden gezwungen sein, nur noch Apps zu verwenden, die Google für Sie als installierbar eingestuft hat."
+ ],
+ "Creators / developers will no longer be able to make or share apps without first seeking the permission of Google, which will vastly limit the amount of good apps that exist, similar to Apple's ecosystem.": [
+  "创作者/开发者将不再能够不先寻求 Google 的许可就制作或分享应用程序，这将极大地限制现有优质应用程序的数量，类似于 Apple 的生态系统。",
+  "クリエイター/開発者は、Googleの許可を事前に得ることなくアプリを作成または共有することができなくなり、Appleのエコシステムと同様に、存在する優れたアプリの数が大幅に制限されることになります。",
+  "크리에이터/개발자는 Google의 허가를 먼저 구하지 않고는 앱을 만들거나 공유할 수 없게 되며, 이는 Apple의 생태계와 유사하게 존재하는 양질의 앱 수를 크게 제한할 것입니다.",
+  "Los creadores / desarrolladores ya no podrán crear o compartir aplicaciones sin solicitar primero el permiso de Google, lo que limitará enormemente la cantidad de buenas aplicaciones que existen, de forma similar al ecosistema de Apple.",
+  "Les créateurs / développeurs ne pourront plus créer ou partager des applications sans avoir préalablement sollicité l'autorisation de Google, ce qui limitera considérablement le nombre de bonnes applications existantes, à l'instar de l'écosystème d'Apple.",
+  "Ersteller / Entwickler werden nicht mehr in der Lage sein, Apps zu erstellen oder zu teilen, ohne zuvor die Erlaubnis von Google einzuholen, was die Anzahl der existierenden guten Apps massiv einschränken wird, ähnlich wie im Apple-Ökosystem."
+ ],
+ "How you can help": [
+  "您可以如何提供帮助",
+  "どのように協力できるか",
+  "도움을 줄 수 있는 방법",
+  "Cómo puede ayudar",
+  "Comment vous pouvez aider",
+  "Wie Sie helfen können"
+ ],
+ "Developers: Resist and refuse": [
+  "开发者：抵抗并拒绝",
+  "開発者：抵抗し、拒否してください",
+  "개발자: 저항하고 거부하십시오",
+  "Desarrolladores: Resistan y rechacen",
+  "Développeurs : Résistez et refusez",
+  "Entwickler: Widerstehen und ablehnen"
+ ],
+ "If you are an app developer": [
+  "如果您是一名应用开发者",
+  "あなたがアプリ開発者である場合",
+  "귀하가 앱 개발자라면",
+  "Si usted es un desarrollador de aplicaciones",
+  "Si vous êtes un développeur d'applications",
+  "Wenn Sie ein App-Entwickler sind"
  ]
 }
