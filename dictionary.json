@@ -124950,5 +124950,381 @@
   "Se ha añadido un nuevo tema llamado",
   "Ajout d'un nouveau thème appelé",
   "Ein neues Theme namens wurde hinzugefügt"
+ ],
+ "Uses JetBrains Mono, targeted at HiDPI monitors. TY to @Zenith for making this.": [
+  "使用 JetBrains Mono，针对 HiDPI 显示器。感谢 @Zenith 的制作。",
+  "JetBrains Mono を使用しており、HiDPI モニターを対象としています。制作してくれた @Zenith に感謝。",
+  "JetBrains Mono를 사용하며, HiDPI 모니터를 대상으로 합니다. 제작해 준 @Zenith에게 감사드립니다.",
+  "Utiliza JetBrains Mono, orientado a monitores HiDPI. Gracias a @Zenith por hacer esto.",
+  "Utilise JetBrains Mono, ciblé pour les moniteurs HiDPI. Merci à @Zenith pour la création.",
+  "Verwendet JetBrains Mono, optimiert für HiDPI-Monitore. Danke an @Zenith für die Erstellung."
+ ],
+ "Split Reading Recommendations into 3 subsections:": [
+  "将阅读推荐分为 3 个子部分：",
+  "読書のおすすめを3つのサブセクションに分割：",
+  "읽기 추천을 3개의 하위 섹션으로 분할:",
+  "Dividir las recomendaciones de lectura en 3 subsecciones:",
+  "Diviser les recommandations de lecture en 3 sous-sections :",
+  "Les Leseempfehlungen in 3 Unterabschnitte aufgeteilt:"
+ ],
+ "TY to @Dan for doing this.": [
+  "感谢 @Dan 的制作。",
+  "@Dan に感謝。",
+  "@Dan 制作해 주셔서 감사합니다.",
+  "Gracias a @Dan por hacer esto.",
+  "Merci à @Dan pour avoir fait cela.",
+  "Danke an @Dan für die Umsetzung."
+ ],
+ "Added section for": [
+  "添加了部分用于",
+  "〜のためのセクションを追加：",
+  "~ 섹션 추가:",
+  "Se añadió una sección para",
+  "Ajout d'une section pour",
+  "Abschnitt hinzugefügt für"
+ ],
+ "to Video Tools, TY to @RansomQ for doing this.": [
+  "至视频工具，感谢 @RansomQ 的制作。",
+  "ビデオツールに追加、制作してくれた @RansomQ に感謝。",
+  "비디오 도구에 추가, 제작해 준 @RansomQ에게 감사드립니다.",
+  "a Herramientas de vídeo, gracias a @RansomQ por hacer esto.",
+  "aux Outils vidéo, merci à @RansomQ pour avoir fait cela.",
+  "zu Video-Tools, danke an @RansomQ für die Umsetzung."
+ ],
+ "to Social Media.": [
+  "至社交媒体。",
+  "ソーシャルメディアへ。",
+  "소셜 미디어로.",
+  "a Redes Sociales.",
+  "aux Réseaux Sociaux.",
+  "zu Social Media."
+ ],
+ "Re-ordered stream aggregators based on the results (and conversations) that took place during": [
+  "根据在...期间进行的（结果和讨论）重新排列了流聚合器",
+  "...の間に行われた（結果と会話）に基づいて、ストリームアグリゲーターを再配置しました",
+  "... 동안 진행된 (결과 및 대화)를 바탕으로 스트림 애그리게이터를 재정렬했습니다",
+  "Se reordenaron los agregadores de stream basándose en los resultados (y conversaciones) que tuvieron lugar durante",
+  "Réorganisation des agrégateurs de flux basée sur les résultats (et les conversations) ayant eu lieu pendant",
+  "Stream-Aggregatoren basierend auf den Ergebnissen (und Gesprächen) neu geordnet, die während ... stattfanden"
+ ],
+ "Thank you to everyone who voted.": [
+  "感谢每一位投票的人。",
+  "投票してくれた皆さんに感謝します。",
+  "투표해 주신 모든 분들께 감사드립니다.",
+  "Gracias a todos los que votaron.",
+  "Merci à tous ceux qui ont voté.",
+  "Vielen Dank an alle, die abgestimmt haben."
+ ],
+ "Re-ordered Game Repack Sites based on the results from the poll, thank you to everyone who voted.": [
+  "根据投票结果重新排序了游戏 Repack 网站，感谢所有投票的人。",
+  "投票結果に基づき、ゲーム Repack サイトを並べ替えました。投票してくださった皆様、ありがとうございます。",
+  "투표 결과에 따라 게임 Repack 사이트 순서를 재정렬했습니다. 투표해 주신 모든 분들께 감사드립니다.",
+  "Se reordenaron los sitios de Repack de juegos según los resultados de la encuesta, gracias a todos los que votaron.",
+  "Réorganisation des sites de Repack de jeux basée sur les résultats du sondage, merci à tous ceux qui ont voté.",
+  "Die Re-Order der Game Repack-Seiten erfolgte basierend auf den Umfrageergebnissen, danke an alle, die abgestimmt haben."
+ ],
+ "Changed the currently focused search and scroll-to-match highlights to use": [
+  "更改了当前聚焦的搜索和滚动匹配高亮功能，以使用",
+  "現在のフォーカス検索およびスクロール一致ハイライトを以下を使用するように変更しました：",
+  "현재 포커스 검색 및 스크롤 일치 하이라이트를 다음을 사용하도록 변경했습니다:",
+  "Se cambió la búsqueda enfocada actualmente y el desplazamiento para coincidir con los resaltados para usar",
+  "Modification de la recherche focalisée et du défilement pour correspondre aux surbrillances afin d'utiliser",
+  "Die aktuell fokussierte Suche und das Scrollen zum Abgleichen von Hervorhebungen wurden geändert, um zu verwenden"
+ ],
+ "in File Hosts, 10GB, keeps files 90 days (after last download), has a good dev team + has been well received so far.": [
+  "在文件托管中，10GB，文件保留 90 天（自上次下载后），拥有优秀的开发团队 + 目前反响良好。",
+  "ファイルホストにて、10GB、ファイルは90日間保持（最終ダウンロード後）、優れた開発チームがあり、これまでのところ好評です。",
+  "파일 호스트에서, 10GB, 파일 90일 보관(마지막 다운로드 후), 우수한 개발 팀 보유 + 현재까지 좋은 반응을 얻고 있음.",
+  "en File Hosts, 10GB, mantiene archivos 90 días (después de la última descarga), tiene un buen equipo de desarrollo + ha sido bien recibido hasta ahora.",
+  "dans les File Hosts, 10 Go, conserve les fichiers 90 jours (après le dernier téléchargement), dispose d'une bonne équipe de dev + a été bien accueilli jusqu'à présent.",
+  "in File Hosts, 10 GB, behält Dateien 90 Tage (nach dem letzten Download), hat ein gutes Entwicklerteam + wurde bisher gut aufgenommen."
+ ],
+ "formerly RexaGames) in Game Downloads, big library, fast hosts, update games quickly.": [
+  "（原 RexaGames）在游戏下载中，库庞大，主机速度快，游戏更新快。",
+  "（旧 RexaGames）ゲームダウンロードにて、大規模なライブラリ、高速ホスト、ゲームの更新が早い。",
+  "(구 RexaGames) 게임 다운로드에서, 방대한 라이브러리, 빠른 호스트, 빠른 게임 업데이트.",
+  "(anteriormente RexaGames) en Game Downloads, gran biblioteca, hosts rápidos, actualiza juegos rápidamente.",
+  "(anciennement RexaGames) dans Game Downloads, grande bibliothèque, hôtes rapides, met à jour les jeux rapidement.",
+  "(ehemals RexaGames) in Game Downloads, große Bibliothek, schnelle Hosts, aktualisiert Spiele schnell."
+ ],
+ "in ROM section, newer collection, covers both popular and obscure consoles, has thousands of games + single click downloads.": [
+  "在 ROM 区域，收藏更新，涵盖热门和冷门主机，拥有数千款游戏 + 一键下载。",
+  "ROMセクションにて、新しいコレクション、人気・マイナー両方のコンソールを網羅、数千のゲーム + ワンクリックダウンロード。",
+  "ROM 섹션에서, 최신 컬렉션, 인기 및 비주류 콘솔 모두 포함, 수천 개의 게임 + 원클릭 다운로드.",
+  "en la sección ROM, colección más reciente, cubre consolas populares y oscuras, tiene miles de juegos + descargas de un solo clic.",
+  "dans la section ROM, collection plus récente, couvre les consoles populaires et obscures, possède des milliers de jeux + téléchargements en un clic.",
+  "im ROM-Bereich, neuere Sammlung, deckt sowohl beliebte als auch obskure Konsolen ab, hat Tausende von Spielen + One-Click-Downloads."
+ ],
+ "is Game Mods, mods + mod manager mostly for Unity Games (but has others too), has a big library, preferred over Nexus by some.": [
+  "是 Game Mods，模组 + 模组管理器主要针对 Unity 游戏（但也包含其他游戏），库庞大，部分用户认为优于 Nexus。",
+  "Game Modsであり、Mod + Modマネージャーは主にUnityゲーム向け（その他もあり）、大規模なライブラリ、一部ではNexusより好まれている。",
+  "Game Mods이며, 모드 + 모드 매니저가 주로 Unity 게임용(다른 게임도 있음), 방대한 라이브러리, 일부 사용자는 Nexus보다 선호함.",
+  "es Game Mods, mods + gestor de mods principalmente para juegos de Unity (pero tiene otros también), tiene una gran biblioteca, preferido sobre Nexus por algunos.",
+  "est Game Mods, mods + gestionnaire de mods principalement pour les jeux Unity (mais en propose d'autres aussi), possède une grande bibliothèque, préféré à Nexus par certains.",
+  "ist Game Mods, Mods + Mod-Manager hauptsächlich für Unity-Spiele (hat aber auch andere), hat eine große Bibliothek, von einigen gegenüber Nexus bevorzugt."
+ ],
+ "in Book Recommendations, book tracking / recommendation site, very feature rich, preferred over GoodReads by some.": [
+  "在图书推荐中，图书追踪 / 推荐网站，功能非常丰富，部分用户认为优于 GoodReads。",
+  "書籍推薦にて、書籍トラッキング / 推奨サイト、非常に機能が豊富、一部ではGoodReadsより好まれている。",
+  "도서 추천에서, 도서 추적 / 추천 사이트, 매우 풍부한 기능, 일부 사용자는 GoodReads보다 선호함.",
+  "en Book Recommendations, sitio de seguimiento / recomendación de libros, muy rico en funciones, preferido sobre GoodReads por algunos.",
+  "dans Book Recommendations, site de suivi / recommandation de livres, très riche en fonctionnalités, préféré à GoodReads par certains.",
+  "in Book Recommendations, Buch-Tracking / Empfehlungs-Website, sehr funktionsreich, von einigen gegenüber GoodReads bevorzugt."
+ ],
+ "in Comic Recommendations, massive catalog of reading orders, going all the back to the 60's.": [
+  "在漫画推荐中，拥有海量的阅读顺序目录，一直追溯到60年代。",
+  "コミックのおすすめにおいて、60年代まで遡る膨大な読書順カタログがあります。",
+  "만화 추천에서 60년대까지 거슬러 올라가는 방대한 독서 순서 카탈로그를 제공합니다.",
+  "en Recomendaciones de Cómics, un catálogo masivo de órdenes de lectura, remontándose hasta los años 60.",
+  "dans les Recommandations de BD, un catalogue massif d'ordres de lecture, remontant jusqu'aux années 60.",
+  "in Comic Recommendations, ein massiver Katalog von Lesereihenfolgen, die bis in die 60er Jahre zurückreichen."
+ ],
+ "nice index of book awards + award winning books.": [
+  "优秀的图书奖项索引 + 获奖图书。",
+  "書籍賞の素晴らしいインデックス + 受賞書籍。",
+  "优秀的图书奖项索引 + 获奖图书。",
+  "buen índice de premios literarios + libros galardonados.",
+  "un bel index de prix littéraires + livres primés.",
+  "gutes Index von Buchpreisen + preisgekrönten Büchern."
+ ],
+ "in Optimization Tools, game upscaling tool for windows, uses games motion vectors for better results, has no screen warping like Lossless Scaling.": [
+  "在优化工具中，一款适用于 Windows 的游戏缩放工具，利用游戏的运动向量以获得更好的效果，不会像 Lossless Scaling 那样出现屏幕扭曲。",
+  "最適化ツールにおいて、Windows用のゲームアップスケーリングツール。ゲームのモーションベクトルを使用してより良い結果を得られ、Lossless Scalingのような画面の歪みはありません。",
+  "최적화 도구에서, Windows용 게임 업스케일링 도구로, 더 나은 결과를 위해 게임의 모션 벡터를 사용하며 Lossless Scaling과 같은 화면 왜곡이 없습니다.",
+  "en Herramientas de Optimización, herramienta de escalado de juegos para Windows, utiliza los vectores de movimiento de los juegos para mejores resultados, no tiene deformación de pantalla como Lossless Scaling.",
+  "dans les Outils d'Optimisation, outil d'upscaling de jeux pour Windows, utilise les vecteurs de mouvement des jeux pour de meilleurs résultats, n'a pas de distorsion d'écran comme Lossless Scaling.",
+  "in Optimization Tools, ein Game-Upscaling-Tool für Windows, nutzt die Motion Vectors der Spiele für bessere Ergebnisse, hat kein Screen Warping wie Lossless Scaling."
+ ],
+ "in Movies/TV Downloading, has very big library + good hosts.": [
+  "在电影/电视下载中，拥有非常庞大的库 + 优质的托管。",
+  "映画/TVダウンロードにおいて、非常に大きなライブラリ + 優れたホストがあります。",
+  "영화/TV 다운로드에서, 매우 큰 라이브러리 + 좋은 호스트를 보유하고 있습니다.",
+  "en Descarga de Películas/TV, tiene una biblioteca muy grande + buenos hosts.",
+  "dans le Téléchargement de Films/TV, possède une très grande bibliothèque + de bons hébergeurs.",
+  "in Movies/TV Downloading, hat eine sehr große Bibliothek + gute Hosts."
+ ],
+ "in Anime Streaming, has a nice UI, fast streams, seems to be well liked.": [
+  "在动漫流媒体中，界面精美，流媒体速度快，似乎很受欢迎。",
+  "アニメストリーミングにおいて、UIが良く、ストリームが速く、人気があるようです。",
+  "애니메이션 스트리밍에서, UI가 깔끔하고 스트리밍이 빠르며, 인기가 많은 것 같습니다.",
+  "en Streaming de Anime, tiene una interfaz agradable, transmisiones rápidas, parece ser muy querido.",
+  "dans le Streaming d'Anime, a une belle interface, des flux rapides, semble être très apprécié.",
+  "in Anime Streaming, hat ein schönes UI, schnelle Streams, scheint gut beliebt zu sein."
+ ],
+ "in Redirect Bypass, works well, supports many sites.": [
+  "在重定向绕过中，效果良好，支持许多网站。",
+  "リダイレクトバイパスにおいて、うまく機能し、多くのサイトをサポートしています。",
+  "리다이렉트 우회에서, 잘 작동하며 많은 사이트를 지원합니다.",
+  "en Bypass de Redirección, funciona bien, soporta muchos sitios.",
+  "dans le Bypass de Redirection, fonctionne bien, supporte de nombreux sites.",
+  "in Redirect Bypass, funktioniert gut, unterstützt viele Seiten."
+ ],
+ "in Privacy Search Engines, essentially a google frontend with better privacy, has better results in some cases than other privacy engines.": [
+  "在隐私搜索引擎中，本质上是一个隐私性更好的 Google 前端，在某些情况下比其他隐私引擎的结果更好。",
+  "プライバシー検索エンジンにおいて、本質的にはよりプライバシーに優れたGoogleのフロントエンドであり、場合によっては他のプライバシーエンジンよりも優れた結果を提供します。",
+  "개인정보 보호 검색 엔진에서, 본질적으로 더 나은 개인정보 보호를 제공하는 구글 프론트엔드이며, 일부 경우에는 다른 개인정보 보호 엔진보다 더 나은 결과를 제공합니다.",
+  "en Motores de Búsqueda de Privacidad, esencialmente un frontend de Google con mejor privacidad, tiene mejores resultados en algunos casos que otros motores de privacidad.",
+  "dans les Moteurs de Recherche de Confidentialité, essentiellement une interface Google avec une meilleure confidentialité, offre de meilleurs résultats dans certains cas que d'autres moteurs de confidentialité.",
+  "in Privacy Search Engines, im Grunde ein Google-Frontend mit besserem Datenschutz, liefert in einigen Fällen bessere Ergebnisse als andere Privacy-Engines."
+ ],
+ "Removed Cromite as its now 3 major chromium versions behind, has many bugs, and the dev has said they're taking a break, we'll re-add in the future if it makes a comeback.": [
+  "已移除 Cromite，因为它现在落后了 3 个主要的 Chromium 版本，有很多 Bug，且开发者表示他们正在休息，如果它以后重新活跃，我们会重新添加。",
+  "Cromiteを削除しました。現在は主要なChromiumバージョンから3つ遅れており、多くのバグがあり、開発者が休暇に入ると述べているためです。将来的に復活した場合は再追加します。",
+  "Cromite를 제거했습니다. 현재 주요 Chromium 버전보다 3단계 뒤처져 있고 버그가 많으며, 개발자가 휴식 중이라고 밝혔습니다. 나중에 다시 복귀하면 재추가하겠습니다.",
+  "Se eliminó Cromite ya que ahora está 3 versiones principales de Chromium por detrás, tiene muchos errores y el desarrollador ha dicho que se está tomando un descanso; lo volveremos a añadir en el futuro si regresa.",
+  "Cromite a été supprimé car il est maintenant en retard de 3 versions majeures de Chromium, présente de nombreux bugs, et le développeur a déclaré qu'il prenait une pause ; nous le rajouterons à l'avenir s'il fait son retour.",
+  "Cromite wurde entfernt, da es nun 3 wichtige Chromium-Versionen hinterherhinkt, viele Bugs hat und der Entwickler gesagt hat, dass sie eine Pause machen; wir werden es in Zukunft wieder hinzufügen, falls es zurückkehrt."
+ ],
+ "Added Nightcord to our unsafe list, they seem to of been caught": [
+  "已将 Nightcord 添加到我们的不安全名单中，他们似乎在过去被抓获过。",
+  "Nightcordを不安全リストに追加しました。過去に摘発されたようです。",
+  "Nightcord을 위험 목록에 추가했습니다. 과거에 적발된 것으로 보입니다.",
+  "Se ha añadido a Nightcord a nuestra lista de sitios inseguros, parece que han sido atrapados en el pasado.",
+  "Ajout de Nightcord à notre liste de sites non sûrs, ils semblent avoir été pris par le passé.",
+  "Nightcord wurde zu unserer unsicheren Liste hinzugefügt, sie scheinen in der Vergangenheit erwischt worden zu sein."
+ ],
+ "in the past. Note we didn't have this listed on FMHY, we just want to help get the info out there.": [
+  "注意：我们之前并未在 FMHY 上列出此项，我们只是想帮助传播这些信息。",
+  "注：FMHYにはこれを記載していませんでした。単に情報を広めるお手伝いをしたいだけです。",
+  "注意：我们之前没有在 FMHY 上列出此项，我们只是想帮助传播这些信息。",
+  "Tenga en cuenta que no teníamos esto listado en FMHY, solo queremos ayudar a difundir la información.",
+  "Notez que nous ne l'avions pas répertorié sur FMHY, nous voulons simplement aider à diffuser l'information.",
+  "Hinweis: Wir hatten dies nicht auf FMHY gelistet, wir möchten nur helfen, die Informationen zu verbreiten."
+ ],
+ "Added Changelog Sites • Dec 12": [
+  "已添加更新日志站点 • 12月12日",
+  "Changelog サイトを追加しました • 12月12日",
+  "Changelog 사이트 추가됨 • 12월 12일",
+  "Se han añadido sitios de Changelog • 12 de dic.",
+  "Ajout de sites de Changelog • 12 déc.",
+  "Changelog-Seiten hinzugefügt • 12. Dez."
+ ],
+ "This covers links that have been added, updated, or removed by watching GitHub for changes": [
+  "这涵盖了通过监控 GitHub 变化而添加、更新或删除的链接",
+  "これは、GitHubの変更を監視することで追加、更新、または削除されたリンクをカバーしています。",
+  "이것은 GitHub의 변경 사항을 모니터링하여 추가, 업데이트 또는 삭제된 링크를 포함합니다.",
+  "Esto cubre los enlaces que han sido añadidos, actualizados o eliminados al monitorear los cambios en GitHub.",
+  "Ceci couvre les liens qui ont été ajoutés, mis à jour ou supprimés en surveillant les changements sur GitHub.",
+  "Dies umfasst Links, die durch das Überwachen von GitHub-Änderungen hinzugefügt, aktualisiert oder entfernt wurden."
+ ],
+ "This page lists sites that were removed from the wiki in the last 30 days": [
+  "本页面列出了在过去 30 天内从 wiki 中移除的站点",
+  "このページには、過去30日間にWikiから削除されたサイトがリストされています。",
+  "이 페이지에는 지난 30일 동안 위키에서 삭제된 사이트 목록이 있습니다.",
+  "Esta página enumera los sitios que fueron eliminados de la wiki en los últimos 30 días.",
+  "Cette page répertorie les sites qui ont été supprimés du wiki au cours des 30 derniers jours.",
+  "Diese Seite listet Websites auf, die in den letzten 30 Tagen aus dem Wiki entfernt wurden."
+ ],
+ "FMHY RSS Feed": [
+  "FMHY RSS Feed",
+  "FMHY RSS フィード",
+  "FMHY RSS 피드",
+  "FMHY RSS Feed",
+  "Flux RSS FMHY",
+  "FMHY RSS-Feed"
+ ],
+ "Note that we also make monthly posts on both reddit + our site with the bigger changes, and you can also follow them yourself by joining our": [
+  "请注意，我们每月也会在 reddit 和我们的网站上发布包含重大变更的帖子，您也可以通过加入我们的或观看我们的来亲自关注这些变更",
+  "Redditと当サイトの両方で、より大きな変更に関する月次投稿を行っています。また、私たちのコミュニティに参加したり、視聴したりすることで、ご自身でフォローすることも可能です。",
+  "Reddit와 저희 사이트 모두에 더 큰 변경 사항에 대한 월간 게시물을 올리고 있으니 참고하시기 바랍니다. 또한 저희에 가입하거나 시청함으로써 직접 팔로우할 수도 있습니다.",
+  "Tenga en cuenta que también realizamos publicaciones mensuales tanto en reddit como en nuestro sitio con los cambios más importantes, y también puede seguirlos usted mismo uniéndose a nosotros o viendo nuestro",
+  "Notez que nous publions également des messages mensuels sur reddit et sur notre site concernant les changements plus importants, et vous pouvez également les suivre vous-même en nous rejoignant ou en regardant notre",
+  "Beachten Sie, dass wir auch monatliche Beiträge sowohl auf reddit als auch auf unserer Website zu den größeren Änderungen veröffentlichen, und Sie können ihnen auch selbst folgen, indem Sie uns beitreten oder unser"
+ ],
+ "or watching the": [
+  "或观看我们的",
+  "または私たちのを視聴する",
+  "또는 우리의를 시청",
+  "o viendo nuestro",
+  "ou en regardant notre",
+  "oder indem Sie unser"
+ ],
+ "on GitHub.": [
+  "在 GitHub 上。",
+  "GitHub上で。",
+  "在 GitHub 上。",
+  "en GitHub.",
+  "sur GitHub.",
+  "auf GitHub."
+ ],
+ "Thank you all for 250K members! ♡ • Dec 1": [
+  "感谢大家成为 25 万名成员！♡ • 12月1日",
+  "メンバー25万人達成！ありがとうございます！♡ • 12月1日",
+  "25만 명의 멤버가 되어주셔서 감사합니다! ♡ • 12월 1일",
+  "¡Gracias a todos por los 250K miembros! ♡ • 1 dic",
+  "Merci à tous pour les 250K membres ! ♡ • 1 déc",
+  "Vielen Dank an alle für 250K Mitglieder! ♡ • 1. Dez"
+ ],
+ "Separated Tool sections into their own pages:": [
+  "将工具部分拆分为独立页面：",
+  "ツールセクションを個別のページに分離しました：",
+  "도구 섹션을 별도의 페이지로 분리했습니다:",
+  "Se han separado las secciones de Herramientas en sus propias páginas:",
+  "Séparation des sections Outils dans des pages distinctes :",
+  "Tool-Abschnitte in eigene Seiten aufgeteilt:"
+ ],
+ "Separated Health into subsections:": [
+  "将健康部分拆分为子部分：",
+  "健康セクションをサブセクションに分離しました：",
+  "건강 섹션을 하위 섹션으로 분리했습니다:",
+  "Se ha separado Salud en subsecciones:",
+  "Séparation de la section Santé en sous-sections :",
+  "Health in Unterabschnitte aufgeteilt:"
+ ],
+ "Added a section for": [
+  "添加了一个关于",
+  "〜のセクションを追加しました：",
+  "〜 섹션을 추가했습니다:",
+  "Se ha añadido una sección para",
+  "Ajout d'une section pour",
+  "Ein Abschnitt für wurde hinzugefügt"
+ ],
+ "in Gaming.": [
+  "在游戏领域。",
+  "ゲーム内で。",
+  "게임 분야에서.",
+  "en Gaming.",
+  "dans Gaming.",
+  "in Gaming."
+ ],
+ "in Video Tools.": [
+  "在视频工具领域。",
+  "ビデオツール内で。",
+  "비디오 도구 분야에서.",
+  "en Video Tools.",
+  "dans Video Tools.",
+  "in Video Tools."
+ ],
+ "in Educational Reading.": [
+  "在教育阅读领域。",
+  "教育読書内で。",
+  "교육 독서 분야에서.",
+  "en Educational Reading.",
+  "dans Educational Reading.",
+  "in Educational Reading."
+ ],
+ "Added sections for": [
+  "添加了...章节",
+  "「...」のセクションを追加しました",
+  "「...」セクションを追加했습니다",
+  "Se agregaron secciones para",
+  "Ajout de sections pour",
+  "Abschnitte für ... hinzugefügt"
+ ],
+ "in Images.": [
+  "在 Images 中。",
+  "Images に。",
+  "Images に。",
+  "en Images.",
+  "dans Images.",
+  "in Images."
+ ],
+ "Added sections in Linux for": [
+  "在 Linux 中添加了...章节",
+  "Linux に...のセクションを追加しました",
+  "Linux に...セクションを追加しました",
+  "Se agregaron secciones en Linux para",
+  "Ajout de sections dans Linux pour",
+  "Abschnitte in Linux für ... hinzugefügt"
+ ],
+ "Made a": [
+  "制作了一个",
+  "...を作成しました",
+  "...을 제작했습니다",
+  "Hizo un",
+  "A fait un",
+  "Ein ... erstellt"
+ ],
+ "version of our index with no NSFW links listed.": [
+  "我们的索引版本，其中不列出 NSFW 链接。",
+  "NSFWリンクを掲載しない、当社のインデックスのバージョン。",
+  "NSFW 링크가 나열되지 않은 당사 인덱스의 버전입니다.",
+  "una versión de nuestro índice sin enlaces NSFW listados.",
+  "une version de notre index sans liens NSFW listés.",
+  "eine Version unseres Index ohne aufgelistete NSFW-Links."
+ ],
+ "of all the Tool sections to our site's sidebar.": [
+  "将所有 Tool 章节添加到我们网站的侧边栏。",
+  "すべての Tool セクションをサイトのサイドバーに追加しました。",
+  "모든 Tool 섹션을 사이드바에 추가했습니다.",
+  "de todas las secciones de Tool a la barra lateral de nuestro sitio.",
+  "de toutes les sections Tool à la barre latérale de notre site.",
+  "aller Tool-Abschnitte in der Seitenleiste unserer Website."
+ ],
+ "in Streaming Sites. Nice UI, fast 1080p, run by members of our community.": [
+  "在 Streaming Sites 中。界面精美，1080p 播放快速，由我们的社区成员运营。",
+  "Streaming Sites に。優れたUI、高速な1080p、コミュニティメンバーによって運営されています。",
+  "Streaming Sites 에. 멋진 UI, 빠른 1080p, 우리 커뮤니티 멤버들이 운영합니다.",
+  "en Streaming Sites. Interfaz agradable, 1080p rápido, gestionado por miembros de nuestra comunidad.",
+  "dans Streaming Sites. Belle interface, 1080p rapide, géré par des membres de notre communauté.",
+  "in Streaming Sites. Schönes UI, schnelles 1080p, von Mitgliedern unserer Community betrieben."
+ ],
+ "in Streaming Sites. Nice UI, fast 4K + 1080p, live TV.": [
+  "在 Streaming Sites 中。界面精美，4K + 1080p 播放快速，支持直播电视。",
+  "Streaming Sites に。優れたUI、高速な4K + 1080p、ライブTV。",
+  "Streaming Sites 에. 멋진 UI, 빠른 4K + 1080p, 라이브 TV.",
+  "en Streaming Sites. Interfaz agradable, 4K + 1080p rápido, TV en vivo.",
+  "dans Streaming Sites. Belle interface, 4K + 1080p rapide, TV en direct.",
+  "in Streaming Sites. Schönes UI, schnelles 4K + 1080p, Live-TV."
  ]
 }
