@@ -126606,5 +126606,389 @@
   "Se eliminó Sockshare de 'Streaming' ya que su dominio original murió y, de todos modos, no tiene la mejor interfaz de usuario.",
   "Retrait de Sockshare des 'Streaming' car leur domaine original a disparu et que leur interface utilisateur n'est pas la meilleure.",
   "LookMovie wurde aus 'Streaming' entfernt, da ihre ursprüngliche Domain nicht mehr existiert und die Benutzeroberfläche ohnehin nicht die beste ist."
+ ],
+ "Removed AnimeKaizoku from Anime Streaming as they've shut down.": [
+  "从 Anime Streaming 中移除了 AnimeKaizoku，因为他们已经停止运营。",
+  "Anime Streaming から AnimeKaizoku を削除しました。サービスが終了したためです。",
+  "AnimeKaizoku가 서비스를 종료함에 따라 Anime Streaming에서 제거되었습니다.",
+  "Se eliminó AnimeKaizoku de Anime Streaming ya que han cerrado.",
+  "Retrait d'AnimeKaizoku d'Anime Streaming car ils ont fermé.",
+  "AnimeKaizoku wurde aus Anime Streaming entfernt, da sie den Betrieb eingestellt haben."
+ ],
+ "We now have 2 different colors for the": [
+  "我们现在有两种不同的颜色用于",
+  "現在、2種類の異なる色を使用しています：",
+  "이제 두 가지 다른 색상을 사용합니다:",
+  "Ahora tenemos 2 colores diferentes para",
+  "Nous avons maintenant 2 couleurs différentes pour",
+  "Wir haben jetzt 2 verschiedene Farben für"
+ ],
+ "blue for the majority which are just normal notes or extra info, and red which are for warnings or more critical info. TY to @Zenith for the idea + implementing this.": [
+  "大部分使用蓝色，仅作为普通笔记或额外信息，红色用于警告或更关键的信息。感谢 @Zenith 提供想法并实现此功能。",
+  "大部分は通常のノートや追加情報用の青、警告やより重要な情報用の赤の2色です。アイデアと実装をしてくれた @Zenith に感謝します。",
+  "대부분은 일반 노트나 추가 정보인 파란색, 경고나 더 중요한 정보인 빨간색으로 두 가지 색상을 사용합니다. 아이디어를 제공하고 구현해 준 @Zenith에게 감사드립니다.",
+  "azul para la mayoría, que son solo notas normales o información extra, y rojo para advertencias o información más crítica. Gracias a @Zenith por la idea + implementar esto.",
+  "bleu pour la majorité qui ne sont que des notes normales ou des infos supplémentaires, et rouge pour les avertissements ou les infos plus critiques. Merci à @Zenith pour l'idée + l'implémentation.",
+  "Blau für die Mehrheit, die nur normale Notizen oder Zusatzinfos sind, und Rot für Warnungen oder kritischere Informationen. Danke an @Zenith für die Idee + die Umsetzung."
+ ],
+ "We've added a": [
+  "我们为最近添加到 wiki 的链接添加了",
+  "最近 wiki に追加されたリンクに を追加しました。",
+  "최근 위키에 추가된 링크에 를 추가했습니다.",
+  "Hemos añadido un a los enlaces que se han añadido recientemente a la wiki.",
+  "Nous avons ajouté un aux liens qui ont été récemment ajoutés au wiki.",
+  "Wir haben ein zu Links hinzugefügt, die kürzlich zum Wiki hinzugefügt wurden."
+ ],
+ "to links that have recently been added to the wiki. Hovering over it displays the date the link was added. TY to @Zenith for implementing this.": [
+  "悬停在其上可显示该链接添加的日期。感谢 @Zenith 实现此功能。",
+  "ホバーするとリンクが追加された日付が表示されます。実装してくれた @Zenith に感謝します。",
+  "그 위에 마우스를 올리면 링크가 추가된 날짜가 표시됩니다. 이를 구현해 준 @Zenith에게 감사드립니다.",
+  "Al pasar el cursor sobre él se muestra la fecha en que se añadió el enlace. Gracias a @Zenith por implementarlo.",
+  "Le survol affiche la date à laquelle le lien a été ajouté. Merci à @Zenith pour l'implémentation.",
+  "Beim Drüberfahren wird das Datum angezeigt, an dem der Link hinzugefügt wurde. Danke an @Zenith für die Umsetzung."
+ ],
+ "of FMHY to backups page. TY to @Saber for this.": [
+  "将 FMHY 的内容移至备份页面。感谢 @Saber。",
+  "FMHY の内容をバックアップページに移動しました。@Saber に感謝します。",
+  "FMHY의 내용을 백업 페이지로 이동했습니다. @Saber에게 감사드립니다.",
+  "de FMHY a la página de copias de seguridad. Gracias a @Saber por esto.",
+  "de FMHY à la page de sauvegardes. Merci à @Saber pour cela.",
+  "von FMHY zur Backup-Seite. Danke an @Saber dafür."
+ ],
+ "out of storage into its own section + combined with tools.": [
+  "将存储空间不足的内容移至其独立章节 + 与工具合并。",
+  "容量不足を独自のセクションに移動 + ツールと統合しました。",
+  "저장 공간 부족 항목을 별도 섹션으로 이동 + 도구와 통합했습니다.",
+  "fuera de almacenamiento a su propia sección + combinado con herramientas.",
+  "hors stockage dans sa propre section + combiné avec les outils.",
+  "aus dem Speicher in einen eigenen Bereich verschoben + mit Tools kombiniert."
+ ],
+ "Added a unofficial, community-made": [
+  "添加了一个非官方的、社区制作的",
+  "非公式のコミュニティ作成の を追加しました。",
+  "비공식 커뮤니티 제작의 를 추가했습니다.",
+  "Añadido un no oficial, hecho por la comunidad",
+  "Ajouté un non officiel, fait par la communauté",
+  "Ein inoffizieller, von der Community erstellter wurde hinzugefügt"
+ ],
+ "to Android Utilities. This is an experimental project by a community member (@Omega). As of now we haven't officially endorsed this by posting it in places like the site's drop-down menu, but we may in the future depending on how the community feels about it.": [
+  "至 Android Utilities。这是一个由社区成员 (@Omega) 发起的实验性项目。目前我们尚未通过在网站下拉菜单等地方发布来正式认可它，但未来可能会根据社区的反馈进行调整。",
+  "Android Utilitiesへ。これはコミュニティメンバー (@Omega) による実験的なプロジェクトです。現時点では、サイトのドロップダウンメニューなどに掲載して公式に承認したわけではありませんが、コミュニティの反応次第では将来的に行う可能性があります。",
+  "Android Utilities로. 이것은 커뮤니티 멤버(@Omega)가 진행하는 실험적인 프로젝트입니다. 현재로서는 사이트의 드롭다운 메뉴 등에 게시하여 공식적으로 승인하지 않았으나, 커뮤니티의 반응에 따라 향후 승인될 수도 있습니다.",
+  "a Android Utilities. Este es un proyecto experimental de un miembro de la comunidad (@Omega). Por ahora no lo hemos respaldado oficialmente publicándolo en lugares como el menú desplegable del sitio, pero podríamos hacerlo en el futuro dependiendo de cómo se sienta la comunidad al respecto.",
+  "aux utilitaires Android. Il s'agit d'un projet expérimental réalisé par un membre de la communauté (@Omega). Pour l'instant, nous ne l'avons pas officiellement approuvé en le publiant dans des endroits comme le menu déroulant du site, mais nous pourrions le faire à l'avenir selon l'avis de la communauté.",
+  "zu Android Utilities. Dies ist ein experimentelles Projekt eines Community-Mitglieds (@Omega). Bisher haben wir dies nicht offiziell unterstützt, indem wir es an Stellen wie dem Dropdown-Menü der Website veröffentlicht haben, aber wir werden dies möglicherweise in Zukunft tun, je nachdem, wie die Community darüber denkt."
+ ],
+ "in Software Sites. Clean scans + admins are members of FMHY.": [
+  "在 Software Sites 中。干净的扫描 + 管理员是 FMHY 的成员。",
+  "Software Sites 内。クリーンなスキャン + 管理者は FMHY のメンバーです。",
+  "Software Sites 내. 깨끗한 스캔 + 관리자들은 FMHY의 멤버입니다.",
+  "en Software Sites. Escaneos limpios + los administradores son miembros de FMHY.",
+  "dans les sites de logiciels. Des scans propres + les administrateurs sont membres de FMHY.",
+  "in Software Sites. Saubere Scans + Administratoren sind Mitglieder von FMHY."
+ ],
+ "in PDF Sites as their downloads are working again.": [
+  "在 PDF Sites 中，因为它们的下载功能已恢复正常。",
+  "PDF Sites 内。ダウンロードが再び機能しているため。",
+  "PDF Sites 내. 다운로드가 다시 작동하기 때문입니다.",
+  "en PDF Sites ya que sus descargas funcionan de nuevo.",
+  "dans les sites PDF car leurs téléchargements fonctionnent à nouveau.",
+  "in PDF Sites, da ihre Downloads wieder funktionieren."
+ ],
+ "in Redirect Bypass. This is a fork of the original script with all tracking elements removed.": [
+  "在 Redirect Bypass 中。这是原始脚本的分叉版本，已移除所有追踪元素。",
+  "Redirect Bypass 内。これは元のスクリプトのフォークであり、すべてのトラッキング要素が削除されています。",
+  "Redirect Bypass 내. 이것은 모든 추적 요소가 제거된 원본 스크립트의 포크 버전입니다.",
+  "en Redirect Bypass. Este es un fork del script original con todos los elementos de seguimiento eliminados.",
+  "dans Redirect Bypass. Il s'agit d'un fork du script original avec tous les éléments de suivi supprimés.",
+  "in Redirect Bypass. Dies ist ein Fork des ursprünglichen Skripts, bei dem alle Tracking-Elemente entfernt wurden."
+ ],
+ "Removed Tachiyomi as it is": [
+  "已移除 Tachiyomi，因为它",
+  "Tachiyomi を削除しました。なぜならそれは",
+  "Tachiyomi를 제거했습니다. 왜냐하면 그것이",
+  "Se eliminó Tachiyomi porque es",
+  "Tachiyomi a été supprimé car il est",
+  "Tachiyomi wurde entfernt, da es"
+ ],
+ "We've replaced it with its successor": [
+  "我们已用其继任者替换了它",
+  "後継アプリに置き換えました",
+  "후속 버전으로 교체했습니다",
+  "Lo hemos reemplazado con su sucesor",
+  "Nous l'avons remplacé par son successeur",
+  "Wir haben es durch seinen Nachfolger ersetzt"
+ ],
+ "and keep in mind the forks linked there still work.": [
+  "并请记住，那里链接的分叉版本仍然有效。",
+  "そこにリンクされているフォーク版は依然として動作することに注意してください。",
+  "그리고 그곳에 링크된 포크 버전들은 여전히 작동한다는 점을 유념하세요.",
+  "y ten en cuenta que los forks enlazados allí todavía funcionan.",
+  "et gardez à l'esprit que les forks liés là-bas fonctionnent toujours.",
+  "und behalten Sie im Hinterkopf, dass die dort verlinkten Forks immer noch funktionieren."
+ ],
+ "Removed ReVanced Extended in YouTube Apps as it's been": [
+  "在 YouTube Apps 中移除了 ReVanced Extended，因为它已被",
+  "YouTube Apps から ReVanced Extended を削除しました。なぜならそれは",
+  "YouTube Apps에서 ReVanced Extended를 제거했습니다. 왜냐하면 그것이",
+  "Se eliminó ReVanced Extended en YouTube Apps ya que ha sido",
+  "ReVanced Extended a été supprimé des applications YouTube car il a été",
+  "ReVanced Extended wurde in YouTube Apps entfernt, da es"
+ ],
+ "Removed Nitter in Frontends as the lead dev decided to": [
+  "由于主开发人员的决定，已从前端中移除 Nitter",
+  "主開発者が決定したため、フロントエンドから Nitter を削除しました。",
+  "由于主开发人员的决定，已从前端中移除 Nitter",
+  "Se eliminó Nitter en Frontends ya que el desarrollador principal así lo decidió.",
+  "Retrait de Nitter dans les Frontends suite à la décision du développeur principal.",
+  "Nitter wurde in Frontends entfernt, da der leitende Entwickler dies entschieden hat."
+ ],
+ "Removed Erai-Raws in Anime DDL as they're closing registrations.": [
+  "由于 Erai-Raws 停止注册，已从 Anime DDL 中移除",
+  "Erai-Raws が登録を終了するため、Anime DDL から削除しました。",
+  "Erai-Raws가 등록을 중단함에 따라 Anime DDL에서 제거되었습니다.",
+  "Se eliminó Erai-Raws en Anime DDL ya que están cerrando las inscripciones.",
+  "Retrait d'Erai-Raws dans Anime DDL car ils ferment les inscriptions.",
+  "Erai-Raws wurde in Anime DDL entfernt, da sie die Registrierungen schließen."
+ ],
+ "Removed WorldCinema in Video DDL as they've gone premium only.": [
+  "由于 WorldCinema 已转为仅限高级会员，已从 Video DDL 中移除",
+  "WorldCinema がプレミアム限定になったため、Video DDL から削除しました。",
+  "WorldCinema이 프리미엄 전용으로 전환됨에 따라 Video DDL에서 제거되었습니다.",
+  "Se eliminó WorldCinema en Video DDL ya que ahora es solo para miembros premium.",
+  "Retrait de WorldCinema dans Video DDL car ils sont passés en premium uniquement.",
+  "WorldCinema wurde in Video DDL entfernt, da sie nur noch Premium anbieten."
+ ],
+ "Removed /r/ApkApps Megathread as it's no longer updated.": [
+  "由于 /r/ApkApps Megathread 不再更新，已将其移除",
+  "/r/ApkApps Megathread が更新されなくなったため、削除しました。",
+  "/r/ApkApps Megathread가 더 이상 업데이트되지 않아 제거되었습니다.",
+  "Se eliminó /r/ApkApps Megathread ya que ya no se actualiza.",
+  "Retrait de /r/ApkApps Megathread car il n'est plus mis à jour.",
+  "/r/ApkApps Megathread wurde entfernt, da es nicht mehr aktualisiert wird."
+ ],
+ "Removed Lunar Client in Minecraft Launchers as it's closed-source and their privacy policy is": [
+  "已从 Minecraft Launchers 中移除 Lunar Client，因为它是不开源的，且其隐私政策是",
+  "Lunar Client はオープンソースではなく、プライバシーポリシーが問題であるため、Minecraft Launchers から削除しました。",
+  "Minecraft Launchers에서 Lunar Client를 제거했습니다. 이는 소스 코드가 공개되지 않았으며 개인정보 보호 정책이",
+  "Se eliminó Lunar Client en Minecraft Launchers ya que es de código cerrado y su política de privacidad es",
+  "Retrait de Lunar Client dans Minecraft Launchers car il est closed-source et sa politique de confidentialité est",
+  "Lunar Client wurde in Minecraft Launchers entfernt, da es Closed-Source ist und deren Datenschutzrichtlinie"
+ ],
+ "Unstarred LibreWolf as Mullvad Browser is a similar project with": [
+  "取消了 LibreWolf 的收藏，因为 Mullvad Browser 是一个具有相似功能的类似项目",
+  "Mullvad Browser は、〜を持つ同様のプロジェクトであるため、LibreWolf のスターを外しました。",
+  "Mullvad Browser가 〜와 유사한 프로젝트이므로 LibreWolf의 별표를 해제했습니다.",
+  "Se desmarcó LibreWolf ya que Mullvad Browser es un proyecto similar con",
+  "Retrait de la star de LibreWolf car Mullvad Browser est un projet similaire avec",
+  "LibreWolf wurde von den Favoriten entfernt, da Mullvad Browser ein ähnliches Projekt mit ist"
+ ],
+ "Unstarred Zoo in AI Chatbots as it's no longer unlimited.": [
+  "取消了 Zoo 在 AI Chatbots 中的收藏，因为它不再提供无限使用",
+  "Zoo は無制限ではなくなったため、AI Chatbots からスターを外しました。",
+  "Zoo가 더 이상 무제한이 아니므로 AI Chatbots에서 별표를 해제했습니다.",
+  "Se desmarcó Zoo en AI Chatbots ya que ya no es ilimitado.",
+  "Retrait de la star de Zoo dans AI Chatbots car il n'est plus illimité.",
+  "Zoo wurde in AI Chatbots entstern, da es nicht mehr unbegrenzt ist."
+ ],
+ "Unstarred Phind in AI Chatbots as it no longer offers free GPT-4.": [
+  "取消了 Phind 在 AI Chatbots 中的收藏，因为它不再提供免费的 GPT-4",
+  "Phind は無料の GPT-4 を提供しなくなったため、AI Chatbots からスターを外しました。",
+  "Phind가 더 이상 무료 GPT-4를 제공하지 않으므로 AI Chatbots에서 별표를 해제했습니다.",
+  "Se desmarcó Phind en AI Chatbots ya que ya no ofrece GPT-4 gratuito.",
+  "Retrait de la star de Phind dans AI Chatbots car il n'offre plus de GPT-4 gratuit.",
+  "Phind wurde in AI Chatbots entstern, da es kein kostenloses GPT-4 mehr anbietet."
+ ],
+ "February 2025 updates. • Feb 1": [
+  "2025年2月更新。 • 2月1日",
+  "2025年2月のアップデート。 • 2月1日",
+  "2025년 2월 업데이트. • 2월 1일",
+  "Actualizaciones de febrero de 2025. • Feb 1",
+  "Mises à jour de février 2025. • 1 fév.",
+  "Updates im Februar 2025. • 1. Feb."
+ ],
+ "section to Audio Downloading.": [
+  "音频下载部分。",
+  "Audio Downloadingセクション。",
+  "오디오 다운로드 섹션.",
+  "sección de Descarga de Audio.",
+  "section de téléchargement audio.",
+  "Abschnitt zu Audio Downloading."
+ ],
+ "section under Food.": [
+  "食物下的部分。",
+  "Foodの下のセクション。",
+  "Food 아래의 섹션.",
+  "sección bajo Food.",
+  "section sous Food.",
+  "Abschnitt unter Food."
+ ],
+ "out of storage, cleaned up the section, and added labels.": [
+  "存储空间不足，清理了该部分，并添加了标签。",
+  "ストレージ不足のため、セクションをクリーンアップし、ラベルを追加しました。",
+  "저장 공간 부족으로 섹션을 정리하고 라벨을 추가했습니다.",
+  "sin espacio de almacenamiento, se limpió la sección y se agregaron etiquetas.",
+  "plus d'espace de stockage, la section a été nettoyée et des étiquettes ont été ajoutées.",
+  "Speicherplatz voll, Abschnitt bereinigt und Labels hinzugefügt."
+ ],
+ "For individual notes, we've stopped linking to pastebins and instead link to our own": [
+  "对于个人笔记，我们已停止链接到 pastebins，而是链接到我们自己的",
+  "個別のノートについては、pastebinsへのリンクを停止し、代わりに自社へのリンクを使用しています",
+  "개별 노트의 경우, pastebins로 연결하는 것을 중단하고 대신 자체 링크를 사용합니다",
+  "Para notas individuales, hemos dejado de enlazar a pastebins y en su lugar enlazamos a nuestros propios",
+  "Pour les notes individuelles, nous avons cessé de lier vers des pastebins et nous lions plutôt vers nos propres",
+  "Für einzelne Notizen haben wir aufgehört, auf Pastebins zu verlinken, und verlinken stattdessen auf unsere eigenen"
+ ],
+ "for streaming to help sort them more fairly. This is currently a work in progress, and more categories will be added to further separate sites at the top, such as mobile optimization, ad-free streaming, watch list syncing, and more.": [
+  "用于流媒体以帮助更公平地进行分类。这目前正在进行中，还将添加更多类别以进一步区分顶部的网站，例如移动优化、无广告流媒体、观看列表同步等。",
+  "ストリーミングをより公平に分類できるようにするため。これは現在進行中の作業であり、モバイル最適化、広告なしストリーミング、ウォッチリストの同期など、上部のサイトをさらに区別するためのカテゴリが追加される予定です。",
+  "스트리밍을 더 공정하게 분류하는 데 도움이 됩니다. 현재 작업 진행 중이며, 모바일 최적화, 광고 없는 스트리밍, 시청 목록 동기화 등 상단의 사이트를 더 세분화하기 위한 더 많은 카테고리가 추가될 예정입니다.",
+  "para streaming para ayudar a clasificarlos de manera más justa. Esto es actualmente un trabajo en progreso, y se agregarán más categorías para separar aún más los sitios en la parte superior, como optimización móvil, streaming sin anuncios, sincronización de lista de seguimiento y más.",
+  "pour le streaming afin d'aider à les classer plus équitablement. C'est actuellement un travail en cours, et d'autres catégories seront ajoutées pour séparer davantage les sites en haut, telles que l'optimisation mobile, le streaming sans publicité, la synchronisation de la liste de lecture, et plus encore.",
+  "für Streaming, um sie fairer zu sortieren. Dies ist derzeit ein laufendes Projekt, und es werden weitere Kategorien hinzugefügt, um die Websites oben weiter zu trennen, wie z. B. Mobiloptimierung, werbefreies Streaming, Watchlist-Synchronisierung und mehr."
+ ],
+ "in Online Chatbots. V3 is unlimited, and people seem to be really liking it so far.": [
+  "在在线聊天机器人中。V3是无限的，目前人们似乎非常喜欢它。",
+  "オンラインチャットボット内。V3は無制限で、これまでのところ非常に好評のようです。",
+  "온라인 챗봇에서. V3는 무제한이며, 사람들이 지금까지 매우 좋아하고 있는 것 같습니다.",
+  "en Chatbots en línea. V3 es ilimitado, y a la gente parece gustarle mucho hasta ahora.",
+  "dans les Chatbots en ligne. V3 est illimité, et les gens semblent beaucoup l'apprécier jusqu'à présent.",
+  "in Online Chatbots. V3 ist unbegrenzt, und die Leute scheinen es bisher sehr zu mögen."
+ ],
+ "in Anime Streaming. Has fast streams and did well in our polls.": [
+  "在动漫流媒体中。拥有快速的流媒体，并在我们的投票中表现出色。",
+  "アニメストリーミング内。高速ストリームがあり、当社の投票でも好成績を収めました。",
+  "애니메이션 스트리밍에서. 빠른 스트리밍을 제공하며 당사의 투표에서 좋은 성적을 거두었습니다.",
+  "en Streaming de Anime. Tiene transmisiones rápidas y le fue bien en nuestras encuestas.",
+  "dans le Streaming d'Anime. Propose des flux rapides et a obtenu de bons résultats dans nos sondages.",
+  "in Anime Streaming. Hat schnelle Streams und hat in unseren Umfragen gut abgeschnitten."
+ ],
+ "under Video Download. Both have big libraries, fast hosts, and single-click downloads.": [
+  "在视频下载下。两者都拥有庞大的资源库、快速的托管服务器以及一键下载功能。",
+  "ビデオダウンロードにて。どちらも膨大なライブラリ、高速なホスト、ワンクリックダウンロードを備えています。",
+  "비디오 다운로드 항목에. 둘 다 방대한 라이브러리, 빠른 호스트, 원클릭 다운로드를 제공합니다.",
+  "en la sección de Descarga de Video. Ambos tienen grandes bibliotecas, hosts rápidos y descargas de un solo clic.",
+  "sous Téléchargement Vidéo. Tous deux possèdent de vastes bibliothèques, des serveurs rapides et des téléchargements en un clic.",
+  "unter Video-Download. Beide verfügen über große Bibliotheken, schnelle Hosts und One-Click-Downloads."
+ ],
+ "in Game Saves. Feature-rich game save manager that supports all platforms.": [
+  "在游戏存档中。功能丰富的游戏存档管理器，支持所有平台。",
+  "ゲームセーブにて。全プラットフォームをサポートする多機能なゲームセーブマネージャー。",
+  "게임 저장 항목에. 모든 플랫폼을 지원하는 기능이 풍부한 게임 저장 관리자.",
+  "en Partidas Guardadas. Gestor de partidas guardadas rico en funciones que admite todas las plataformas.",
+  "dans Sauvegardes de jeu. Gestionnaire de sauvegardes de jeu riche en fonctionnalités prenant en charge toutes les plateformes.",
+  "unter Spielständen. Funktionsreicher Spielstand-Manager, der alle Plattformen unterstützt."
+ ],
+ "in Live TV. Nice UI, lots of channels, and consistent compared to similar options.": [
+  "在直播电视中。界面精美，频道众多，与同类产品相比表现稳定。",
+  "ライブTVにて。優れたUI、豊富なチャンネル、そして類似のオプションと比較して一貫性があります。",
+  "라이브 TV 항목에. 멋진 UI, 많은 채널, 그리고 유사한 옵션들과 비교했을 때 일관성이 있습니다.",
+  "en TV en Vivo. Interfaz agradable, muchos canales y consistente en comparación con opciones similares.",
+  "dans la TV en direct. Belle interface, beaucoup de chaînes et cohérent par rapport aux options similaires.",
+  "bei Live-TV. Schönes UI, viele Kanäle und konsistent im Vergleich zu ähnlichen Optionen."
+ ],
+ "in Android YouTube Apps. Feature-rich fork of NewPipe w/ SponsorBlock / ReturnYTDislikes.": [
+  "在 Android YouTube 应用中。NewPipe 的功能丰富分支，带有 SponsorBlock / ReturnYTDislikes。",
+  "Android YouTube アプリにて。SponsorBlock / ReturnYTDislikesを搭載した、NewPipeの多機能フォーク。",
+  "Android YouTube 앱에. SponsorBlock / ReturnYTDislikes가 포함된 NewPipe의 기능이 풍부한 포크 버전.",
+  "en Aplicaciones de YouTube para Android. Fork rico en funciones de NewPipe con SponsorBlock / ReturnYTDislikes.",
+  "dans les applications YouTube pour Android. Fork riche en fonctionnalités de NewPipe avec SponsorBlock / ReturnYTDislikes.",
+  "unter Android YouTube Apps. Funktionsreicher Fork von NewPipe mit SponsorBlock / ReturnYTDislikes."
+ ],
+ "in Pokémon section. Popular and fun Pokémon dungeon crawler.": [
+  "在 Pokémon 板块中。受欢迎且有趣的宝可梦地牢探索游戏。",
+  "Pokémonセクションにて。人気のある楽しいポケモンダンジョン探索ゲーム。",
+  "Pokémon 섹션에. 인기 있고 재미있는 포켓몬 던전 크롤러.",
+  "en la sección Pokémon. Popular y divertido juego de exploración de mazmorras de Pokémon.",
+  "dans la section Pokémon. Un jeu de type dungeon crawler Pokémon populaire et amusant.",
+  "im Pokémon-Bereich. Beliebter und unterhaltsamer Pokémon-Dungeon-Crawler."
+ ],
+ "in Stream Sync. Feature-rich video sync app that seems to work well for people.": [
+  "在 Stream Sync 中。功能丰富的视频同步应用，用户体验良好。",
+  "Stream Syncにて。ユーザーに好評な、機能豊富なビデオ同期アプリ。",
+  "Stream Sync 항목에. 기능이 풍부한 비디오 동기화 앱으로 사용자들에게 잘 작동하는 것으로 보입니다.",
+  "en Stream Sync. Aplicación de sincronización de video rica en funciones que parece funcionar bien para la gente.",
+  "dans Stream Sync. Application de synchronisation vidéo riche en fonctionnalités qui semble bien fonctionner pour les utilisateurs.",
+  "unter Stream Sync. Funktionsreiche Video-Sync-App, die bei den Nutzern gut anzukommen scheint."
+ ],
+ "under GIF Tools. High-quality GIF creation tools.": [
+  "在 GIF 工具下。高质量的 GIF 创建工具。",
+  "GIFツールにて。高品質なGIF作成ツール。",
+  "GIF 도구 항목에. 고품질 GIF 제작 도구.",
+  "bajo Herramientas GIF. Herramientas de creación de GIF de alta calidad.",
+  "sous Outils GIF. Outils de création de GIF de haute qualité.",
+  "unter GIF-Tools. Hochwertige GIF-Erstellungstools."
+ ],
+ "in iOS Apps. High-quality iOS app releases; stands out compared to similar TG groups.": [
+  "在 iOS 应用中。高质量的 iOS 应用发布；与类似的 TG 群组相比脱颖而出。",
+  "iOSアプリにて。高品質なiOSアプリリリース。類似のTGグループと比較して際立っています。",
+  "iOS 앱에. 고품질 iOS 앱 출시; 유사한 TG 그룹과 비교하여 돋보입니다.",
+  "en Aplicaciones de iOS. Lanzamientos de aplicaciones de iOS de alta calidad; destaca en comparación con grupos de TG similares.",
+  "dans les applications iOS. Sorties d'applications iOS de haute qualité ; se distingue par rapport aux groupes TG similaires.",
+  "unter iOS-Apps. Hochwertige iOS-App-Releases; hebt sich von ähnlichen TG-Gruppen ab."
+ ],
+ "under Audio Editors. Feature-rich digital audio workstation. It says it's a trial, but the trial never actually ends.": [
+  "在音频编辑器分类下。功能丰富的数字音频工作站。它说是试用版，但试用期实际上从未结束。",
+  "オーディオエディターの下に。機能豊富なデジタル・オーディオ・ワークステーション。試用版と表示されていますが、実際には試用期間が終了することはありません。",
+  "오디오 편집기 아래에. 기능이 풍부한 디지털 오디오 워크스테이션. 체험판이라고 표시되어 있지만, 체험 기간이 실제로 끝나지 않습니다.",
+  "bajo Editores de Audio. Estación de trabajo de audio digital con funciones completas. Dice que es una versión de prueba, pero la prueba nunca termina realmente.",
+  "sous les Éditeurs audio. Station de travail audio numérique riche en fonctionnalités. Il est indiqué qu'il s'agit d'une version d'essai, mais l'essai ne se termine jamais réellement.",
+  "unter Audio-Editoren. Funktionsreiche digitale Audio-Workstation. Es heißt, es sei eine Testversion, aber die Testphase endet eigentlich nie."
+ ],
+ "Added star back to": [
+  "将星标重新添加回",
+  "「」にスターを戻しました",
+  "\"\"에 다시 별표를 추가함",
+  "Se volvió a añadir la estrella a",
+  "Ajout de l'étoile à nouveau dans",
+  "Stern wieder hinzugefügt zu"
+ ],
+ "in Game DDL. Game download site with pre-installs and good hosts, similar to SteamRIP.": [
+  "在游戏 DDL 中。带有预装程序和优质主机的游戏下载网站，类似于 SteamRIP。",
+  "ゲーム DDL 内。SteamRIP に似た、プリインストール済みで優れたホストを持つゲームダウンロードサイト。",
+  "게임 DDL에서. SteamRIP과 유사하게 사전 설치 및 좋은 호스트를 제공하는 게임 다운로드 사이트.",
+  "en Game DDL. Sitio de descarga de juegos con preinstalaciones y buenos hosts, similar a SteamRIP.",
+  "dans Game DDL. Site de téléchargement de jeux avec préinstallations et bons hôtes, similaire à SteamRIP.",
+  "in Game DDL. Spiele-Downloadseite mit Pre-Installs und guten Hosts, ähnlich wie SteamRIP."
+ ],
+ "Unstarred Firehawk52 as Deezer ARLs are being nuked instantly now.": [
+  "取消了 Firehawk52 的星标，因为 Deezer ARLs 现在会被立即封杀。",
+  "Firehawk52 のスターを外しました。Deezer ARL が即座に無効化されるようになっているためです。",
+  "Firehawk52의 별표를 해제했습니다. Deezer ARL이 이제 즉시 차단되기 때문입니다.",
+  "Se quitó la estrella a Firehawk52 ya que los Deezer ARLs están siendo eliminados instantáneamente ahora.",
+  "Retrait de l'étoile de Firehawk52 car les Deezer ARL sont désormais instantanément supprimés.",
+  "Firehawk52 wurde entsternen, da Deezer ARLs jetzt sofort gelöscht werden."
+ ],
+ "Unstarred IPALibrary and replaced it with": [
+  "取消了 IPALibrary 的星标，并用其替换为",
+  "IPALibrary のスターを外し、代わりに以下に置き換えました",
+  "IPALibrary의 별표를 해제하고 다음으로 교체했습니다",
+  "Se quitó la estrella a IPALibrary y se reemplazó con",
+  "Retrait de l'étoile de IPALibrary et remplacement par",
+  "IPALibrary wurde entsternet und durch ersetzt"
+ ],
+ "as this is where IPALibrary sources its apps.": [
+  "因为这是 IPALibrary 获取其应用的地方。",
+  "IPALibrary がアプリのソースを取得している場所であるため。",
+  "이곳이 IPALibrary가 앱 소스를 가져오는 곳이기 때문입니다.",
+  "ya que aquí es donde IPALibrary obtiene sus aplicaciones.",
+  "car c'est là que IPALibrary puise ses applications.",
+  "da dies die Quelle ist, aus der IPALibrary seine Apps bezieht."
+ ],
+ "February 2026 updates • Feb 1": [
+  "2026年2月更新 • 2月1日",
+  "2026年2月のアップデート • 2月1日",
+  "2026년 2월 업데이트 • 2월 1일",
+  "Actualizaciones de febrero de 2026 • 1 de feb",
+  "Mises à jour de février 2026 • 1 fév",
+  "Februar 2026 Updates • 1. Feb"
+ ],
+ "Our site's default search is now": [
+  "我们网站的默认搜索现在是",
+  "当サイトのデフォルト検索は現在",
+  "저희 사이트의 기본 검색은 이제",
+  "La búsqueda predeterminada de nuestro sitio es ahora",
+  "La recherche par défaut de notre site est désormais",
+  "Die Standardsuche unserer Website ist jetzt"
  ]
 }
