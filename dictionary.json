@@ -126990,5 +126990,317 @@
   "La búsqueda predeterminada de nuestro sitio es ahora",
   "La recherche par défaut de notre site est désormais",
   "Die Standardsuche unserer Website ist jetzt"
+ ],
+ "which is a lot more accurate. You can toggle between both exact and fuzzy. TY to Zenith for doing this.": [
+  "这要准确得多。你可以在精确和模糊模式之间切换。感谢 Zenith 的实现。",
+  "これははるかに正確です。正確な検索と曖昧な検索を切り替えることができます。これを実現してくれた Zenith に感謝します。",
+  "이것은 훨씬 더 정확합니다. 정확한 검색과 퍼지 검색 사이를 전환할 수 있습니다. 이를 구현해 준 Zenith에 감사드립니다.",
+  "lo cual es mucho más preciso. Puedes alternar entre ambos, exacto y difuso. Gracias a Zenith por hacer esto.",
+  "ce qui est bien plus précis. Vous pouvez basculer entre le mode exact et le mode flou. Merci à Zenith pour cela.",
+  "was wesentlich genauer ist. Du kannst zwischen exakt und fuzzy hin- und herschalten. Danke an Zenith für die Umsetzung."
+ ],
+ "that can be viewed simply by hovering over them. TY to Bread for doing this.": [
+  "只需将鼠标悬停在其上即可查看。感谢 Bread 的实现。",
+  "マウスをホバーするだけで表示できます。これを実現してくれた Bread に感謝します。",
+  "마우스를 가져다 대는 것만으로 간단히 볼 수 있습니다. 이를 구현해 준 Bread에 감사드립니다.",
+  "que se pueden ver simplemente pasando el cursor sobre ellos. Gracias a Bread por hacer esto.",
+  "qui peuvent être consultés simplement en les survolant. Merci à Bread pour cela.",
+  "die einfach durch Darüberfahren mit der Maus angezeigt werden können. Danke an Bread für die Umsetzung."
+ ],
+ "You can now navigate through": [
+  "你现在可以浏览",
+  "これですべてをナビゲートできます",
+  "이제 다음을 통해 탐색할 수 있습니다",
+  "ahora puedes navegar a través de",
+  "vous pouvez désormais naviguer à travers",
+  "Sie können nun durch ... navigieren"
+ ],
+ "in a single search, page titles are now included in searches, and there is a blur effect behind the window. TY to Bread.": [
+  "在单次搜索中，页面标题现在已包含在搜索中，并且窗口后面有一个模糊效果。感谢 Bread。",
+  "単一の検索で、ページタイトルも検索に含まれるようになり、ウィンドウの後ろにブラー効果が表示されます。Bread に感謝します。",
+  "단일 검색에서 이제 페이지 제목이 검색에 포함되며, 창 뒤에 블러 효과가 적용됩니다. Bread에게 감사드립니다.",
+  "en una sola búsqueda, los títulos de las páginas ahora se incluyen en las búsquedas, y hay un efecto de desenfoque detrás de la ventana. Gracias a Bread.",
+  "dans une seule recherche, les titres de pages sont désormais inclus dans les recherches, et il y a un effet de flou derrière la fenêtre. Merci à Bread.",
+  "in einer einzigen Suche werden nun auch Seitentitel in die Suche einbezogen, und es gibt einen Unschärfeeffekt hinter dem Fenster. Danke an Bread."
+ ],
+ "to view only the indexes on a page, similar to the star toggle. TY to Zenith.": [
+  "仅查看页面上的索引，类似于星标切换。感谢 Zenith。",
+  "星印の切り替えと同様に、ページ上のインデックスのみを表示します。Zenith に感謝します。",
+  "페이지의 인덱스만 보기(별표 토글과 유사함). Zenith에게 감사드립니다.",
+  "para ver solo los índices de una página, similar al interruptor de estrella. Gracias a Zenith.",
+  "pour ne voir que les index d'une page, similaire à l'interrupteur d'étoile. Merci à Zenith.",
+  "um nur die Indizes auf einer Seite anzuzeigen, ähnlich wie der Stern-Umschalter. Danke an Zenith."
+ ],
+ "Fixed multiple mobile issues, including search not updating when typing; the navigation bar will now show immediately when scrolling up, instead of having to go all the way up. TY to Bread.": [
+  "修复了多个移动端问题，包括输入时搜索不更新；现在向上滚动时导航栏会立即显示，而无需一直滚动到顶部。感谢 Bread。",
+  "複数のモバイルの問題を修正しました。これには、入力中に検索が更新されない問題や、一番上までスクロールしなくても上にスクロールした際にナビゲーションバーがすぐに表示されるよう改善した点が含まれます。Bread に感謝します。",
+  "여러 모바일 문제를 수정했습니다. 여기에는 타이핑 시 검색이 업데이트되지 않는 문제와, 끝까지 올라갈 필요 없이 위로 스크롤할 때 탐색 바가 즉시 표시되는 기능이 포함됩니다. Bread에게 감사드립니다.",
+  "Se corrigieron varios problemas móviles, incluyendo que la búsqueda no se actualizaba al escribir; ahora la barra de navegación se mostrará inmediatamente al desplazarse hacia arriba, en lugar de tener que ir hasta arriba del todo. Gracias a Bread.",
+  "Correction de plusieurs problèmes mobiles, notamment la recherche qui ne s'actualisait pas lors de la saisie ; la barre de navigation s'affichera désormais immédiatement lors du défilement vers le haut, au lieu de devoir remonter tout en haut. Merci à Bread.",
+  "Mehrere mobile Probleme wurden behoben, darunter die Suche, die sich beim Tippen nicht aktualisierte; die Navigationsleiste wird nun sofort angezeigt, wenn man nach oben scrollt, anstatt ganz nach oben scrollen zu müssen. Danke an Bread."
+ ],
+ "as an option to the color picker. TY to Zenith.": [
+  "作为颜色选择器的选项。感谢 Zenith。",
+  "カラーピッカーのオプションとして。Zenith に感謝します。",
+  "색상 선택기의 옵션으로. Zenith에게 감사드립니다.",
+  "como una opción al selector de color. Gracias a Zenith.",
+  "comme option au sélecteur de couleurs. Merci à Zenith.",
+  "als Option zum Farbwähler. Danke an Zenith."
+ ],
+ "in Gaming Tools.": [
+  "在游戏工具中。",
+  "ゲームツール内に。",
+  "게임 도구에.",
+  "en Gaming Tools.",
+  "dans Gaming Tools.",
+  "in Gaming Tools."
+ ],
+ "in Gaming Tools. TY to Nattakit, Eitan, Chara, and Clara for making this.": [
+  "在游戏工具中。感谢 Nattakit, Eitan, Chara, 和 Clara 制作了此项。",
+  "ゲームツール内にあります。これを作成してくれた Nattakit, Eitan, Chara, そして Clara に感謝します。",
+  "게임 도구에 있습니다. 이를 제작해 준 Nattakit, Eitan, Chara, Clara에게 감사드립니다.",
+  "en Herramientas de juego. Gracias a Nattakit, Eitan, Chara y Clara por hacer esto.",
+  "dans les Outils de jeu. Merci à Nattakit, Eitan, Chara et Clara pour avoir fait cela.",
+  "in Gaming Tools. Danke an Nattakit, Eitan, Chara und Clara für die Erstellung."
+ ],
+ "in Gaming Tools. TY to Litekin for making this.": [
+  "在游戏工具中。感谢 Litekin 制作了此项。",
+  "ゲームツール内にあります。これを作成してくれた Litekin に感謝します。",
+  "게임 도구에 있습니다. 이를 제작해 준 Litekin에게 감사드립니다.",
+  "en Herramientas de juego. Gracias a Litekin por hacer esto.",
+  "dans les Outils de jeu. Merci à Litekin pour avoir fait cela.",
+  "in Gaming Tools. Danke an Litekin für die Erstellung."
+ ],
+ "under Educational. TY to Yeet + Manu for making this.": [
+  "在教育分类下。感谢 Yeet + Manu 制作了此项。",
+  "教育カテゴリの下にあります。これを作成してくれた Yeet + Manu に感謝します。",
+  "교육 카테고리에 있습니다. 이를 제작해 준 Yeet + Manu에게 감사드립니다.",
+  "bajo Educativo. Gracias a Yeet + Manu por hacer esto.",
+  "sous Éducation. Merci à Yeet + Manu pour avoir fait cela.",
+  "unter Bildung. Danke an Yeet + Manu für die Erstellung."
+ ],
+ "Starred Nitrome.": [
+  "收藏了 Nitrome。",
+  "Nitrome をスター付きにしました。",
+  "Nitrome를 즐겨찾기에 추가했습니다.",
+  "Nitrome marcado con estrella.",
+  "Nitrome mis en favoris.",
+  "Nitrome mit Stern markiert."
+ ],
+ "Starred Selenite.": [
+  "收藏了 Selenite。",
+  "Selenite をスター付きにしました。",
+  "Selenite를 즐겨찾기에 추가했습니다.",
+  "Selenite marcado con estrella.",
+  "Selenite mis en favoris.",
+  "Selenite mit Stern markiert."
+ ],
+ "under the Health section. TY to April + Pluey for making this.": [
+  "在健康板块下。感谢 April + Pluey 制作了此项。",
+  "健康セクションの下にあります。これを作成してくれた April + Pluey に感謝します。",
+  "건강 섹션 아래에 있습니다. 이를 제작해 준 April + Pluey에게 감사드립니다.",
+  "en la sección de Salud. Gracias a April + Pluey por hacer esto.",
+  "dans la section Santé. Merci à April + Pluey pour avoir fait cela.",
+  "im Bereich Gesundheit. Danke an April + Pluey für die Erstellung."
+ ],
+ "in Game Launchers. Has plugin-based downloads, torrents, RD + TorBox, good customization, achievements, friends list, playtime monitor, cloud saves, etc.": [
+  "在游戏启动器中。具有基于插件的下载、种子、RD + TorBox、良好的自定义、成就、好友列表、游戏时长监控、云存档等功能。",
+  "ゲームランチャー内にあります。プラグインベースのダウンロード、トレント、RD + TorBox、優れたカスタマイズ性、実績、フレンドリスト、プレイ時間モニター、クラウドセーブなどを備えています。",
+  "게임 런처에 있습니다. 플러그인 기반 다운로드, 토렌트, RD + TorBox, 우수한 커스터마이징, 업적, 친구 목록, 플레이 시간 모니터, 클라우드 저장 등을 지원합니다.",
+  "en Lanzadores de juegos. Tiene descargas basadas en complementos, torrents, RD + TorBox, buena personalización, logros, lista de amigos, monitor de tiempo de juego, guardados en la nube, etc.",
+  "dans les Lanceurs de jeux. Comprend des téléchargements basés sur des plugins, des torrents, RD + TorBox, une bonne personnalisation, des succès, une liste d'amis, un moniteur de temps de jeu, des sauvegardes cloud, etc.",
+  "in Game Launchern. Verfügt über pluginbasierte Downloads, Torrents, RD + TorBox, gute Anpassungsmöglichkeiten, Erfolge, Freundesliste, Spielzeit-Monitor, Cloud-Speicher usw."
+ ],
+ "in Android Audio. Open-source download app with support for multiple sites.": [
+  "在 Android 音频中。支持多个网站的开源下载应用。",
+  "Android オーディオ内にあります。複数のサイトをサポートするオープンソースのダウンロードアプリです。",
+  "Android 오디오에 있습니다. 여러 사이트를 지원하는 오픈 소스 다운로드 앱입니다.",
+  "en Audio de Android. Aplicación de descarga de código abierto con soporte para múltiples sitios.",
+  "dans Audio Android. Application de téléchargement open-source prenant en charge plusieurs sites.",
+  "in Android Audio. Open-Source-Download-App mit Unterstützung für mehrere Websites."
+ ],
+ "Starred both": [
+  "两个都收藏了",
+  "两个都收藏了",
+  "両方ともスター付き",
+  "Ambos marcados con estrella",
+  "Les deux en favoris",
+  "Beide mit Stern markiert"
+ ],
+ "in MC Launchers. Both are feature-rich forks of Prism that stood out more than other forks we tried.": [
+  "在 MC Launchers 中。两者都是功能丰富的 Prism 分叉版本，比我们尝试过的其他分叉版本更出色。",
+  "MC Launchersにて。どちらもPrismの機能豊富なフォークであり、試した他のフォークよりも際立っていました。",
+  "MC Launchers에서. 둘 다 Prism의 기능이 풍부한 포크 버전으로, 우리가 시도해 본 다른 포크들보다 더 뛰어납니다.",
+  "en MC Launchers. Ambos son forks de Prism ricos en funciones que destacaron más que otros forks que probamos.",
+  "dans les MC Launchers. Tous deux sont des forks de Prism riches en fonctionnalités qui se sont démarqués des autres forks que nous avons testés.",
+  "in MC Launchers. Beide sind funktionsreiche Prism-Forks, die mehr herausstachen als andere von uns getestete Forks."
+ ],
+ "in AI Chatbots. Gemini 3 Flash works well now and is ranked highly on LMArena.": [
+  "在 AI Chatbots 中。Gemini 3 Flash 现在运行良好，并在 LMArena 上排名很高。",
+  "AI Chatbotsにて。Gemini 3 Flashは現在うまく動作しており、LMArenaで高くランク付けされています。",
+  "AI Chatbots에서. Gemini 3 Flash는 현재 잘 작동하며 LMArena에서 높은 순위를 차지하고 있습니다.",
+  "en AI Chatbots. Gemini 3 Flash funciona bien ahora y tiene una alta clasificación en LMArena.",
+  "dans les AI Chatbots. Gemini 3 Flash fonctionne bien désormais et est hautement classé sur LMArena.",
+  "in AI Chatbots. Gemini 3 Flash funktioniert jetzt gut und ist auf LMArena hoch eingestuft."
+ ],
+ "in Android YouTube + Android YouTube Music. Ad-free YouTube patcher / ReVanced alternative.": [
+  "在 Android YouTube + Android YouTube Music 中。无广告 YouTube 修补程序 / ReVanced 替代品。",
+  "Android YouTube + Android YouTube Musicにて。広告なしYouTubeパッチャー / ReVancedの代替品。",
+  "Android YouTube + Android YouTube Music에서. 광고 없는 YouTube 패처 / ReVanced 대안.",
+  "en Android YouTube + Android YouTube Music. Parcheador de YouTube sin anuncios / alternativa a ReVanced.",
+  "dans Android YouTube + Android YouTube Music. Patch YouTube sans publicité / alternative à ReVanced.",
+  "in Android YouTube + Android YouTube Music. Werbefreier YouTube-Patcher / ReVanced-Alternative."
+ ],
+ "in Video Downloading. Both have big libraries + fast hosts.": [
+  "在 Video Downloading 中。两者都有庞大的库 + 快速的主机。",
+  "Video Downloadingにて。どちらも大規模なライブラリと高速なホストを備えています。",
+  "Video Downloading에서. 둘 다 방대한 라이브러리와 빠른 호스트를 보유하고 있습니다.",
+  "en Video Downloading. Ambos tienen grandes bibliotecas + hosts rápidos.",
+  "dans le Video Downloading. Les deux possèdent de grandes bibliothèques + des hôtes rapides.",
+  "in Video Downloading. Beide haben große Bibliotheken + schnelle Hosts."
+ ],
+ "in Android Video Players. Feature-rich mpv fork, improved UI, well-maintained.": [
+  "在 Android Video Players 中。功能丰富的 mpv 分叉版本，改进了 UI，维护良好。",
+  "Android Video Playersにて。機能豊富なmpvフォーク、改善されたUI、よくメンテナンスされています。",
+  "Android Video Players에서. 기능이 풍부한 mpv 포크, 개선된 UI, 잘 유지 관리됨.",
+  "en Android Video Players. Fork de mpv riche en fonctionnalités, interface utilisateur améliorée, bien entretenu.",
+  "dans les Android Video Players. Fork de mpv riche en fonctionnalités, interface utilisateur améliorée, bien entretenu.",
+  "in Android Video Players. Funktionsreicher mpv-Fork, verbesserte UI, gut gepflegt."
+ ],
+ "in Game Download. Custom multi-site game download search engine; uses only trusted sources.": [
+  "在 Game Download 中。自定义多站点游戏下载搜索引擎；仅使用受信任的来源。",
+  "Game Downloadにて。カスタムマルチサイトゲームダウンロード検索エンジン。信頼できるソースのみを使用。",
+  "Game Download에서. 커스텀 멀티 사이트 게임 다운로드 검색 엔진; 신뢰할 수 있는 소스만 사용.",
+  "en Game Download. Motor de búsqueda de descarga de juegos multi-sitio personalizado; utiliza solo fuentes confiables.",
+  "dans le Game Download. Moteur de recherche de téléchargement de jeux multi-sites personnalisé ; n'utilise que des sources de confiance.",
+  "in Game Download. Benutzerdefinierte Multi-Site-Spiele-Download-Suchmaschine; verwendet nur vertrauenswürdige Quellen."
+ ],
+ "in Freeware Sites. Web-based Microsoft Store explorer; bypasses the need for the Microsoft Store app.": [
+  "在 Freeware Sites 中。基于 Web 的 Microsoft Store 浏览器；绕过对 Microsoft Store 应用的需求。",
+  "Freeware Sitesにて。WebベースのMicrosoft Storeエクスプローラー。Microsoft Storeアプリの必要性を回避します。",
+  "Freeware Sites에서. 웹 기반 Microsoft Store 탐색기; Microsoft Store 앱의 필요성을 우회합니다.",
+  "en Freeware Sites. Explorador de Microsoft Store basado en la web; evita la necesidad de la aplicación Microsoft Store.",
+  "dans les Freeware Sites. Explorateur Microsoft Store basé sur le Web ; contourne le besoin de l'application Microsoft Store.",
+  "in Freeware Sites. Webbasierter Microsoft Store Explorer; umgeht die Notwendigkeit der Microsoft Store App."
+ ],
+ "in Ebook Readers. Open-source, highly customizable, plugin support; very good for e-readers.": [
+  "在电子书阅读器中。开源、高度可定制、支持插件；非常适合电子阅读器。",
+  "電子書籍リーダーにおいて。オープンソース、高度なカスタマイズ性、プラグイン対応。電子書籍リーダーに最適。",
+  "전자책 리더에서. 오픈 소스, 높은 커스터마이징 가능성, 플러그인 지원; 전자책 리더에 매우 적합함.",
+  "en Lectores de Ebooks. Código abierto, altamente personalizable, soporte de complementos; muy bueno para lectores electrónicos.",
+  "dans les liseuses d'Ebooks. Open-source, hautement personnalisable, support des plugins ; très bon pour les liseuses.",
+  "in Ebook-Readern. Open Source, hochgradig anpassbar, Plugin-Unterstützung; sehr gut für E-Reader."
+ ],
+ "in Movie Recommendation Tools. Interactive discovery visualization; a fun/unique way to find something to watch.": [
+  "在电影推荐工具中。交互式发现可视化；一种有趣/独特的方式来寻找观看内容。",
+  "映画レコメンドツールにおいて。インタラクティブな発見の可視化。何か見るものを見つけるための楽しくユニークな方法。",
+  "영화 추천 도구에서. 대화형 발견 시각화; 볼 만한 것을 찾는 재미있고 독특한 방법.",
+  "en Herramientas de Recomendación de Películas. Visualización de descubrimiento interactiva; una forma divertida/única de encontrar algo que ver.",
+  "dans les outils de recommandation de films. Visualisation de la découverte interactive ; une façon amusante/unique de trouver quelque chose à regarder.",
+  "in Film-Empfehlungstools. Interaktive Entdeckungsvisualisierung; eine unterhaltsame/einzigartige Art, etwas zum Anschauen zu finden."
+ ],
+ "in Geography. Well-maintained and useful geography learning site; covers 220+ countries, flags, territories, etc.": [
+  "在地理领域。维护良好且实用的地理学习网站；涵盖220多个国家、旗帜、领土等。",
+  "地理学において。よく整備された有用な地理学習サイト。220以上の国、旗、領土などを網羅。",
+  "지리학에서. 잘 관리되고 유용한 지리 학습 사이트; 220개 이상의 국가, 국기, 영토 등을 다룸.",
+  "en Geografía. Sitio de aprendizaje de geografía bien mantenido y útil; cubre más de 220 países, banderas, territorios, etc.",
+  "en Géographie. Site d'apprentissage de la géographie bien entretenu et utile ; couvre plus de 220 pays, drapeaux, territoires, etc.",
+  "in Geografie. Gut gepflegte und nützliche Geografie-Lernseite; deckt über 220 Länder, Flaggen, Territorien usw. ab."
+ ],
+ "in Browser Games. Updated version of Slope; has extra features, game modes, and an active custom map community.": [
+  "在浏览器游戏中。Slope的更新版本；具有额外功能、游戏模式和活跃的自定义地图社区。",
+  "ブラウザゲームにおいて。Slopeのアップデート版。追加機能、ゲームモード、活発なカスタムマップコミュニティを備えている。",
+  "브라우저 게임에서. Slope의 업데이트 버전; 추가 기능, 게임 모드 및 활발한 커스텀 맵 커뮤니티를 보유함.",
+  "en Juegos de Navegador. Versión actualizada de Slope; tiene funciones adicionales, modos de juego y una comunidad activa de mapas personalizados.",
+  "dans les jeux de navigateur. Version mise à jour de Slope ; dispose de fonctionnalités supplémentaires, de modes de jeu et d'une communauté active de cartes personnalisées.",
+  "in Browser-Spielen. Aktualisierte Version von Slope; verfügt über zusätzliche Funktionen, Spielmodi und eine aktive Custom-Map-Community."
+ ],
+ "in Image + Video Gen. Gives unlimited Nano Banana Pro images, and unlimited Sora 2, Veo 3.1, and Grok videos.": [
+  "在图像 + 视频生成中。提供无限量的 Nano Banana Pro 图像，以及无限量的 Sora 2、Veo 3.1 和 Grok 视频。",
+  "画像 + 動画生成において。無制限の Nano Banana Pro 画像、および無制限の Sora 2、Veo 3.1、Grok 動画を提供。",
+  "이미지 + 비디오 생성에서. 무제한의 Nano Banana Pro 이미지와 무제한의 Sora 2, Veo 3.1, Grok 비디오를 제공함.",
+  "en Gen. de Imagen + Video. Ofrece imágenes Nano Banana Pro ilimitadas, y videos Sora 2, Veo 3.1 y Grok ilimitados.",
+  "dans la génération d'images + vidéos. Offre des images Nano Banana Pro illimitées, ainsi que des vidéos Sora 2, Veo 3.1 et Grok illimitées.",
+  "in Bild- + Video-Gen. Bietet unbegrenzte Nano Banana Pro Bilder sowie unbegrenzte Sora 2, Veo 3.1 und Grok Videos."
+ ],
+ "Image Gen. Unlimited, no sign-up required, and has improved a lot quality-wise.": [
+  "图像生成。无限量，无需注册，且质量有了很大提升。",
+  "画像生成。無制限、登録不要、品質も大幅に向上。",
+  "이미지 생성. 무제한, 회원가입 불필요, 품질이 크게 향상됨.",
+  "Gen. de Imagen. Ilimitado, sin necesidad de registro, y ha mejorado mucho en cuanto a calidad.",
+  "Génération d'images. Illimité, sans inscription requise, et la qualité s'est beaucoup améliorée.",
+  "Bild-Gen. Unbegrenzt, keine Anmeldung erforderlich und die Qualität hat sich stark verbessert."
+ ],
+ "in Lo-Fi Radio. Has lots of options for stations and video backgrounds; higher-quality than most lo-fi sites we're sent.": [
+  "在 Lo-Fi 广播中。有许多电台和视频背景选项；比我们收到的大多数 lo-fi 网站质量更高。",
+  "Lo-Fi ラジオにおいて。ステーションやビデオ背景のオプションが豊富。送られてきたほとんどの lo-fi サイトよりも高品質。",
+  "Lo-Fi 라디오에서. 스테이션 및 비디오 배경 옵션이 많음; 우리가 받은 대부분의 lo-fi 사이트보다 품질이 높음.",
+  "en Radio Lo-Fi. Tiene muchas opciones para estaciones y fondos de video; de mayor calidad que la mayoría de los sitios lo-fi que nos envían.",
+  "dans la radio Lo-Fi. Propose de nombreuses options de stations et d'arrière-plans vidéo ; de meilleure qualité que la plupart des sites lo-fi que l'on nous envoie.",
+  "in Lo-Fi Radio. Bietet viele Optionen für Stationen und Video-Hintergründe; höhere Qualität als die meisten Lo-Fi-Seiten, die uns geschickt werden."
+ ],
+ "in the Navigation section. Helps fill in missing OpenStreetMap data by completing quests.": [
+  "在导航部分。通过完成任务来帮助填补缺失的 OpenStreetMap 数据。",
+  "ナビゲーションセクションに。クエストを完了することで、不足している OpenStreetMap のデータを補完するのに役立ちます。",
+  "在导航部分。通过完成任务来帮助填补缺失的 OpenStreetMap 数据。",
+  "en la sección de Navegación. Ayuda a completar los datos faltantes de OpenStreetMap mediante la realización de misiones.",
+  "dans la section Navigation. Aide à compléter les données manquantes d'OpenStreetMap en réalisant des quêtes.",
+  "im Bereich Navigation. Hilft dabei, fehlende OpenStreetMap-Daten durch das Abschließen von Quests zu ergänzen."
+ ],
+ "in Browser Games. After going through this section, these three seemed to stand out the most, but if we missed any other good ones, feel free to let us know. We did also consider AddictingGames + Poki, but were too unsure on both.": [
+  "在浏览器游戏中。浏览完这一部分后，这三个似乎最引人注目，但如果我们遗漏了其他好的，请随时告诉我们。我们也考虑过 AddictingGames + Poki，但对两者都不太确定。",
+  "ブラウザゲームにて。このセクションを確認した後、この3つが最も際立っているように見えましたが、もし他にも良いものを見落としていたら、ぜひ教えてください。AddictingGames + Poki も検討しましたが、どちらも確信が持てませんでした。",
+  "브라우저 게임에서. 이 섹션을 살펴본 후, 이 세 가지가 가장 눈에 띄는 것 같았지만, 다른 좋은 게임을 놓쳤다면 언제든지 알려주세요. AddictingGames + Poki도 고려했지만, 두 곳 모두 확신이 서지 않았습니다.",
+  "en Juegos de Navegador. Después de revisar esta sección, estos tres parecieron destacar más, pero si pasamos por alto algún otro bueno, no dudes en hacérnoslo saber. También consideramos AddictingGames + Poki, pero no estábamos muy seguros de ambos.",
+  "dans les Jeux par Navigateur. Après avoir parcouru cette section, ces trois-là ont semblé se démarquer le plus, mais si nous en avons oublié d'autres de qualité, n'hésitez pas à nous le faire savoir. Nous avons également envisagé AddictingGames + Poki, mais nous n'étions pas très sûrs des deux.",
+  "in Browser Games. Nachdem wir diesen Abschnitt durchgegangen sind, schienen diese drei am meisten herauszustechen, aber wenn wir andere gute übersehen haben, lassen Sie es uns bitte wissen. Wir haben auch AddictingGames + Poki in Betracht gezogen, waren uns aber bei beiden zu unsicher."
+ ],
+ "Removed BATO.to as": [
+  "已移除 BATO.to，因为",
+  "BATO.to を削除しました。理由は",
+  "BATO.to를 제거했습니다. 이유는",
+  "Se eliminó BATO.to como",
+  "Supprimé BATO.to car",
+  "BATO.to wurde entfernt, da"
+ ],
+ "and they've been forced to shut down the site.": [
+  "并且他们被迫关闭了该网站。",
+  "そして、彼らはサイトの閉鎖を余儀なくされました。",
+  "그리고 그들은 사이트를 폐쇄해야만 했습니다.",
+  "y se han visto obligados a cerrar el sitio.",
+  "et ils ont été contraints de fermer le site.",
+  "und sie waren gezwungen, die Seite zu schließen."
+ ],
+ "Removed EeveeSpotifyReborn as it's been archived.": [
+  "已移除 EeveeSpotifyReborn，因为它已被存档。",
+  "EeveeSpotifyReborn はアーカイブされたため削除しました。",
+  "EeveeSpotifyReborn을 제거했습니다. 아카이브되었기 때문입니다.",
+  "Se eliminó EeveeSpotifyReborn ya que ha sido archivado.",
+  "Supprimé EeveeSpotifyReborn car il a été archivé.",
+  "EeveeSpotifyReborn wurde entfernt, da es archiviert wurde."
+ ],
+ "Removed MangaPark as their site is redirecting to ads now.": [
+  "已移除 MangaPark，因为他们的网站现在正在重定向到广告。",
+  "MangaPark は、サイトが広告にリダイレクトされるようになったため削除しました。",
+  "MangaPark을 제거했습니다. 사이트가 현재 광고로 리다이렉트되고 있기 때문입니다.",
+  "Se eliminó MangaPark ya que su sitio ahora redirige a anuncios.",
+  "Supprimé MangaPark car leur site redirige désormais vers des publicités.",
+  "MangaPark wurde entfernt, da ihre Website jetzt auf Werbung weiterleitet."
+ ],
+ "Happy New Year everyone! We've made a lot of progress this year. • Jan 1": [
+  "新年快乐，大家！我们今年取得了很大进展。• 1月1日",
+  "新年あけましておめでとうございます、皆さん！今年は多くの進歩を遂げることができました。• 1月1日",
+  "새해 복 많이 받으세요, 여러분! 우리는 올해 많은 진전을 이루었습니다. • 1월 1일",
+  "¡Feliz Año Nuevo a todos! Hemos logrado muchos progresos este año. • 1 de enero",
+  "Bonne année à tous ! Nous avons fait beaucoup de progrès cette année. • 1er janv.",
+  "Frohes neues Jahr an alle! Wir haben dieses Jahr große Fortschritte gemacht. • 1. Jan."
+ ],
+ "Kai": [
+  "Kai",
+  "Kai",
+  "Kai",
+  "Kai",
+  "Kai",
+  "Kai"
  ]
 }
