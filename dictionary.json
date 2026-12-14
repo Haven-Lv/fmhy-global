@@ -128030,5 +128030,325 @@
   "en hosts de archivos. Buena velocidad, 25 GB por archivo y dura 15 días después de la última descarga.",
   "dans les hébergeurs de fichiers. Bonne vitesse, 25 Go par fichier et dure 15 jours après le dernier téléchargement.",
   "bei File-Hosts. Gute Geschwindigkeit, 25 GB pro Datei und hält 15 Tage nach dem letzten Download."
+ ],
+ "in Image Gen. Has unlimited Imagen 4, Qwen, and Nano Banana.": [
+  "在图像生成中。拥有无限量的 Imagen 4、Qwen 和 Nano Banana。",
+  "画像生成にて。Imagen 4、Qwen、Nano Bananaが無制限で使用可能です。",
+  "이미지 생성에서. Imagen 4, Qwen, Nano Banana를 무제한으로 사용할 수 있습니다.",
+  "en Generación de Imágenes. Tiene Imagen 4, Qwen y Nano Banana ilimitados.",
+  "en Génération d'images. Dispose d'un accès illimité à Imagen 4, Qwen et Nano Banana.",
+  "in Bildgenerierung. Verfügt über unbegrenztes Imagen 4, Qwen und Nano Banana."
+ ],
+ "in iOS Streaming. This uses Stremio plugins and has fewer limits than the \"Lite\" version currently available on iOS.": [
+  "在 iOS 流媒体中。这使用 Stremio 插件，且限制比目前 iOS 上提供的 \"Lite\" 版本更少。",
+  "iOSストリーミングにて。Stremioプラグインを使用しており、現在iOSで利用可能な「Lite」バージョンよりも制限が少ないです。",
+  "iOS 스트리밍에서. Stremio 플러그인을 사용하며, 현재 iOS에서 사용할 수 있는 \"Lite\" 버전보다 제한이 적습니다.",
+  "en Streaming de iOS. Utiliza complementos de Stremio y tiene menos límites que la versión \"Lite\" disponible actualmente en iOS.",
+  "en Streaming iOS. Utilise des plugins Stremio et possède moins de limites que la version « Lite » actuellement disponible sur iOS.",
+  "in Android-Torrenting. Nutzt Stremio-Plugins und hat weniger Einschränkungen als die derzeit auf iOS verfügbare „Lite“-Version."
+ ],
+ "in Android Torrenting. Allows binding, is well-maintained, and ads can easily be blocked via DNS.": [
+  "在 Android 下载种子中。允许绑定，维护良好，且可以通过 DNS 轻松拦截广告。",
+  "Android torrentingにて。バインドが可能で、メンテナンスも行き届いており、DNS経由で広告を簡単にブロックできます。",
+  "Android 토렌트에서. 바인딩을 허용하며, 관리가 잘 되고 있으며, DNS를 통해 광고를 쉽게 차단할 수 있습니다.",
+  "en Torrenting de Android. Permite la vinculación, está bien mantenido y los anuncios se pueden bloquear fácilmente mediante DNS.",
+  "en Torrenting Android. Permet le binding, est bien entretenu et les publicités peuvent être facilement bloquées via DNS.",
+  "in Android-Torrenting. Erlaubt Binding, wird gut gepflegt und Werbung kann einfach über DNS blockiert werden."
+ ],
+ "in Physical Health. A sleep hygiene/science guide; seems to be well-received so far, curated by Dan.": [
+  "在身体健康中。睡眠卫生/科学指南；目前似乎广受好评，由 Dan 策划。",
+  "身体の健康にて。睡眠衛生/科学ガイド。これまでのところ好評のようで、Danによってキュレーションされています。",
+  "신체 건강에서. 수면 위생/과학 가이드; 현재까지 좋은 반응을 얻고 있으며, Dan이 큐레이팅했습니다.",
+  "en Salud Física. Una guía de higiene/ciencia del sueño; parece haber sido bien recibida hasta ahora, curada por Dan.",
+  "en Santé Physique. Un guide sur l'hygiène/la science du sommeil ; semble être bien accueilli jusqu'à présent, organisé par Dan.",
+  "in Körperliche Gesundheit. Ein Leitfaden für Schlafhygiene/Wissenschaft; scheint bisher gut aufgenommen worden zu sein, kuratiert von Dan."
+ ],
+ "in Remakes / Recreations. Complete ground-up reimplementation of Morrowind": [
+  "在重制 / 复刻中。对 Morrowind 的完全从零开始的重新实现",
+  "リメイク / 再現にて。Morrowindの完全なゼロからの再実装",
+  "리메이크 / 재현에서. Morrowind를 처음부터 완전히 다시 구현함",
+  "en Remakes / Recreaciones. Reimplementación completa desde cero de Morrowind",
+  "en Remakes / Recréations. Réimplémentation complète de Morrowind à partir de zéro",
+  "in Remakes / Rekreationen. Vollständige Neuimplementierung von Morrowind von Grund auf"
+ ],
+ "themselves.": [
+  "他们自己。",
+  "彼ら自身。",
+  "그들 자신.",
+  "ellos mismos.",
+  "eux-mêmes.",
+  "sie selbst."
+ ],
+ "in Remakes / Recreations. Feature-rich Guitar Hero clone, thousands of songs + playlists, no lag, works with all guitar controllers, and supports MIDI drum kits.": [
+  "在重制 / 复刻中。功能丰富的 Guitar Hero 克隆版，拥有数千首歌曲 + 播放列表，无延迟，适用于所有吉他控制器，并支持 MIDI 鼓组。",
+  "リメイク / 再現にて。機能豊富なGuitar Heroクローン。数千曲の楽曲＋プレイリスト、ラグなし、すべてのギターコントローラーに対応し、MIDIドラムキットもサポートしています。",
+  "리메이크 / 재현에서. 기능이 풍부한 Guitar Hero 클론, 수천 곡의 노래 + 플레이리스트, 지연 없음, 모든 기타 컨트롤러와 작동하며 MIDI 드럼 키트를 지원합니다.",
+  "en Remakes / Recreaciones. Clon de Guitar Hero rico en funciones, miles de canciones + listas de reproducción, sin lag, funciona con todos los controladores de guitarra y admite kits de batería MIDI.",
+  "en Remakes / Recréations. Clone de Guitar Hero riche en fonctionnalités, des milliers de chansons + playlists, sans décalage, fonctionne avec tous les contrôleurs de guitare et prend en charge les kits de batterie MIDI.",
+  "in Remakes / Rekreationen. Funktionsreicher Guitar Hero-Klon, Tausende von Songs + Playlists, ohne Verzögerung, funktioniert mit allen Gitarren-Controllern und unterstützt MIDI-Drumkits."
+ ],
+ "in Multiplayer Browser Games. Has quality versions of things like Monopoly, GeoGuessr, card games, etc.": [
+  "在多人浏览器游戏中。拥有像 Monopoly、GeoGuessr、卡牌游戏等高质量版本。",
+  "マルチプレイヤーブラウザゲームにて。Monopoly、GeoGuessr、カードゲームなどの高品質なバージョンがあります。",
+  "멀티플레이어 브라우저 게임에서. Monopoly, GeoGuessr, 카드 게임 등과 같은 고품질 버전을 보유하고 있습니다.",
+  "en Juegos de navegador multijugador. Tiene versiones de calidad de cosas como Monopoly, GeoGuessr, juegos de cartas, etc.",
+  "en Jeux de navigateur multijoueurs. Propose des versions de qualité de Monopoly, GeoGuessr, jeux de cartes, etc.",
+  "in Multiplayer-Browserspielen. Verfügt über hochwertige Versionen von Dingen wie Monopoly, GeoGuessr, Kartenspielen usw."
+ ],
+ "in Virtual Machines. Performs well on non-Windows systems; best used with Virt-Manager or Vagrantup.": [
+  "在虚拟机中。在非 Windows 系统上表现良好；最好配合 Virt-Manager 或 Vagrantup 使用。",
+  "仮想マシン内で。非Windowsシステムで良好に動作します。Virt-ManagerまたはVagrantupとの併用が最適です。",
+  "가상 머신에서. 비 Windows 시스템에서 잘 작동합니다. Virt-Manager 또는 Vagrantup와 함께 사용하는 것이 가장 좋습니다.",
+  "en máquinas virtuales. Funciona bien en sistemas que no son Windows; se recomienda usar con Virt-Manager o Vagrantup.",
+  "dans les machines virtuelles. Fonctionne bien sur les systèmes non Windows ; à utiliser de préférence avec Virt-Manager ou Vagrantup.",
+  "in virtuellen Maschinen. Erbringt gute Leistungen auf Nicht-Windows-Systemen; am besten mit Virt-Manager oder Vagrantup zu verwenden."
+ ],
+ "in File Backup. Easy to use, multi-platform, and performed well in benchmarks.": [
+  "在文件备份中。易于使用，跨平台，并在基准测试中表现良好。",
+  "ファイルバックアップにおいて。使いやすく、マルチプラットフォームに対応しており、ベンチマークでも良好な結果を示しました。",
+  "파일 백업에서. 사용하기 쉽고 멀티 플랫폼을 지원하며, 벤치마크에서 좋은 성능을 보였습니다.",
+  "en copia de seguridad de archivos. Fácil de usar, multiplataforma y con buen rendimiento en las pruebas de referencia.",
+  "dans la sauvegarde de fichiers. Facile à utiliser, multiplateforme et a obtenu de bons résultats lors des tests de performance.",
+  "in der Dateisicherung. Einfach zu bedienen, plattformübergreifend und schnittgut in Benchmarks."
+ ],
+ "in Coding AIs. This seems to have some of the best limits as of now.": [
+  "在编程 AI 中。目前看来，这似乎拥有目前最好的限制。",
+  "コーディングAIにおいて。現時点では、これが最も優れた制限を備えているようです。",
+  "코딩 AI에서. 현재로서는 이것이 가장 좋은 제한을 가지고 있는 것으로 보입니다.",
+  "en IAs de programación. Parece tener algunos de los mejores límites hasta ahora.",
+  "dans les IA de codage. Cela semble avoir certaines des meilleures limites à ce jour.",
+  "bei Coding-KIs. Dies scheint derzeit einige der besten Limits zu haben."
+ ],
+ "Removed CrocDB as they've been": [
+  "已移除 CrocDB，因为他们已经",
+  "CrocDBを削除しました。理由は、彼らが",
+  "CrocDB를 제거했습니다. 그들이",
+  "Se eliminó CrocDB porque han sido",
+  "Suppression de CrocDB car ils ont été",
+  "CrocDB wurde entfernt, da sie"
+ ],
+ "Removed the IcebergCharts website as they've been": [
+  "已移除 IcebergCharts 网站，因为他们已经",
+  "IcebergChartsのウェブサイトを削除しました。理由は、彼らが",
+  "IcebergCharts 웹사이트를 제거했습니다. 그들이",
+  "Se eliminó el sitio web IcebergCharts porque han sido",
+  "Suppression du site web IcebergCharts car ils ont été",
+  "Die IcebergCharts-Website wurde entfernt, da sie"
+ ],
+ "and can't figure out why it's happening. We may re-add it in the future if they figure it out. Note that we'll keep the subreddit in its place for now.": [
+  "并且无法弄清楚为什么会发生这种情况。如果他们弄清楚了，我们将来可能会重新添加它。请注意，我们目前会保留该 subreddit。",
+  "そして、なぜこのようなことが起きているのか分かっていません。原因が判明すれば、将来的に再追加する可能性があります。なお、subredditは当面そのまま維持します。",
+  "그리고 왜 이런 일이 발생하는지 파악할 수 없습니다. 원인이 밝혀지면 나중에 다시 추가할 수도 있습니다. 참고로 subreddit은 당분간 그대로 유지됩니다.",
+  "y no podemos entender por qué está sucediendo. Es posible que lo volvamos a añadir en el futuro si descubren la razón. Ten en cuenta que mantendremos el subreddit en su lugar por ahora.",
+  "et nous ne comprenons pas pourquoi cela se produit. Nous pourrons éventuellement le rajouter à l'avenir s'ils trouvent la solution. Notez que nous garderons le subreddit en place pour le moment.",
+  "und wir können nicht herausfinden, warum das passiert. Wir werden es möglicherweise in Zukunft wieder hinzufügen, falls die Ursache geklärt wird. Bitte beachte, dass wir das Subreddit vorerst beibehalten."
+ ],
+ "Removed CanvasBlocker as it's Firefox-only, and FF has this built-in now; it can also apparently make fingerprinting worse in some cases and isn't maintained well anymore.": [
+  "已移除 CanvasBlocker，因为它仅限 Firefox，且 FF 现在已内置此功能；此外，在某些情况下它似乎会使指纹识别变得更糟，且不再得到良好的维护。",
+  "CanvasBlockerを削除しました。Firefox専用であり、現在はFFに標準搭載されているためです。また、場合によってはフィンガープリント対策を悪化させる可能性があり、メンテナンスも十分に行われていません。",
+  "CanvasBlocker를 제거했습니다. Firefox 전용이며, FF에 이제 이 기능이 내장되어 있기 때문입니다. 또한 일부 경우에는 핑거프린팅을 악화시킬 수 있고 더 이상 관리가 잘 되지 않습니다.",
+  "Se eliminó CanvasBlocker ya que es solo para Firefox, y FF ya lo incluye de forma integrada; además, al parecer puede empeorar el fingerprinting en algunos casos y ya no se mantiene bien.",
+  "Suppression de CanvasBlocker car il est réservé à Firefox, et FF l'intègre désormais nativement ; il peut également apparemment aggraver le fingerprinting dans certains cas et n'est plus bien maintenu.",
+  "CanvasBlocker wurde entfernt, da es nur für Firefox verfügbar ist und FF dies nun integriert hat; zudem kann es in einigen Fällen das Fingerprinting verschlechtern und wird nicht mehr gut gepflegt."
+ ],
+ "Removed FTV and WAC from Live Sports as both are now gone.": [
+  "已从 Live Sports 中移除 FTV 和 WAC，因为两者现在都已消失。",
+  "Live SportsからFTVとWACを削除しました。どちらも現在はなくなっているためです。",
+  "Live Sports에서 FTV와 WAC를 제거했습니다. 두 서비스 모두 현재 사라졌기 때문입니다.",
+  "Se eliminaron FTV y WAC de Live Sports, ya que ambos han desaparecido.",
+  "Suppression de FTV et WAC de Live Sports, car les deux ont disparu.",
+  "FTV und WAC wurden aus Live Sports entfernt, da beide nicht mehr existieren."
+ ],
+ "with DLC-Unlockers.": [
+  "带有 DLC 解锁器。",
+  "DLCアンロッカー付き。",
+  "DLC 언로커 포함.",
+  "con desbloqueadores de DLC.",
+  "avec des débloqueurs de DLC.",
+  "mit DLC-Unlockern."
+ ],
+ "Linked the": [
+  "链接了",
+  "リンクされた",
+  "연결됨",
+  "Enlazado con",
+  "Lié au",
+  "Verknüpft mit"
+ ],
+ "in all index pages, i.e., Image Tools, Dev Tools, Storage, Base64, NSFW, and Unsafe.": [
+  "在所有索引页面中，即：图像工具、开发工具、存储、Base64、NSFW 和 Unsafe。",
+  "すべてのインデックスページ、すなわち Image Tools、Dev Tools、Storage、Base64、NSFW、Unsafe に。",
+  "모든 인덱스 페이지(즉, Image Tools, Dev Tools, Storage, Base64, NSFW, Unsafe)에.",
+  "en todas las páginas de índice, es decir, Image Tools, Dev Tools, Storage, Base64, NSFW y Unsafe.",
+  "dans toutes les pages d'index, c'est-à-dire Image Tools, Dev Tools, Storage, Base64, NSFW et Unsafe.",
+  "auf allen Indexseiten, d. h. Image Tools, Dev Tools, Storage, Base64, NSFW und Unsafe."
+ ],
+ "in Streaming Sites. Great for obscure TV.": [
+  "在流媒体网站中。非常适合冷门电视节目。",
+  "ストリーミングサイトにて。マイナーなテレビ番組に最適。",
+  "스트리밍 사이트에서. 잘 알려지지 않은 TV 프로그램에 좋습니다.",
+  "en Sitios de Streaming. Ideal para televisión poco conocida.",
+  "dans les sites de streaming. Idéal pour la télévision obscure.",
+  "in Streaming-Seiten. Ideal für obskure TV-Sendungen."
+ ],
+ "in Video Download. 4K Movie Host.": [
+  "在视频下载中。4K 电影托管。",
+  "ビデオダウンロードにて。4Kムービーホスト。",
+  "비디오 다운로드에서. 4K 영화 호스트.",
+  "en Descarga de Vídeo. Host de películas 4K.",
+  "dans le téléchargement vidéo. Hébergeur de films 4K.",
+  "beim Video-Download. 4K-Film-Host."
+ ],
+ "in Game Tracking. RYM's new game rating site.": [
+  "在游戏追踪中。RYM 的新游戏评分网站。",
+  "ゲームトラッキングにて。RYMの新しいゲーム評価サイト。",
+  "게임 트래킹에서. RYM의 새로운 게임 평점 사이트.",
+  "en Seguimiento de Juegos. El nuevo sitio de calificación de juegos de RYM.",
+  "dans le suivi de jeux. Le nouveau site de notation de jeux de RYM.",
+  "beim Game Tracking. RYMs neue Spiele-Bewertungsseite."
+ ],
+ "in Audio Streaming. Huge collection of live band videos.": [
+  "在音频流媒体中。海量的现场乐队视频收藏。",
+  "オーディオストリーミングにて。膨大なライブバンドビデオのコレクション。",
+  "오디오 스트리밍에서. 방대한 라이브 밴드 영상 컬렉션.",
+  "en Streaming de Audio. Enorme colección de vídeos de bandas en vivo.",
+  "dans le streaming audio. Énorme collection de vidéos de groupes en direct.",
+  "beim Audio-Streaming. Riesige Sammlung von Live-Band-Videos."
+ ],
+ "in Audio Download. Game / Anime Soundtracks.": [
+  "在音频下载中。游戏 / 动漫原声带。",
+  "オーディオダウンロードにて。ゲーム / アニメサウンドトラック。",
+  "오디오 다운로드에서. 게임 / 애니메이션 사운드트랙.",
+  "en Descarga de Audio. Bandas sonoras de juegos / anime.",
+  "dans le téléchargement audio. Bandes originales de jeux / anime.",
+  "beim Audio-Download. Game / Anime Soundtracks."
+ ],
+ "in Steam / Epic. DLC Unlocker.": [
+  "在 Steam / Epic 中。DLC Unlocker。",
+  "Steam / Epic 内。DLC Unlocker。",
+  "Steam / Epic 내. DLC Unlocker.",
+  "en Steam / Epic. DLC Unlocker.",
+  "dans Steam / Epic. DLC Unlocker.",
+  "in Steam / Epic. DLC Unlocker."
+ ],
+ "in iOS Audio. Spotilife + Sposify IPA.": [
+  "在 iOS Audio 中。Spotilife + Sposify IPA。",
+  "iOS Audio 内。Spotilife + Sposify IPA。",
+  "iOS Audio 내. Spotilife + Sposify IPA.",
+  "en iOS Audio. Spotilife + Sposify IPA.",
+  "dans iOS Audio. Spotilife + Sposify IPA.",
+  "in iOS Audio. Spotilife + Sposify IPA."
+ ],
+ "in YouTube Tools. Channel discovery.": [
+  "在 YouTube Tools 中。频道发现。",
+  "YouTube Tools 内。チャンネル発見。",
+  "YouTube Tools 내. 채널 검색.",
+  "en YouTube Tools. Descubrimiento de canales.",
+  "dans YouTube Tools. Découverte de chaînes.",
+  "in YouTube Tools. Kanalsuche."
+ ],
+ "in Privacy Tools. Encrypt download URLs.": [
+  "在 Privacy Tools 中。加密下载链接。",
+  "Privacy Tools 内。ダウンロードURLを暗号化。",
+  "Privacy Tools 내. 다운로드 URL 암호화.",
+  "en Privacy Tools. Cifrar URLs de descarga.",
+  "dans Privacy Tools. Chiffrer les URL de téléchargement.",
+  "in Privacy Tools. Download-URLs verschlüsseln."
+ ],
+ "Removed Soap2Day in Streaming Sites as they've shut down.": [
+  "由于已关闭，已从 Streaming Sites 中移除 Soap2Day。",
+  "閉鎖されたため、Streaming Sites から Soap2Day を削除しました。",
+  "Soap2Day가 폐쇄되어 Streaming Sites에서 제거되었습니다.",
+  "Se eliminó Soap2Day en Streaming Sites ya que han cerrado.",
+  "Supprimé Soap2Day dans Streaming Sites car ils ont fermé.",
+  "Soap2Day wurde aus Streaming Sites entfernt, da sie geschlossen wurden."
+ ],
+ "Unstarred JustChill in Streaming Sites as they've been dealing with DDoS attacks and now require logins.": [
+  "由于正在遭受 DDoS 攻击且现在需要登录，已从 Streaming Sites 中取消 JustChill 的收藏。",
+  "DDoS攻撃への対応とログイン必須化のため、Streaming Sites から JustChill のスターを外しました。",
+  "DDoS 공격 대응 및 로그인 요구로 인해 Streaming Sites에서 JustChill의 즐겨찾기를 해제했습니다.",
+  "Se quitó la estrella a JustChill en Streaming Sites ya que han estado sufriendo ataques DDoS y ahora requieren inicio de sesión.",
+  "Retrait de l'étoile de JustChill dans Streaming Sites car ils subissent des attaques DDoS et nécessitent désormais une connexion.",
+  "JustChill in Streaming Sites wurde entsternen, da sie mit DDoS-Angriffen zu kämpfen haben und nun Logins erfordern."
+ ],
+ "Removed Rinzry in Video Download as drive generators no longer work.": [
+  "由于网盘生成器不再工作，已从 Video Download 中移除 Rinzry。",
+  "ドライブ生成器が機能しなくなったため、Video Download から Rinzry を削除しました。",
+  "드라이브 생성기가 더 이상 작동하지 않아 Video Download에서 Rinzry를 제거했습니다.",
+  "Se eliminó Rinzry en Video Download ya que los generadores de unidades ya no funcionan.",
+  "Supprimé Rinzry dans Video Download car les générateurs de drive ne fonctionnent plus.",
+  "Rinzry wurde in Video Download entfernt, da Drive-Generatoren nicht mehr funktionieren."
+ ],
+ "Removed Mudome in Audio Streaming as it turned into a NSFW site.": [
+  "由于已变成 NSFW 网站，已从 Audio Streaming 中移除 Mudome。",
+  "NSFWサイトになったため、Audio Streaming から Mudome を削除しました。",
+  "Mudome이 NSFW 사이트로 변했기 때문에 Audio Streaming에서 제거되었습니다.",
+  "Se eliminó Mudome en Audio Streaming ya que se convirtió en un sitio NSFW.",
+  "Supprimé Mudome dans Audio Streaming car il est devenu un site NSFW.",
+  "Mudome wurde in Audio Streaming entfernt, da es zu einer NSFW-Seite wurde."
+ ],
+ "Removed Demonoid as they've gone private.": [
+  "已移除 Demonoid，因为他们已转为私有。",
+  "Demonoidを削除しました。非公開になったためです。",
+  "Demonoid를 제거했습니다. 비공개로 전환되었기 때문입니다.",
+  "Se eliminó Demonoid ya que se han vuelto privados.",
+  "Suppression de Demonoid car ils sont passés en mode privé.",
+  "Demonoid wurde entfernt, da sie privat geworden sind."
+ ],
+ "Unstarred Imgur in Image Hosts as they've mass-deleted everything not tied to accounts.": [
+  "在图片托管中取消了 Imgur 的收藏，因为他们大量删除了所有未绑定账号的内容。",
+  "画像ホストの Imgur のスターを外しました。アカウントに紐付いていないものが大量に削除されたためです。",
+  "이미지 호스트에서 Imgur의 즐겨찾기를 해제했습니다. 계정에 연결되지 않은 모든 항목을 대량 삭제했기 때문입니다.",
+  "Se quitó la estrella a Imgur en Anfitriones de Imágenes porque han eliminado masivamente todo lo que no está vinculado a cuentas.",
+  "Retrait de l'étoile d'Imgur dans les hébergeurs d'images car ils ont massivement supprimé tout ce qui n'est pas lié à des comptes.",
+  "Imgur wurde aus den Bild-Hosts entfernt, da sie massenhaft alles gelöscht haben, was nicht mit Konten verknüpft ist."
+ ],
+ "Unstarred IVPN as they've decided to remove": [
+  "取消了 IVPN 的收藏，因为他们决定退出。",
+  "IVPN のスターを外しました。撤退を決定したためです。",
+  "IVPN의 즐겨찾기를 해제했습니다. 서비스를 중단하기로 결정했기 때문입니다.",
+  "Se quitó la estrella a IVPN ya que han decidido retirarse.",
+  "Retrait de l'étoile d'IVPN car ils ont décidé de se retirer.",
+  "IVPN wurde aus den Favoriten entfernt, da sie beschlossen haben, sich zurückzuziehen."
+ ],
+ "Removed Chromium from the Unsafe List, as some people feel strongly that": [
+  "从不安全列表中移除了 Chromium，因为有些人强烈认为",
+  "不安全リストから Chromium を削除しました。一部の人々が強く主張しているため、",
+  "안전하지 않은 목록에서 Chromium을 제거했습니다. 일부 사람들이 강력하게",
+  "Se eliminó Chromium de la lista de no seguros, ya que algunas personas sienten firmemente que",
+  "Retrait de Chromium de la liste des sites non sûrs, car certaines personnes estiment fermement que",
+  "Chromium wurde von der unsicheren Liste entfernt, da einige Leute fest davon überzeugt sind, dass"
+ ],
+ "isn't enough justification to label it unsafe.": [
+  "不足以将其标记为不安全。",
+  "不安全とラベル付けするには不十分であると。",
+  "안전하지 않다고 라벨을 붙이기에는 부족하다고.",
+  "no es justificación suficiente para etiquetarlo como inseguro.",
+  "n'est pas une justification suffisante pour le qualifier d'insécurisé.",
+  "keine ausreichende Rechtfertigung ist, es als unsicher zu kennzeichnen."
+ ],
+ "July 2024 updates. • Jul 1": [
+  "2024年7月更新。• 7月1日",
+  "2024年7月のアップデート。• 7月1日",
+  "2024년 7월 업데이트. • 7월 1일",
+  "Actualizaciones de julio de 2024. • 1 de julio",
+  "Mises à jour de juillet 2024. • 1 juil.",
+  "Updates im Juli 2024. • 1. Juli"
+ ],
+ "Tournament Results": [
+  "锦标赛结果",
+  "トーナメント結果",
+  "토너먼트 결과",
+  "Resultados del torneo",
+  "Résultats du tournoi",
+  "Turnierergebnisse"
+ ],
+ "We did another streaming sites tournament to help us better re-order and clean up the section. When we did this publicly the first time there was obvious cheating, so we decided to make this more private and allowed only members with Discord roles to vote. During each round we also had discussions about the sites which can be viewed in our Discord polls channel. These discussions were taken into account when reordering, but for the most part, we relied on the voting results.": [
+  "我们又进行了一次流媒体网站锦标赛，以帮助我们更好地重新排序和清理该板块。当我们第一次公开进行时，出现了明显的作弊行为，因此我们决定将其私密化，仅允许拥有 Discord 角色的成员投票。在每一轮中，我们还对这些网站进行了讨论，可以在我们的 Discord 投票频道中查看。在重新排序时考虑了这些讨论，但在大多数情况下，我们依赖于投票结果。",
+  "セクションをより良く再編成し、整理するために、別のストリーミングサイト・トーナメントを実施しました。初めて公開で行った際には明らかな不正があったため、今回はよりプライベートに行うことに決め、Discordのロールを持つメンバーのみが投票できるようにしました。各ラウンドではサイトに関する議論も行われ、Discordの投票チャンネルで確認できます。再編成の際にはこれらの議論も考慮されましたが、大部分は投票結果に基づいています。",
+  "섹션을 더 잘 재정렬하고 정리하기 위해 또 다른 스트리밍 사이트 토너먼트를 진행했습니다. 처음 공개적으로 진행했을 때 명백한 부정행위가 있었기 때문에, 이번에는 더 비공개로 진행하기로 결정하고 Discord 역할을 가진 멤버만 투표할 수 있도록 했습니다. 각 라운드마다 사이트에 대한 토론도 진행되었으며, 이는 Discord 투표 채널에서 확인할 수 있습니다. 재정렬 시 이러한 토론 내용이 고려되었지만, 대부분은 투표 결과에 의존했습니다.",
+  "Realizamos otro torneo de sitios de streaming para ayudarnos a reordenar y limpiar mejor la sección. Cuando lo hicimos públicamente la primera vez, hubo trampas obvias, por lo que decidimos hacerlo de forma más privada y permitimos votar solo a los miembros con roles de Discord. Durante cada ronda también tuvimos discusiones sobre los sitios que pueden verse en nuestro canal de encuestas de Discord. Estas discusiones se tuvieron en cuenta al reordenar, pero en su mayor parte, nos basamos en los resultados de la votación.",
+  "Nous avons organisé un autre tournoi de sites de streaming pour nous aider à mieux réorganiser et nettoyer la section. Lors de notre première édition publique, il y a eu une triche évidente, nous avons donc décidé de rendre cela plus privé en n'autorisant que les membres ayant des rôles Discord à voter. À chaque tour, nous avons également eu des discussions sur les sites, consultables dans notre canal de sondages Discord. Ces discussions ont été prises en compte lors du réordonnancement, mais dans la plupart des cas, nous nous sommes appuyés sur les résultats du vote.",
+  "Wir haben einen weiteren Streaming-Seiten-Turnier durchgeführt, um uns dabei zu helfen, den Bereich besser neu zu ordnen und aufzuräumen. Als wir dies das erste Mal öffentlich machten, gab es offensichtliches Betrug, daher haben wir beschlossen, dies privater zu gestalten und nur Mitgliedern mit Discord-Rollen die Teilnahme an der Abstimmung zu ermöglichen. Während jeder Runde hatten wir auch Diskussionen über die Seiten, die in unserem Discord-Umfragekanal eingesehen werden können. Diese Diskussionen wurden bei der Neuordnung berücksichtigt, aber größtenteils haben wir uns auf die Abstimmungsergebnisse verlassen."
  ]
 }
