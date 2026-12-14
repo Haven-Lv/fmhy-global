@@ -128350,5 +128350,389 @@
   "Realizamos otro torneo de sitios de streaming para ayudarnos a reordenar y limpiar mejor la sección. Cuando lo hicimos públicamente la primera vez, hubo trampas obvias, por lo que decidimos hacerlo de forma más privada y permitimos votar solo a los miembros con roles de Discord. Durante cada ronda también tuvimos discusiones sobre los sitios que pueden verse en nuestro canal de encuestas de Discord. Estas discusiones se tuvieron en cuenta al reordenar, pero en su mayor parte, nos basamos en los resultados de la votación.",
   "Nous avons organisé un autre tournoi de sites de streaming pour nous aider à mieux réorganiser et nettoyer la section. Lors de notre première édition publique, il y a eu une triche évidente, nous avons donc décidé de rendre cela plus privé en n'autorisant que les membres ayant des rôles Discord à voter. À chaque tour, nous avons également eu des discussions sur les sites, consultables dans notre canal de sondages Discord. Ces discussions ont été prises en compte lors du réordonnancement, mais dans la plupart des cas, nous nous sommes appuyés sur les résultats du vote.",
   "Wir haben einen weiteren Streaming-Seiten-Turnier durchgeführt, um uns dabei zu helfen, den Bereich besser neu zu ordnen und aufzuräumen. Als wir dies das erste Mal öffentlich machten, gab es offensichtliches Betrug, daher haben wir beschlossen, dies privater zu gestalten und nur Mitgliedern mit Discord-Rollen die Teilnahme an der Abstimmung zu ermöglichen. Während jeder Runde hatten wir auch Diskussionen über die Seiten, die in unserem Discord-Umfragekanal eingesehen werden können. Diese Diskussionen wurden bei der Neuordnung berücksichtigt, aber größtenteils haben wir uns auf die Abstimmungsergebnisse verlassen."
+ ],
+ "In the end, some sites managed to keep their previous spots, while a few have been starred, unstarred, or even removed if they were low quality or broken. If you see a round with no votes either way, it means one of the sites was DQ'd.": [
+  "最终，一些网站成功保住了之前的排名，而少数网站被加星、取消加星，如果质量低下或失效甚至会被移除。如果你看到某一轮无论如何都没有投票，这意味着其中一个网站被取消了资格。",
+  "最終、いくつかのサイトは以前の順位を維持できましたが、少数のサイトはスター付き、スター解除、あるいは低品質や破損している場合は削除されました。どちらの結果も投票がないラウンドがある場合、それは一方のサイトがDQ（失格）されたことを意味します。",
+  "결국 일부 사이트는 이전 순위를 유지했지만, 몇몇 사이트는 별표가 추가되거나 제거되었으며, 품질이 낮거나 깨진 경우 삭제되기도 했습니다. 어느 쪽으로도 투표가 없는 라운드가 보인다면, 이는 사이트 중 하나가 DQ(실격)되었음을 의미합니다.",
+  "Al final, algunos sitios lograron mantener sus puestos anteriores, mientras que algunos han sido destacados, desdestacados o incluso eliminados si eran de baja calidad o estaban rotos. Si ves una ronda sin votos de ningún tipo, significa que uno de los sitios fue descalificado (DQ).",
+  "En fin, certains sites ont réussi à conserver leurs positions précédentes, tandis que quelques-uns ont été étoilés, désétoilés ou même supprimés s'ils étaient de mauvaise qualité ou défectueux. Si vous voyez un tour sans aucun vote, cela signifie que l'un des sites a été disqualifié (DQ).",
+  "Am Ende konnten einige Seiten ihre bisherigen Plätze behaupten, während einige mit Sternen markiert, die Markierung entfernt oder sogar gelöscht wurden, falls sie von geringer Qualität oder defekt waren. Wenn Sie eine Runde ohne Stimmen sehen, bedeutet dies, dass eine der Seiten disqualifiziert (DQ) wurde."
+ ],
+ "Final Results": [
+  "最终结果",
+  "最終結果",
+  "최종 결과",
+  "Resultados Finales",
+  "Résultats Finaux",
+  "Endergebnisse"
+ ],
+ "Before vs. After": [
+  "之前 vs 之后",
+  "Before vs. After",
+  "이전 vs 이후",
+  "Antes vs. Después",
+  "Avant vs. Après",
+  "Vorher vs. Nachher"
+ ],
+ "We'll be doing more tournaments in the future, so make sure to join our Discord if you want to be a part of them, and let us know which sections you'd like to see most.": [
+  "我们将来会举办更多锦标赛，所以如果你想参与其中，请务必加入我们的 Discord，并告诉我们你最想看到哪些板块。",
+  "将来、より多くのトーナメントを開催する予定ですので、参加したい方はぜひDiscordにご参加ください。また、どのセクションを最も見たいかについてもぜひ教えてください。",
+  "앞으로 더 많은 토너먼트를 진행할 예정이니, 참여하고 싶다면 저희 Discord에 꼭 가입해 주세요. 그리고 어떤 섹션을 가장 보고 싶은지도 알려주세요.",
+  "Realizaremos más torneos en el futuro, así que asegúrate de unirte a nuestro Discord si quieres formar parte de ellos, y cuéntanos qué secciones te gustaría ver más.",
+  "Nous organiserons d'autres tournois à l'avenir, alors n'hésitez pas à rejoindre notre Discord si vous souhaitez y participer, et dites-nous quelles sections vous aimeriez voir le plus.",
+  "Wir werden in Zukunft weitere Turniere veranstalten. Meldet euch also unbedingt in unserem Discord an, wenn ihr dabei sein wollt, und lasst uns wissen, welche Bereiche ihr am liebsten sehen würdet."
+ ],
+ "section to Streaming.": [
+  "板块至 Streaming。",
+  "section to Streaming。",
+  "섹션 to Streaming.",
+  "sección a Streaming.",
+  "section vers Streaming.",
+  "Abschnitt zu Streaming."
+ ],
+ "section to AI.": [
+  "板块至 AI。",
+  "section to AI。",
+  "섹션 to AI.",
+  "sección a AI.",
+  "section vers AI.",
+  "Abschnitt zu AI."
+ ],
+ "sections to System Tools.": [
+  "板块至 系统工具。",
+  "sections to System Tools。",
+  "섹션 to System Tools.",
+  "secciones a System Tools.",
+  "sections vers System Tools.",
+  "Abschnitte zu System Tools."
+ ],
+ "section to Math.": [
+  "板块至 数学。",
+  "section to Math.",
+  "섹션 to Math.",
+  "sección a Math.",
+  "section vers Math.",
+  "Abschnitt zu Math."
+ ],
+ "Turned": [
+  "已转换为",
+  "已转换为",
+  "转换为",
+  "Convertido en",
+  "Transformé en",
+  "Umgewandelt in"
+ ],
+ "into a main section with subsections.": [
+  "成为一个包含子章节的主章节。",
+  "サブセクションを含むメインセクションに変換されました。",
+  "하위 섹션을 포함하는 메인 섹션으로 변경되었습니다.",
+  "en una sección principal con subsecciones.",
+  "en une section principale avec des sous-sections.",
+  "in einen Hauptabschnitt mit Unterabschnitten."
+ ],
+ "Split the Subtitle section into": [
+  "将副标题部分拆分为",
+  "サブタイトルセクションを分割して",
+  "부제목 섹션을 다음으로 분할:",
+  "Dividió la sección de Subtítulo en",
+  "A divisé la section Sous-titre en",
+  "Den Untertitel-Abschnitt in ... aufgeteilt"
+ ],
+ "Added multiple (15) new sections to": [
+  "向...添加了多个 (15) 新章节",
+  "...に複数の (15) 新しいセクションを追加しました",
+  "...에 여러 개의 (15) 새로운 섹션을 추가했습니다",
+  "Agregó múltiples (15) nuevas secciones a",
+  "A ajouté plusieurs (15) nouvelles sections à",
+  "Mehrere (15) neue Abschnitte zu ... hinzugefügt"
+ ],
+ "and cleaned up a lot of old sections.": [
+  "并清理了大量旧章节。",
+  "および多くの古いセクションを整理しました。",
+  "그리고 많은 오래된 섹션들을 정리했습니다.",
+  "y limpió muchas secciones antiguas.",
+  "et a nettoyé de nombreuses anciennes sections.",
+  "und viele alte Abschnitte bereinigt."
+ ],
+ "Started adding non-English spellings (i.e., Chinese / 汉语方言) to titles in the": [
+  "开始在...的标题中添加非英语拼写（例如：中文 / 汉语方言）",
+  "...のタイトルに非英語の綴り（例：中国語 / 汉语方言）の追加を開始しました",
+  "...의 제목에 비영어권 철자(예: 중국어 / 汉语方言)를 추가하기 시작했습니다",
+  "Comenzó a añadir ortografías que no son inglés (ej. chino / 汉语方言) a los títulos en",
+  "A commencé à ajouter des orthographes non anglaises (ex. chinois / 汉语方言) aux titres de",
+  "Begann damit, nicht-englische Schreibweisen (z. B. Chinesisch / 汉语方言) zu den Titeln in ... hinzuzufügen"
+ ],
+ "We haven't been able to translate all the sections yet, so if you can help fill in the blanks, please send your translations in the comments.": [
+  "我们还没有能够翻译所有的章节，所以如果您能帮忙填补空白，请在评论中发送您的翻译。",
+  "まだすべてのセクションを翻訳できていないため、空白を埋めるお手伝いいただける場合は、コメント欄に翻訳を投稿してください。",
+  "아직 모든 섹션을 번역하지 못했으므로, 빈 부분을 채우는 데 도움을 주실 수 있다면 댓글로 번역을 보내주세요.",
+  "Aún no hemos podido traducir todas las secciones, así que si puedes ayudar a completar los espacios en blanco, envía tus traducciones en los comentarios.",
+  "Nous n'avons pas encore pu traduire toutes les sections, donc si vous pouvez aider à remplir les blancs, veuillez envoyer vos traductions dans les commentaires.",
+  "Wir konnten noch nicht alle Abschnitte übersetzen; wenn Sie helfen können, die Lücken zu füllen, senden Sie Ihre Übersetzungen bitte in den Kommentaren."
+ ],
+ "in File Hosts. Fast, unlimited size, no account required; publishes when they remove files.": [
+  "在 File Hosts 中。快速、无限容量、无需账号；在文件删除时发布。",
+  "File Hosts 内。高速、容量无限制、无需账号；文件删除时发布。",
+  "File Hosts에서. 빠름, 무제한 용량, 계정 불필요; 파일 삭제 시 게시됨.",
+  "en File Hosts. Rápido, tamaño ilimitado, sin necesidad de cuenta; publica cuando eliminan los archivos.",
+  "dans File Hosts. Rapide, taille illimitée, aucun compte requis ; publie lorsque les fichiers sont supprimés.",
+  "in File Hosts. Schnell, unbegrenzte Größe, kein Konto erforderlich; veröffentlicht, wenn Dateien entfernt werden."
+ ],
+ "in Custom Themes. High-quality pastel system app themes.": [
+  "在自定义主题中。高质量的柔和色系系统应用主题。",
+  "カスタムテーマにて。高品質なパステルカラーのシステムアプリテーマ。",
+  "커스텀 테마에서. 고품질 파스텔 시스템 앱 테마.",
+  "en Temas personalizados. Temas de aplicaciones del sistema en tonos pastel de alta calidad.",
+  "dans les Thèmes personnalisés. Thèmes d'applications système pastel de haute qualité.",
+  "in Custom Themes. Hochwertige Pastell-Systemapp-Themes."
+ ],
+ "in Link in Bio Sites. Feature-rich, nice UI; stood out to us when going through the section.": [
+  "在个人简介链接网站中。功能丰富，界面精美；在浏览该板块时给我们留下了深刻印象。",
+  "リンクインバイオサイトにて。機能豊富で優れたUI。セクションを確認中に目に留まりました。",
+  "링크 인 바이오 사이트에서. 풍부한 기능, 멋진 UI; 섹션을 살펴보는 동안 눈에 띄었습니다.",
+  "en Sitios de enlaces en la bio. Funciones ricas, interfaz agradable; nos llamó la atención al revisar la sección.",
+  "dans les sites Link in Bio. Fonctionnalités riches, belle interface utilisateur ; nous a frappés en parcourant la section.",
+  "in Link in Bio Sites. Funktionsreich, schöne UI; ist uns beim Durchsehen des Abschnitts aufgefallen."
+ ],
+ "in Emulators. Add achievements to retro games / ROMs.": [
+  "在模拟器中。为复古游戏 / ROM 添加成就。",
+  "エミュレータにて。レトロゲーム/ROMに実績を追加。",
+  "에뮬레이터에서. 레트로 게임 / ROM에 업적 추가.",
+  "en Emuladores. Añade logros a juegos retro / ROMs.",
+  "dans les Émulateurs. Ajoutez des succès aux jeux rétro / ROMs.",
+  "in Emulatoren. Fügt Erfolge zu Retro-Spielen / ROMs hinzu."
+ ],
+ "in Translators. Allows you to request translations of almost anything.": [
+  "在翻译器中。允许你请求几乎任何内容的翻译。",
+  "翻訳機にて。ほぼあらゆるものの翻訳をリクエストできます。",
+  "번역기에서. 거의 모든 것에 대한 번역을 요청할 수 있습니다.",
+  "en Traductores. Permite solicitar traducciones de casi cualquier cosa.",
+  "dans les Traducteurs. Vous permet de demander des traductions de presque n'importe quoi.",
+  "in Translators. Ermöglicht es Ihnen, Übersetzungen für fast alles anzufordern."
+ ],
+ "in Online Chatbots. Chatbot playground with unlimited GPT-4o.": [
+  "在在线聊天机器人中。拥有无限 GPT-4o 的聊天机器人游乐场。",
+  "オンラインチャットボットにて。GPT-4oが無制限で使えるチャットボットプレイグラウンド。",
+  "온라인 챗봇에서. 무제한 GPT-4o를 사용할 수 있는 챗봇 플레이그라운드.",
+  "en Chatbots en línea. Patio de juegos de chatbot con GPT-4o ilimitado.",
+  "dans les Chatbots en ligne. Terrain de jeu de chatbot avec GPT-4o illimité.",
+  "in Online Chatbots. Chatbot-Spielplatz mit unbegrenztem GPT-4o."
+ ],
+ "in FOSS APKs. Covers most basic apps, minimal UI.": [
+  "在 FOSS APK 中。涵盖了大多数基础应用，界面极简。",
+  "FOSS APKにて。ほとんどの基本アプリをカバー、最小限のUI。",
+  "FOSS APK에서. 대부분의 기본 앱을 포함하며, 최소한의 UI.",
+  "en FOSS APKs. Cubre la mayoría de las aplicaciones básicas, interfaz mínima.",
+  "dans les FOSS APKs. Couvre la plupart des applications de base, interface utilisateur minimale.",
+  "in FOSS APKs. Deckt die meisten Basis-Apps ab, minimale UI."
+ ],
+ "in Android Optimization. Updated fork of the original UAD.": [
+  "在 Android 优化中。原始 UAD 的更新分支。",
+  "Android最適化にて。オリジナルUADの更新されたフォーク。",
+  "Android 최적화에서. 원본 UAD의 업데이트된 포크.",
+  "en Optimización de Android. Fork actualizado del UAD original.",
+  "dans l'Optimisation Android. Fork mis à jour de l'UAD original.",
+  "in Android Optimization. Aktualisierter Fork des ursprünglichen UAD."
+ ],
+ "in Android Privacy. Easily hide private files / apps on Android.": [
+  "在 Android 隐私中。轻松隐藏 Android 上的私密文件 / 应用。",
+  "Androidプライバシーにて。Android上のプライベートなファイル/アプリを簡単に隠せます。",
+  "Android 개인정보 보호에서. Android에서 개인 파일 / 앱을 쉽게 숨길 수 있습니다.",
+  "en Privacidad de Android. Oculta fácilmente archivos / aplicaciones privados en Android.",
+  "dans la Confidentialité Android. Masquez facilement des fichiers / applications privés sur Android.",
+  "in Android Privacy. Verstecken Sie ganz einfach private Dateien / Apps auf Android."
+ ],
+ "in iOS Apps. Lightweight, simple setup, and auto-updates apps.": [
+  "在 iOS 应用中。轻量级、设置简单，并能自动更新应用。",
+  "iOS オーディオにて。Spotilifeの動作停止に伴い、Spotify premiumアプリを更新しました。",
+  "iOS 앱에서. 가볍고 설정이 간단하며 앱을 자동 업데이트합니다.",
+  "en aplicaciones de iOS. Ligero, configuración sencilla y actualiza aplicaciones automáticamente.",
+  "dans les applications iOS. Léger, configuration simple et met à jour les applications automatiquement.",
+  "in iOS-Apps. Leichtgewichtig, einfache Einrichtung und automatische App-Updates."
+ ],
+ "in iOS Audio. Updated Spotify premium app now that Spotilife has stopped working.": [
+  "在 iOS 音频中。由于 Spotilife 已停止工作，现已更新 Spotify premium 应用。",
+  "iOS オーディオにて。Spotilifeが動作しなくなったため、Spotify premiumアプリを更新しました。",
+  "iOS 오디오에서. Spotilife가 작동을 중단함에 따라 Spotify premium 앱을 업데이트했습니다.",
+  "en audio de iOS. Se ha actualizado la aplicación Spotify premium ahora que Spotilife ha dejado de funcionar.",
+  "dans l'audio iOS. Mise à jour de l'application Spotify premium maintenant que Spotilife ne fonctionne plus.",
+  "in iOS-Audio. Spotify premium App wurde aktualisiert, da Spotilife nicht mehr funktioniert."
+ ],
+ "in Firestick. Ad-free Twitch for Firestick.": [
+  "在 Firestick 中。适用于 Firestick 的无广告 Twitch。",
+  "Firestickにて。Firestick向けの広告なしTwitch。",
+  "Firestick에서. Firestick용 광고 없는 Twitch.",
+  "en Firestick. Twitch sin anuncios para Firestick.",
+  "sur Firestick. Twitch sans publicité pour Firestick.",
+  "auf Firestick. Werbefreies Twitch für Firestick."
+ ],
+ "in Fun Sites.": [
+  "在趣味网站中。",
+  "楽しいサイトにて。",
+  "재미있는 사이트에서.",
+  "en sitios divertidos.",
+  "dans les sites amusants.",
+  "in unterhaltsamen Websites."
+ ],
+ "Most issues are being fixed and the repo seems to be active again.": [
+  "大多数问题正在被修复，该仓库似乎又恢复活跃了。",
+  "ほとんどの問題が修正されており、リポジトリは再びアクティブになったようです。",
+  "대부분의 문제가 수정되고 있으며, 저장소가 다시 활성화된 것으로 보입니다.",
+  "La mayoría de los problemas se están solucionando y el repositorio parece estar activo de nuevo.",
+  "La plupart des problèmes sont en cours de résolution et le dépôt semble à nouveau actif.",
+  "Die meisten Probleme werden behoben und das Repo scheint wieder aktiv zu sein."
+ ],
+ "Unstarred Vimm's Lair, they thought it was trolls at first, but now": [
+  "取消收藏了 Vimm's Lair，他们起初以为是喷子，但现在",
+  "Vimm's Lairのスターを外しました。最初は荒らしだと思っていましたが、今は",
+  "Vimm's Lair의 별표를 해제했습니다. 처음에는 트롤이라고 생각했지만, 지금은",
+  "Se quitó la estrella a Vimm's Lair, al principio pensaron que eran trolls, pero ahora",
+  "Retrait de l'étoile de Vimm's Lair, ils pensaient au début qu'il s'agissait de trolls, mais maintenant",
+  "Vimm's Lair wurde entsternen; sie dachten zuerst, es seien Trolle, aber jetzt"
+ ],
+ "have both joined to take down games.": [
+  "两人都加入了以删除游戏。",
+  "両者ともゲームを削除するために参加しました。",
+  "두 사람 모두 게임을 삭제하기 위해 합류했습니다.",
+  "Ambos se han unido para eliminar juegos.",
+  "Tous deux ont rejoint pour supprimer des jeux.",
+  "Beide haben sich angeschlossen, um Spiele zu entfernen."
+ ],
+ "Unstarred XDM + Motrix; neither is updated as often as other big download managers and XDM gives people issues on mobile.": [
+  "取消收藏了 XDM + Motrix；两者都不像其他大型下载管理器那样频繁更新，且 XDM 在移动端会给用户带来问题。",
+  "XDM + Motrixのスターを外しました。どちらも他の主要なダウンロードマネージャーほど頻繁に更新されず、XDMはモバイルで問題が発生します。",
+  "XDM + Motrix의 별표를 해제했습니다. 둘 다 다른 대형 다운로드 관리자만큼 자주 업데이트되지 않으며, XDM은 모바일에서 문제를 일으킵니다.",
+  "Se quitó la estrella a XDM + Motrix; ninguno se actualiza tan a menudo como otros grandes gestores de descargas y XDM da problemas en móviles.",
+  "Retrait de l'étoile de XDM + Motrix ; aucun des deux n'est mis à jour aussi souvent que les autres grands gestionnaires de téléchargement et XDM pose des problèmes sur mobile.",
+  "XDM + Motrix wurden entsternen; keiner wird so häufig aktualisiert wie andere große Download-Manager und XDM bereitet Probleme auf Mobilgeräten."
+ ],
+ "Unstarred SKLauncher; it's closed-source, can't download with adblock enabled, and we have better MC launchers listed anyways.": [
+  "未星级的 SKLauncher；它是闭源的，在启用广告拦截时无法下载，而且我们列出的其他 MC 启动器更好用。",
+  "星なしの SKLauncher。クローズドソースであり、アドブロックが有効だとダウンロードできず、そもそももっと良い MC ランチャーがリストされています。",
+  "별점 없는 SKLauncher; 이는 폐쇄 소스이며, 광고 차단이 활성화된 상태에서는 다운로드할 수 없습니다. 어차피 더 나은 MC 런처들이 목록에 있습니다.",
+  "SKLauncher sin estrellas; es de código cerrado, no se puede descargar con el bloqueador de anuncios activado y, de todos modos, tenemos mejores lanzadores de MC listados.",
+  "SKLauncher non étoilé ; il est en code source fermé, on ne peut pas le télécharger avec un bloqueur de publicités activé, et nous avons de meilleurs lanceurs MC répertoriés de toute façon.",
+  "Unbewerteter SKLauncher; er ist quelloffen nicht verfügbar, kann mit aktiviertem Adblock nicht heruntergeladen werden, und wir haben ohnehin bessere MC-Launcher aufgelistet."
+ ],
+ "July 2025 updates • Jul 1": [
+  "2025年7月更新 • 7月1日",
+  "2025年7月アップデート • 7月1日",
+  "2025년 7월 업데이트 • 7월 1일",
+  "Actualizaciones de julio de 2025 • 1 de jul.",
+  "Mises à jour de juillet 2025 • 1 juil.",
+  "Updates Juli 2025 • 1. Juli"
+ ],
+ "to descriptions on the website. Note that more sections may get icons in the future where we feel necessary. TY to hugo for this.": [
+  "见网站上的描述。请注意，未来我们认为必要的地方可能会增加更多图标。感谢 hugo。",
+  "ウェブサイトの説明を参照してください。今後、必要に応じてさらに多くのセクションにアイコンが追加される可能性があります。hugo に感謝します。",
+  "웹사이트의 설명을 참조하십시오. 향후 필요하다고 판단되는 섹션에 더 많은 아이콘이 추가될 수 있습니다. hugo에게 감사드립니다.",
+  "consulte las descripciones en el sitio web. Tenga en cuenta que en el futuro se podrían añadir más iconos en las secciones que consideremos necesarias. Gracias a hugo por esto.",
+  "consultez les descriptions sur le site web. Notez que d'autres sections pourront recevoir des icônes à l'avenir si nous le jugeons nécessaire. Merci à hugo pour cela.",
+  "siehe Beschreibungen auf der Website. Beachten Sie, dass in Zukunft möglicherweise weitere Abschnitte Icons erhalten, wenn wir es für notwendig halten. Danke an hugo dafür."
+ ],
+ "Started a": [
+  "开始了一个",
+  "を開始しました",
+  "시작했습니다",
+  "Comenzó un",
+  "A commencé un",
+  "Begann ein"
+ ],
+ "with channels recommended by FMHY users. TY to zink for this.": [
+  "带有 FMHY 用户推荐的频道。",
+  "FMHY ユーザーが推奨するチャンネル付き。",
+  "FMHY 사용자가 추천하는 채널과 함께.",
+  "con canales recomendados por usuarios de FMHY.",
+  "avec des chaînes recommandées par les utilisateurs de FMHY.",
+  "mit von FMHY-Nutzern empfohlenen Kanälen."
+ ],
+ "to our website. If there's anything you guys would like added to it, let us know. TY to tasky for this.": [
+  "到我们的网站。如果你们有什么想添加的内容，请告诉我们。感谢 tasky。",
+  "私たちのウェブサイトへ。もし追加してほしいものがあれば、教えてください。tasky に感謝します。",
+  "저희 웹사이트로. 추가하고 싶은 내용이 있다면 알려주세요. tasky에게 감사드립니다.",
+  "a nuestro sitio web. Si hay algo que les gustaría que añadiéramos, háganoslo saber. Gracias a tasky por esto.",
+  "à notre site web. S'il y a quelque chose que vous aimeriez voir ajouté, faites-le nous savoir. Merci à tasky pour cela.",
+  "zu unserer Website. Wenn es etwas gibt, das ihr gerne hinzufügen würdet, lasst es uns wissen. Danke an tasky dafür."
+ ],
+ "Updated guides:": [
+  "更新指南：",
+  "更新されたガイド：",
+  "업데이트된 가이드:",
+  "Guías actualizadas:",
+  "Guides mis à jour :",
+  "Aktualisierte Anleitungen:"
+ ],
+ "added labels, and moved it from storage to its own section.": [
+  "添加了标签，并将其从存储区移至其专属板块。",
+  "ラベルを追加し、ストレージから専用セクションに移動しました。",
+  "레이블을 추가하고 저장소에서 전용 섹션으로 이동했습니다.",
+  "se agregaron etiquetas y se movió de almacenamiento a su propia sección.",
+  "ajouté des étiquettes et l'a déplacé du stockage vers sa propre section.",
+  "Labels hinzugefügt und von der Speicherung in einen eigenen Bereich verschoben."
+ ],
+ "merged both sections, and moved them out of storage.": [
+  "合并了两个部分，并将它们移出了存储。",
+  "両方のセクションを統合し、ストレージから移動しました。",
+  "두 섹션을 모두 병합하고 저장소에서 이동했습니다.",
+  "se fusionaron ambas secciones y se sacaron del almacenamiento.",
+  "a fusionné les deux sections et les a sorties du stockage.",
+  "beide Abschnitte zusammengeführt und aus dem Speicher verschoben."
+ ],
+ "removed any that were unmaintained or had bad privacy policies.": [
+  "移除了任何未维护或具有不良隐私政策的内容。",
+  "メンテナンスされていないものや、プライバシーポリシーが不適切なものを削除しました。",
+  "유지 관리되지 않거나 개인정보 보호 정책이 좋지 않은 항목을 제거했습니다.",
+  "se eliminaron todos los que no tenían mantenimiento o tenían malas políticas de privacidad.",
+  "supprimé tout ce qui n'était pas maintenu ou qui avait de mauvaises politiques de confidentialité.",
+  "alle entfernt, die nicht gepflegt wurden oder schlechte Datenschutzrichtlinien hatten."
+ ],
+ "sites into their own section under Career.": [
+  "将网站移至 Career 下的独立部分。",
+  "サイトを Career の下の独自のセクションに移動しました。",
+  "사이트를 Career 아래의 별도 섹션으로 이동했습니다.",
+  "sitios a su propia sección bajo Career.",
+  "sites dans leur propre section sous Career.",
+  "Seiten in einen eigenen Abschnitt unter Career."
+ ],
+ "in Drives / Directories. Big library with single-click downloads.": [
+  "在 Drives / Directories 中。拥有单键下载的海量库。",
+  "Drives / Directories 内。シングルクリックでダウンロード可能な大規模ライブラリ。",
+  "Drives / Directories 中。拥有单键下载的海量库。",
+  "en Drives / Directories. Gran biblioteca con descargas de un solo clic.",
+  "dans Drives / Directories. Grande bibliothèque avec téléchargements en un clic.",
+  "in Drives / Directories. Große Bibliothek mit Ein-Klick-Downloads."
+ ],
+ "in Game Launchers. Open-source, feature-rich game manager with easy in-app downloads.": [
+  "在 Game Launchers 中。开源、功能丰富的游戏管理器，支持便捷的应用内下载。",
+  "Game Launchers 内。オープンソースで多機能なゲームマネージャー。アプリ内での簡単なダウンロードが可能。",
+  "Game Launchers 中。开源、功能丰富的游戏管理器，支持便捷的应用内下载。",
+  "en Game Launchers. Gestor de juegos de código abierto y rico en funciones con descargas fáciles en la aplicación.",
+  "dans les Game Launchers. Gestionnaire de jeux open-source et riche en fonctionnalités avec téléchargements faciles dans l'application.",
+  "in Game Launchers. Open-Source, funktionsreicher Game-Manager mit einfachen In-App-Downloads."
+ ],
+ "in Image Generators. Free unlimited GPT-Image-1 images.": [
+  "在 Image Generators 中。免费无限量使用 GPT-Image-1 生成图像。",
+  "Image Generators 内。GPT-Image-1 の画像を無料で無制限に生成可能。",
+  "Image Generators 中。免费无限量使用 GPT-Image-1 生成图像。",
+  "en Image Generators. Imágenes GPT-Image-1 gratuitas e ilimitadas.",
+  "dans les Image Generators. Images GPT-Image-1 gratuites et illimitées.",
+  "in Image Generators. Kostenlose, unbegrenzte GPT-Image-1 Bilder."
+ ],
+ "in ROM sites. Fast hosts, big library, and lots of platforms.": [
+  "在 ROM sites 中。主机速度快，库容量大，平台丰富。",
+  "ROM sites 内。高速ホスト、大規模ライブラリ、多数のプラットフォーム。",
+  "ROM sites 中。主机速度快，库容量大，平台丰富。",
+  "en sitios de ROM. Hosts rápidos, gran biblioteca y muchas plataformas.",
+  "dans les sites de ROM. Hébergeurs rapides, grande bibliothèque et de nombreuses plateformes.",
+  "in ROM sites. Schnelle Hosts, große Bibliothek und viele Plattformen."
+ ],
+ "in Sony ROMs. One of the best sources for Sony platform ROMs.": [
+  "在 Sony ROMs 中。索尼平台 ROM 的最佳来源之一。",
+  "Sony ROMs 内。Sony プラットフォーム ROM の最高のソースの一つ。",
+  "Sony ROMs 中。索尼平台 ROM 的最佳来源之一。",
+  "en Sony ROMs. Una de las mejores fuentes para ROMs de la plataforma Sony.",
+  "dans les Sony ROMs. L'une des meilleures sources de ROM pour la plateforme Sony.",
+  "in Sony ROMs. Eine der besten Quellen für Sony-Plattform-ROMs."
  ]
 }
