@@ -128734,5 +128734,389 @@
   "en Sony ROMs. Una de las mejores fuentes para ROMs de la plataforma Sony.",
   "dans les Sony ROMs. L'une des meilleures sources de ROM pour la plateforme Sony.",
   "in Sony ROMs. Eine der besten Quellen für Sony-Plattform-ROMs."
+ ],
+ "in Android Download Managers as it": [
+  "在 Android 下载管理器中，因为它",
+  "Android ダウンロードマネージャーにおいて、それは",
+  "Android 다운로드 관리자에서, 그것은",
+  "en los administradores de descargas de Android, ya que",
+  "dans les gestionnaires de téléchargement Android, car il",
+  "in Android Download Managers, da es"
+ ],
+ "and has features like split-file support.": [
+  "并且具有诸如分卷文件支持之类的功能。",
+  "分割ファイルサポートなどの機能を備えています。",
+  "그리고 분할 파일 지원과 같은 기능을 가지고 있습니다.",
+  "y tiene características como el soporte para archivos divididos.",
+  "et possède des fonctionnalités telles que la prise en charge des fichiers fractionnés.",
+  "und verfügt über Funktionen wie die Unterstützung von Split-Dateien."
+ ],
+ "in Android YouTube Music players, as people feel this stands out the most of the Outertune forks.": [
+  "在 Android YouTube Music 播放器中，因为人们觉得这是 Outertune 分支中最突出的。",
+  "Android YouTube Music プレーヤーにおいて、人々はこれが Outertune フォークの中で最も際立っていると感じています。",
+  "Android YouTube Music 플레이어에서, 사람들이 Outertune 포크 중 이것이 가장 눈에 띈다고 느낍니다.",
+  "en los reproductores de YouTube Music para Android, ya que la gente siente que esto es lo que más destaca de los forks de Outertune.",
+  "dans les lecteurs YouTube Music pour Android, car les gens trouvent que c'est ce qui se démarque le plus des forks d'Outertune.",
+  "in Android YouTube Music Playern, da die Leute finden, dass dies unter den Outertune-Forks am meisten heraussticht."
+ ],
+ "in APK Tools. Easily merge split APK files.": [
+  "在 APK 工具中。轻松合并分卷 APK 文件。",
+  "APK ツールにおいて。分割 APK ファイルを簡単にマージできます。",
+  "APK 도구에서. 분할 APK 파일을 쉽게 병합할 수 있습니다.",
+  "en las herramientas de APK. Combina fácilmente archivos APK divididos.",
+  "dans les outils APK. Fusionnez facilement des fichiers APK fractionnés.",
+  "in APK Tools. Zusammenführen von Split-APK-Dateien ist ganz einfach."
+ ],
+ "in Last.fm Tools. Feature-rich customization script that makes the site look much better.": [
+  "在 Last.fm 工具中。功能丰富的定制脚本，让网站看起来更美观。",
+  "Last.fm ツールにおいて。サイトをより良く見せる、機能豊富なカスタマイズスクリプト。",
+  "Last.fm 도구에서. 사이트를 훨씬 더 멋지게 만드는 기능이 풍부한 커스텀 스크립트.",
+  "en las herramientas de Last.fm. Un script de personalización rico en funciones que hace que el sitio se vea mucho mejor.",
+  "dans les outils Last.fm. Un script de personnalisation riche en fonctionnalités qui rend le site bien meilleur.",
+  "in Last.fm Tools. Funktionsreiches Anpassungsskript, das die Website viel besser aussehen lässt."
+ ],
+ "in Modded APKs. Easy download process, fast host, and good for modded games.": [
+  "在 Modded APK 中。下载过程简单，主机速度快，非常适合修改过的游戏。",
+  "Modded APK において。簡単なダウンロードプロセス、高速ホスト、そして Modded ゲームに最適。",
+  "Modded APK에서. 쉬운 다운로드 프로세스, 빠른 호스트, 그리고 모드된 게임에 좋습니다.",
+  "en los Modded APKs. Proceso de descarga fácil, host rápido y bueno para juegos modificados.",
+  "dans les Modded APKs. Processus de téléchargement facile, hôte rapide et idéal pour les jeux modifiés.",
+  "in Modded APKs. Einfacher Download-Prozess, schneller Host und gut für modifizierte Spiele."
+ ],
+ "in Tech News. In-depth component reviews and news for PC building.": [
+  "在科技新闻中。针对 PC 装机的深入组件评测和新闻。",
+  "テックニュースにおいて。PC 自作のための詳細なコンポーネントレビューとニュース。",
+  "테크 뉴스에서. PC 조립을 위한 심층적인 부품 리뷰와 뉴스.",
+  "en noticias tecnológicas. Reseñas detalladas de componentes y noticias para el montaje de PC.",
+  "dans l'actualité technologique. Des critiques de composants approfondies et des actualités pour le montage de PC.",
+  "in Tech News. Eingehende Komponentenbewertungen und Neuigkeiten für den PC-Bau."
+ ],
+ "in Concert / Live Shows.": [
+  "在演唱会 / 现场演出中。",
+  "コンサート / ライブショーにおいて。",
+  "콘서트 / 라이브 공연에서.",
+  "en Conciertos / Espectáculos en vivo.",
+  "dans les Concerts / Spectacles en direct.",
+  "bei Konzerten / Live-Shows."
+ ],
+ "in Light Novels. Nice UI; allows login to rate and save progress.": [
+  "在轻小说中。界面友好；允许登录以评分并保存进度。",
+  "ライトノベルにて。UIが優れており、ログインして評価や進捗の保存が可能です。",
+  "라이트 노벨에서. UI가 깔끔하며, 로그인하여 별점을 매기고 진행 상황을 저장할 수 있습니다.",
+  "en Light Novels. Interfaz agradable; permite iniciar sesión para calificar y guardar el progreso.",
+  "dans les Light Novels. Interface agréable ; permet de se connecter pour noter et sauvegarder sa progression.",
+  "in Light Novels. Schönes UI; ermöglicht das Einloggen, um Bewertungen abzugeben und den Fortschritt zu speichern."
+ ],
+ "in AI Self-Hosting. Useful for running models locally; supports all GPUs or runs on CPU if needed.": [
+  "在 AI 自托管中。用于本地运行模型非常有用；支持所有 GPU，必要时也可在 CPU 上运行。",
+  "AIセルフホスティングにて。モデルをローカルで実行するのに便利です。すべてのGPUをサポートしており、必要に応じてCPUでも動作します。",
+  "AI 셀프 호스팅에서. 모델을 로컬에서 실행하는 데 유용합니다. 모든 GPU를 지원하며 필요 시 CPU에서도 실행됩니다.",
+  "en IA de autoalojamiento. Útil para ejecutar modelos localmente; admite todas las GPU o se ejecuta en CPU si es necesario.",
+  "en l'auto-hébergement d'IA. Utile pour exécuter des modèles localement ; prend en charge tous les GPU ou s'exécute sur CPU si nécessaire.",
+  "beim AI Self-Hosting. Nützlich zum lokalen Ausführen von Modellen; unterstützt alle GPUs oder läuft bei Bedarf auf der CPU."
+ ],
+ "in VPN Tools. Secure Network VPN that's easy to use and very": [
+  "在 VPN 工具中。安全、易于使用的网络 VPN，且非常",
+  "VPNツールにて。使いやすくて非常に安全なネットワークVPNです。",
+  "VPN 도구에서. 사용하기 쉽고 매우 안전한 네트워크 VPN입니다.",
+  "en Herramientas VPN. VPN de red segura que es fácil de usar y muy",
+  "dans les outils VPN. VPN réseau sécurisé, facile à utiliser et très",
+  "bei VPN-Tools. Sicheres Netzwerk-VPN, das einfach zu bedienen und sehr"
+ ],
+ "in Med School. Free first aid video courses and resources.": [
+  "在医学院中。免费的急救视频课程和资源。",
+  "医学校にて。無料の応急処置ビデオコースとリソース。",
+  "의대에서. 무료 응급처치 영상 강의 및 리소스.",
+  "en Escuela de Medicina. Cursos de video y recursos de primeros auxilios gratuitos.",
+  "en École de médecine. Cours vidéo et ressources de premiers secours gratuits.",
+  "in der Med School. Kostenlose Erste-Hilfe-Videokurse und Ressourcen."
+ ],
+ "Unstarred G-MEH as it tends to have outdated plugins, disabled pages, and people feel there are better options.": [
+  "取消收藏 G-MEH，因为它往往插件过时、页面失效，且人们觉得有更好的选择。",
+  "G-MEHのスターを外しました。プラグインが古かったり、ページが無効になっていたりすることが多く、より良い選択肢があると感じられているためです。",
+  "G-MEH의 별표를 해제했습니다. 플러그인이 오래되었거나 페이지가 비활성화되는 경향이 있으며, 더 나은 옵션이 있다고 느껴지기 때문입니다.",
+  "Se desmarcó G-MEH ya que tiende a tener plugins desactualizados, páginas desactivadas y la gente siente que hay mejores opciones.",
+  "Retrait de G-MEH car il a tendance à avoir des plugins obsolètes, des pages désactivées, et les gens estiment qu'il existe de meilleures options.",
+  "G-MEH wurde entsternen, da es dazu neigt, veraltete Plugins und deaktivierte Seiten zu haben, und die Leute finden, dass es bessere Optionen gibt."
+ ],
+ "Unstarred SystemRequirementsLab as people don't feel it's very useful anymore.": [
+  "取消收藏 SystemRequirementsLab，因为人们觉得它不再那么好用了。",
+  "SystemRequirementsLabのスターを外しました。人々がもうあまり役に立たないと感じているためです。",
+  "SystemRequirementsLab의 별표를 해제했습니다. 사람들이 더 이상 유용하지 않다고 느끼기 때문입니다.",
+  "Se desmarcó SystemRequirementsLab ya que la gente siente que ya no es muy útil.",
+  "Retrait de SystemRequirementsLab car les gens ne le trouvent plus très utile.",
+  "SystemRequirementsLab wurde entsternen, da die Leute es nicht mehr für sehr nützlich halten."
+ ],
+ "Unstarred Comfy Online as it has older / more limited models than other starred options.": [
+  "取消收藏 Comfy Online，因为它比其他已收藏的选项拥有更旧/更受限的模型。",
+  "Comfy Onlineのスターを外しました。他のスター付きの選択肢よりもモデルが古かったり、制限されていたりするためです。",
+  "Comfy Online의 별표를 해제했습니다. 다른 별표 표시된 옵션보다 모델이 더 오래되었거나 제한적이기 때문입니다.",
+  "Se desmarcó Comfy Online ya que tiene modelos más antiguos o limitados que otras opciones marcadas.",
+  "Retrait de Comfy Online car il propose des modèles plus anciens ou plus limités que d'autres options suivies.",
+  "Comfy Online wurde entsternen, da es ältere / eingeschränktere Modelle hat als andere markierte Optionen."
+ ],
+ "Removed Awesome Piracy as it's no longer maintained very well. No disrespect intended - Awesome Piracy is older than FMHY and inspired us in a lot of ways early on; if it starts getting maintained better, we'll consider re-adding it.": [
+  "移除了 Awesome Piracy，因为它不再得到很好的维护。并无冒犯之意——Awesome Piracy 比 FMHY 更早，并在早期以多种方式启发了我们；如果它开始得到更好的维护，我们会考虑重新添加它。",
+  "Awesome Piracyを削除しました。メンテナンスがあまり行われていないためです。悪意はありません。Awesome PiracyはFMHYよりも古く、初期に多くの面で私たちにインスピレーションを与えてくれました。もしメンテナンスが改善されれば、再追加を検討します。",
+  "Awesome Piracy를 삭제했습니다. 더 이상 관리가 잘 되지 않기 때문입니다. 무례를 범하려는 의도는 아닙니다. Awesome Piracy는 FMHY보다 오래되었으며 초기에 여러 방면에서 영감을 주었습니다. 관리가 더 잘 되기 시작하면 다시 추가하는 것을 고려하겠습니다.",
+  "Se eliminó Awesome Piracy ya que ya no se mantiene muy bien. Sin intención de faltar al respeto: Awesome Piracy es más antiguo que FMHY y nos inspiró de muchas maneras al principio; si comienza a mantenerse mejor, consideraremos volver a añadirlo.",
+  "Suppression d'Awesome Piracy car il n'est plus très bien maintenu. Sans intention de manquer de respect - Awesome Piracy est plus ancien que FMHY et nous a inspirés de bien des manières au début ; s'il commence à être mieux maintenu, nous envisagerons de le rajouter.",
+  "Awesome Piracy wurde entfernt, da es nicht mehr sehr gut gepflegt wird. Keine Respektlosigkeit beabsichtigt – Awesome Piracy ist älter als FMHY und hat uns in der Anfangszeit in vielerlei Hinsicht inspiriert; falls die Pflege wieder verbessert wird, werden wir in Erwägung ziehen, es wieder hinzuzufügen."
+ ],
+ "July 2026 updates • Jul 1": [
+  "2026年7月更新 • 7月1日",
+  "2026年7月更新 • 7月1日",
+  "2026年7月更新 • 7月1日",
+  "Actualizaciones de julio de 2026 • 1 de julio",
+  "Mises à jour de juillet 2026 • 1 juil.",
+  "Updates Juli 2026 • 1. Juli"
+ ],
+ "to": [
+  "到",
+  "へ",
+  "까지",
+  "a",
+  "à",
+  "zu"
+ ],
+ "Thank you to @finn for making this.": [
+  "感谢 @finn 制作了此内容。",
+  "@finn さんの制作に感謝します。",
+  "@finn 님께서 만들어 주셨습니다.",
+  "Gracias a @finn por hacer esto.",
+  "Merci à @finn pour avoir fait ceci.",
+  "Danke an @finn für die Erstellung."
+ ],
+ "to Reading. Thank you to @Dan & @Kiwi Kitten for making this.": [
+  "致 阅读。感谢 @Dan & @Kiwi Kitten 制作了此内容。",
+  "読書へ。@Dan & @Kiwi Kitten さんの制作に感謝します。",
+  "독서로. @Dan & @Kiwi Kitten 님께서 만들어 주셨습니다.",
+  "a Lectura. Gracias a @Dan & @Kiwi Kitten por hacer esto.",
+  "à Lecture. Merci à @Dan & @Kiwi Kitten pour avoir fait ceci.",
+  "zu Lesen. Danke an @Dan & @Kiwi Kitten für die Erstellung."
+ ],
+ "to Streaming.": [
+  "致 串流媒体。",
+  "ストリーミングへ。",
+  "스트리밍으로.",
+  "a Streaming.",
+  "au Streaming.",
+  "zu Streaming."
+ ],
+ "to Internet Tools.": [
+  "致 网络工具。",
+  "インターネットツールへ。",
+  "인터넷 도구로.",
+  "a Herramientas de Internet.",
+  "aux Outils Internet.",
+  "zu Internet-Tools."
+ ],
+ "to Humanities. Thank you to @hiz for the idea.": [
+  "致 人文科学。感谢 @hiz 提供创意。",
+  "人文科学へ。@hiz さんのアイデアに感謝します。",
+  "인문학으로. 아이디어를 주신 @hiz 님께 감사드립니다.",
+  "a Humanidades. Gracias a @hiz por la idea.",
+  "aux Humanités. Merci à @hiz pour l'idée.",
+  "zu Geisteswissenschaften. Danke an @hiz für die Idee."
+ ],
+ "to Humanities. Thank you to @MTG for collecting resources.": [
+  "致 人文科学。感谢 @MTG 收集资源。",
+  "人文科学へ。@MTG さんのリソース収集に感謝します。",
+  "인문학으로. 리소스를 수집해 주신 @MTG 님께 감사드립니다.",
+  "a Humanidades. Gracias a @MTG por recopilar los recursos.",
+  "aux Humanités. Merci à @MTG pour la collecte des ressources.",
+  "zu Geisteswissenschaften. Danke an @MTG für das Sammeln der Ressourcen."
+ ],
+ "Separated": [
+  "已拆分为子章节：",
+  "サブセクションに分割：",
+  "하위 섹션으로 분리됨:",
+  "Separado en subsecciones:",
+  "Divisé en sous-sections :",
+  "In Unterabschnitte unterteilt:"
+ ],
+ "into subsections:": [
+  "into subsections:",
+  "サブセクションに：",
+  "하위 섹션으로:",
+  "en subsecciones:",
+  "en sous-sections :",
+  "in Unterabschnitte:"
+ ],
+ "Thank you to @yeet for collecting sites + @tomato for the idea.": [
+  "感谢 @yeet 收集网站 + 感谢 @tomato 提供创意。",
+  "サイト収集の @yeet 、アイデア提供の @tomato 、ありがとうございます。",
+  "@yeet 님의 사이트 수집과 @tomato 님의 아이디어에 감사드립니다.",
+  "Gracias a @yeet por recopilar los sitios + a @tomato por la idea.",
+  "Merci à @yeet pour la collecte des sites + à @tomato pour l'idée.",
+  "Danke an @yeet für das Sammeln der Seiten + an @tomato für die Idee."
+ ],
+ "section + moved both MPV + MPC-HC above MPC-QT, as people don't feel its ease of use outweighs its potential issues or missing features (like config support).": [
+  "添加了章节 + 将 MPV 和 MPC-HC 都移到了 MPC-QT 之上，因为人们觉得它的易用性无法抵消其潜在问题或缺失的功能（如配置支持）。",
+  "セクションを追加 + MPV と MPC-HC の両方を MPC-QT より上に移動しました。使いやすさが潜在的な問題や不足している機能（設定サポートなど）を上回るとは感じられないためです。",
+  "섹션 추가 + MPV와 MPC-HC를 모두 MPC-QT 상단으로 이동했습니다. 사용자들이 편의성이 잠재적인 문제나 누락된 기능(설정 지원 등)을 상쇄할 만큼 크다고 느끼지 않기 때문입니다.",
+  "Se añadió la sección + se movieron tanto MPV como MPC-HC por encima de MPC-QT, ya que la gente no siente que su facilidad de uso compense sus posibles problemas o funciones faltantes (como el soporte de configuración).",
+  "Ajout d'une section + déplacement de MPV et MPC-HC au-dessus de MPC-QT, car les utilisateurs estiment que sa facilité d'utilisation ne compense pas ses problèmes potentiels ou ses fonctionnalités manquantes (comme le support de configuration).",
+  "Abschnitt hinzugefügt + sowohl MPV als auch MPC-HC über MPC-QT verschoben, da die Nutzer finden, dass die Benutzerfreundlichkeit die potenziellen Probleme oder fehlenden Funktionen (wie Konfigurationsunterstützung) nicht aufwiegt."
+ ],
+ "Added Platform Icons to": [
+  "添加了平台图标至",
+  "プラットフォームアイコンを以下に追加：",
+  "플랫폼 아이콘을 다음 항목에 추가:",
+  "Se agregaron iconos de plataforma a",
+  "Ajout d'icônes de plateforme à",
+  "Plattform-Icons zu hinzugefügt"
+ ],
+ "thank you to @zinklog for doing this.": [
+  "感谢 @zinklog 完成此项工作。",
+  "これを行ってくれた @zinklog 、ありがとうございます。",
+  "이 작업을 수행해 준 @zinklog 님께 감사드립니다.",
+  "Gracias a @zinklog por hacer esto.",
+  "Merci à @zinklog pour avoir fait cela.",
+  "Danke an @zinklog für die Durchführung."
+ ],
+ "thank you to @draven for doing this.": [
+  "感谢 @draven 完成此项工作。",
+  "これを行ってくれた @draven 、ありがとうございます。",
+  "이 작업을 수행해 준 @draven 님께 감사드립니다.",
+  "Gracias a @draven por hacer esto.",
+  "Merci à @draven pour avoir fait cela.",
+  "Danke an @draven für die Durchführung."
+ ],
+ "thank you to @waflenoob for doing this.": [
+  "感谢 @waflenoob 完成此项工作。",
+  "これを行ってくれた @waflenoob 、ありがとうございます。",
+  "이 작업을 수행해 준 @waflenoob 님께 감사드립니다.",
+  "Gracias a @waflenoob por hacer esto.",
+  "Merci à @waflenoob pour avoir fait cela.",
+  "Danke an @waflenoob für die Durchführung."
+ ],
+ "Improved the UI of the": [
+  "改进了　的　UI",
+  "UIを改善しました",
+  "UI를 개선했습니다",
+  "Mejoró la interfaz de usuario de",
+  "A amélioré l'interface utilisateur de",
+  "Verbesserte das UI von"
+ ],
+ "thank you to @cufiy for doing this.": [
+  "感谢 @cufiy 的付出。",
+  "@cufiy さん、ありがとうございます。",
+  "@cufiy 님, 감사합니다.",
+  "gracias a @cufiy por hacer esto.",
+  "merci à @cufiy pour avoir fait cela.",
+  "vielen Dank an @cufiy für die Umsetzung."
+ ],
+ "Added 2 new FMHY dupe link checkers:": [
+  "添加了 2 个新的 FMHY 重复链接检查器：",
+  "2つの新しいFMHY重複リンクチェッカーを追加しました：",
+  "2개의 새로운 FMHY 중복 링크 체크 도구를 추가했습니다:",
+  "Se agregaron 2 nuevos verificadores de enlaces duplicados de FMHY:",
+  "Ajout de 2 nouveaux vérificateurs de liens en double FMHY :",
+  "2 neue FMHY Dupe-Link-Checker hinzugefügt:"
+ ],
+ "thank you to @cufiy & @casmay for making these.": [
+  "感谢 @cufiy 和 @casmay 的付出。",
+  "@cufiy さん、@casmay さん、ありがとうございます。",
+  "@cufiy 님과 @casmay 님, 감사합니다.",
+  "gracias a @cufiy y @casmay por hacer estos.",
+  "merci à @cufiy et @casmay pour avoir créé ceux-ci.",
+  "vielen Dank an @cufiy & @casmay für die Erstellung dieser Tools."
+ ],
+ "in Android YouTube Music Apps, has a nice UI and seems to work well for people.": [
+  "在 Android YouTube Music Apps 中，拥有良好的 UI，且似乎对用户非常有效。",
+  "Android YouTube Music Appsにおいて、UIが素晴らしく、多くのユーザーにとって使いやすそうです。",
+  "Android YouTube Music Apps에서, UI가 멋지고 사람들에게 잘 작동하는 것 같습니다.",
+  "en las aplicaciones de Android YouTube Music, tiene una interfaz agradable y parece funcionar bien para la gente.",
+  "dans les applications Android YouTube Music, possède une belle interface et semble bien fonctionner pour les utilisateurs.",
+  "in Android YouTube Music Apps, hat ein schönes UI und scheint für die Leute gut zu funktionieren."
+ ],
+ "in Food section, good way to get cheap food, and prevent food waste, worked well for our members who tried it.": [
+  "在食物板块，是获取廉价食物和防止食物浪费的好方法，对尝试过的会员非常有效。",
+  "食品セクションにおいて、安く食べ物を手に入れ、食品ロスを防ぐ良い方法であり、試したメンバーには非常に効果的でした。",
+  "음식 섹션에서, 저렴한 음식을 얻고 음식물 쓰레기를 방지하는 좋은 방법이며, 시도해 본 회원들에게 효과적이었습니다.",
+  "en la sección de comida, es una buena forma de conseguir comida barata y evitar el desperdicio de alimentos, funcionó bien para nuestros miembros que lo probaron.",
+  "dans la section Alimentation, un bon moyen d'obtenir de la nourriture bon marché et d'éviter le gaspillage alimentaire, cela a bien fonctionné pour nos membres qui l'ont essayé.",
+  "im Food-Bereich, eine gute Möglichkeit, günstiges Essen zu bekommen und Lebensmittelverschwendung zu vermeiden; hat bei unseren Mitgliedern, die es ausprobiert haben, gut funktioniert."
+ ],
+ "in Reading Tracking / Databases, has a nice UI, lots of features, and ability to import from other platforms (like goodreads).": [
+  "在阅读追踪/数据库板块，拥有良好的 UI、丰富的功能，并支持从其他平台（如 goodreads）导入。",
+  "読書管理 / データベースにおいて、UIが素晴らしく、多くの機能があり、他のプラットフォーム（goodreadsなど）からのインポートも可能です。",
+  "독서 추적 / 데이터베이스에서, UI가 멋지고 기능이 많으며 다른 플랫폼(goodreads 등)에서 가져오기 기능이 있습니다.",
+  "en Seguimiento de Lectura / Bases de Datos, tiene una interfaz agradable, muchas funciones y capacidad de importar desde otras plataformas (como goodreads).",
+  "dans Suivi de lecture / Bases de données, possède une belle interface, de nombreuses fonctionnalités et la possibilité d'importer depuis d'autres plateformes (comme goodreads).",
+  "in Reading Tracking / Databases, hat ein schönes UI, viele Funktionen und die Möglichkeit, von anderen Plattformen (wie goodreads) zu importieren."
+ ],
+ "in Pastebins, has markdown support, allows editing posts, and has custom URLs.": [
+  "在 Pastebins 板块，支持 markdown，允许编辑帖子，并拥有自定义 URL。",
+  "Pastebinsにおいて、markdownをサポートしており、投稿の編集が可能で、カスタムURLも利用できます。",
+  "Pastebins에서, markdown을 지원하며, 게시물 편집이 가능하고, 커스텀 URL을 제공합니다.",
+  "en Pastebins, tiene soporte para markdown, permite editar publicaciones y tiene URLs personalizadas.",
+  "dans les Pastebins, prend en charge le markdown, permet de modifier les publications et dispose d'URL personnalisées.",
+  "in Pastebins, unterstützt Markdown, ermöglicht das Bearbeiten von Posts und bietet benutzerdefinierte URLs."
+ ],
+ "in Curated Recommendations, 3D Criterion walk-in closet recreation with filters.": [
+  "在精选推荐中，带有过滤器的 3D Criterion walk-in closet 重现。",
+  "「Curated Recommendations」にて、フィルター付きの 3D Criterion walk-in closet 再現。",
+  "「Curated Recommendations」에서 필터 기능이 포함된 3D Criterion walk-in closet 재현.",
+  "en Curated Recommendations, recreación de walk-in closet 3D Criterion con filtros.",
+  "dans Curated Recommendations, recréation de walk-in closet 3D Criterion avec filtres.",
+  "in Curated Recommendations, 3D Criterion walk-in closet Rekreation mit Filtern."
+ ],
+ "in Linux Audio, allows you to use AirPod features on Linux (and android rooted).": [
+  "在 Linux Audio 中，允许你在 Linux（以及已 root 的安卓）上使用 AirPod 功能。",
+  "「Linux Audio」にて、Linux（および root 化された Android）で AirPod の機能を使用可能。",
+  "「Linux Audio」에서 Linux(및 루팅된 안드로이드)에서 AirPod 기능을 사용할 수 있습니다.",
+  "en Linux Audio, permite usar las funciones de AirPod en Linux (y Android con root).",
+  "dans Linux Audio, permet d'utiliser les fonctionnalités des AirPods sur Linux (et Android rooté).",
+  "in Linux Audio, ermöglicht die Nutzung von AirPod-Funktionen unter Linux (und gerootetem Android)."
+ ],
+ "in Anime Torrenting, anime video quality guide, can be used in combination with things like Stremio + AIOStream.": [
+  "在 Anime Torrenting 中，动漫视频质量指南，可与 Stremio + AIOStream 等工具结合使用。",
+  "「Anime Torrenting」にて、アニメ動画品質ガイド。Stremio + AIOStream などと組み合わせて使用可能。",
+  "「Anime Torrenting」에서 애니메이션 비디오 품질 가이드, Stremio + AIOStream 등과 함께 사용할 수 있습니다.",
+  "en Anime Torrenting, guía de calidad de video de anime, puede usarse junto con cosas como Stremio + AIOStream.",
+  "dans Anime Torrenting, guide de qualité vidéo d'anime, peut être utilisé en combinaison avec des outils comme Stremio + AIOStream.",
+  "in Anime Torrenting, Anime-Videoqualitätsleitfaden, kann in Kombination mit Dingen wie Stremio + AIOStream verwendet werden."
+ ],
+ "in Linux System, feature-rich GPU config + monitor, simplified overclocking.": [
+  "在 Linux System 中，功能丰富的 GPU 配置 + 监视器，简化的超频。",
+  "「Linux System」にて、多機能な GPU 設定 + モニター、簡素化されたオーバークロック。",
+  "「Linux System」에서 기능이 풍부한 GPU 설정 + 모니터, 간소화된 오버클러킹.",
+  "en Linux System, configuración de GPU + monitor con funciones enriquecidas, overclocking simplificado.",
+  "dans Linux System, configuration GPU + moniteur riche en fonctionnalités, overclocking simplifié.",
+  "in Linux System, funktionsreiche GPU-Konfiguration + Monitor, vereinfachtes Overclocking."
+ ],
+ "in Machine Learning, easy to use finetuning + AI suite, seems to be well liked.": [
+  "在 Machine Learning 中，易于使用的微调 + AI 套件，似乎很受欢迎。",
+  "「Machine Learning」にて、使いやすい微調整 + AI スイート、好評のようです。",
+  "「Machine Learning」에서 사용하기 쉬운 미세 조정 + AI 스위트, 인기가 많은 것으로 보입니다.",
+  "en Machine Learning, ajuste fino fácil de usar + suite de IA, parece ser muy apreciado.",
+  "dans Machine Learning, fine-tuning facile à utiliser + suite IA, semble être très apprécié.",
+  "in Machine Learning, einfach zu verwendendes Finetuning + KI-Suite, scheint gut anzukommen."
+ ],
+ "in Periodic Tables, clean interactive periodic table w/ 3D atom models.": [
+  "在 Periodic Tables 中，带有 3D 原子模型的简洁交互式元素周期表。",
+  "「Periodic Tables」にて、3D 原子モデル付きのクリーンなインタラクティブ周期表。",
+  "「Periodic Tables」에서 3D 원자 모델이 포함된 깔끔한 대화형 주기율표.",
+  "en Periodic Tables, tabla periódica interactiva y limpia con modelos atómicos 3D.",
+  "dans Periodic Tables, tableau périodique interactif et épuré avec modèles atomiques 3D.",
+  "in Periodic Tables, sauberes interaktives Periodensystem mit 3D-Atommodellen."
+ ],
+ "is back and has been re-added & re-starred in Ebook section.": [
+  "已回归，并已在 Ebook 部分重新添加并重新收藏。",
+  "復帰しました。Ebook セクションに再追加され、再スター付きになりました。",
+  "다시 돌아왔으며, Ebook 섹션에 다시 추가되고 다시 별표 표시되었습니다.",
+  "Ha vuelto y ha sido reañadido y re-marcado con estrella en la sección Ebook.",
+  "Est de retour et a été réajouté et ré-étoilé dans la section Ebook.",
+  "Ist zurück und wurde im Ebook-Bereich wieder hinzugefügt und erneut mit einem Stern markiert."
+ ],
+ "Both": [
+  "两者都是",
+  "両方",
+  "둘 다",
+  "Ambos",
+  "Les deux",
+  "Beides"
  ]
 }
