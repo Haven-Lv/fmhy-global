@@ -126414,5 +126414,197 @@
   "en Fediverse Tools. La mejor instancia centrada en la piratería en Lemmy.",
   "dans Fediverse Tools. La meilleure instance axée sur le piratage sur Lemmy.",
   "in Fediverse Tools. Die beste Piraterie-fokussierte Instanz auf Lemmy."
+ ],
+ "Added a": [
+  "添加了",
+  "追加しました",
+  "添加了",
+  "Añadido un",
+  "Ajouté un",
+  "Hinzugefügt ein"
+ ],
+ "which sounds better and has a 10k daily character limit.": [
+  "听起来更好，且每天有 1 万字符的限制。",
+  "こちらの方が音質が良く、1日の文字数制限は1万文字です。",
+  "듣기에 더 좋고 일일 글자 수 제한이 1만 자입니다.",
+  "suena mejor y tiene un límite de 10k caracteres diarios.",
+  "sonne mieux et a une limite de 10k caractères par jour.",
+  "klingt besser und hat ein tägliches Limit von 10k Zeichen."
+ ],
+ "Removed TorrentGalaxy, doesn't look like it's coming back anytime soon sadly.": [
+  "移除了 TorrentGalaxy，遗憾的是，它看起来短期内不会回来了。",
+  "TorrentGalaxyを削除しました。残念ながら、すぐに復活することはないようです。",
+  "TorrentGalaxy를 제거했습니다. 아쉽게도 곧 돌아올 것 같지 않습니다.",
+  "Se eliminó TorrentGalaxy, lamentablemente no parece que vaya a volver pronto.",
+  "Supprimé TorrentGalaxy, il ne semble pas revenir de sitôt malheureusement.",
+  "TorrentGalaxy entfernt, sieht leider nicht so aus, als ob es bald zurückkehrt."
+ ],
+ "Removed The Last Disaster from Audio DDL as they've shut down.": [
+  "由于 Audio DDL 已关闭，已将其中的 The Last Disaster 移除。",
+  "Audio DDLが閉鎖されたため、The Last Disasterを削除しました。",
+  "Audio DDL에서 The Last Disaster를 제거했습니다. 서비스가 종료되었습니다.",
+  "Se eliminó The Last Disaster de Audio DDL ya que han cerrado.",
+  "Supprimé The Last Disaster de Audio DDL car ils ont fermé.",
+  "The Last Disaster aus Audio DDL entfernt, da sie den Betrieb eingestellt haben."
+ ],
+ "Removed TOTV from Live TV as every channel seems to be YouTube videos now.": [
+  "已从 Live TV 中移除 TOTV，因为现在的频道似乎全是 YouTube 视频。",
+  "すべてのチャンネルがYouTube動画のようになっているため、Live TVからTOTVを削除しました。",
+  "Live TV에서 TOTV를 제거했습니다. 모든 채널이 YouTube 영상인 것 같습니다.",
+  "Se eliminó TOTV de Live TV ya que todos los canales parecen ser videos de YouTube ahora.",
+  "Supprimé TOTV de Live TV car toutes les chaînes semblent être des vidéos YouTube maintenant.",
+  "TOTV aus Live TV entfernt, da scheinbar jeder Kanal nur noch YouTube-Videos sind."
+ ],
+ "Unstarred Plex as they've made remote streaming": [
+  "取消了 Plex 的收藏，因为他们在实现远程流媒体的同时",
+  "Plexのスターを外しました。リモートストリーミングを導入すると同時に",
+  "Plex의 즐겨찾기를 해제했습니다. 원격 스트리밍을 도입하면서",
+  "Se quitó Plex de favoritos ya que implementaron el streaming remoto",
+  "Retiré Plex des favoris car ils ont mis en place le streaming à distance",
+  "Plex von Favoriten entfernt, da sie gleichzeitig Remote-Streaming eingeführt"
+ ],
+ "and increased their prices at the same time.": [
+  "并提高了价格。",
+  "同時に値上げもしました。",
+  "동시에 가격을 인상했습니다.",
+  "y aumentaron sus precios.",
+  "et ont augmenté leurs prix.",
+  "und gleichzeitig ihre Preise erhöht haben."
+ ],
+ "Unstarred PSArips as their download process is very annoying.": [
+  "取消了 PSArips 的收藏，因为他们的下载过程非常烦人。",
+  "PSAripsのスターを外しました。ダウンロードプロセスが非常に煩わしいためです。",
+  "PSArips의 즐겨찾기를 해제했습니다. 다운로드 과정이 매우 번거롭습니다.",
+  "Se quitó PSArips de favoritos ya que su proceso de descarga es muy molesto.",
+  "Retiré PSArips des favoris car leur processus de téléchargement est très agaçant.",
+  "PSArips von Favoriten entfernt, da ihr Download-Prozess sehr nervig ist."
+ ],
+ "Unstarred Bookracy as it's been having issues for a while now.": [
+  "取消收藏 Bookracy，因为它已经出问题一段时间了。",
+  "Unstarred Bookracy as it's been having issues for a while now.",
+  "Unstarred Bookracy as it's been having issues for a while now.",
+  "Desmarcar Bookracy ya que ha estado teniendo problemas desde hace un tiempo.",
+  "Retirer Bookracy des favoris car il rencontre des problèmes depuis un certain temps.",
+  "Unstarred Bookracy, da es lleva tiempo teniendo problemas."
+ ],
+ "Unstarred Trakt as they're now": [
+  "取消收藏 Trakt，因为它们现在",
+  "Unstarred Trakt as they're now",
+  "Unstarred Trakt as they're now",
+  "Desmarcar Trakt ya que ahora",
+  "Retirer Trakt des favoris car ils sont maintenant",
+  "Unstarred Trakt, da sie jetzt"
+ ],
+ "which is missing many features compared to previous version.": [
+  "与之前的版本相比，缺少许多功能。",
+  "which is missing many features compared to previous version.",
+  "which is missing many features compared to previous version.",
+  "que carece de muchas funciones en comparación con la versión anterior.",
+  "qui manque de nombreuses fonctionnalités par rapport à la version précédente.",
+  "was im Vergleich zur vorherigen Version viele Funktionen vermissen lässt."
+ ],
+ "August 2023 updates. • Aug 1": [
+  "2023年8月更新。 • 8月1日",
+  "August 2023 updates. • Aug 1",
+  "August 2023 updates. • Aug 1",
+  "Actualizaciones de agosto de 2023. • 1 de agosto",
+  "Mises à jour d'août 2023. • 1 août",
+  "Updates im August 2023. • 1. Aug."
+ ],
+ "Moved fmhy.ml to": [
+  "已将 fmhy.ml 移动到",
+  "Moved fmhy.ml to",
+  "Moved fmhy.ml to",
+  "Se movió fmhy.ml a",
+  "Déplacé fmhy.ml vers",
+  "fmhy.ml nach ... verschoben"
+ ],
+ "and updated the site's UI to more closely match": [
+  "并更新了网站的 UI，使其更接近",
+  "and updated the site's UI to more closely match",
+  "and updated the site's UI to more closely match",
+  "y se actualizó la interfaz de usuario del sitio para que coincida más estrechamente con",
+  "et a mis à jour l'interface utilisateur du site pour qu'elle corresponde plus étroitement à",
+  "und die UI der Website aktualisiert, um besser zu passen"
+ ],
+ "Separated Android Tools into subcategories:": [
+  "将 Android Tools 分为子类别：",
+  "Separated Android Tools into subcategories:",
+  "Separated Android Tools into subcategories:",
+  "Se separaron Android Tools en subcategorías:",
+  "Séparé Android Tools en sous-catégories :",
+  "Android Tools in Unterkategorien aufgeteilt:"
+ ],
+ "Added an": [
+  "添加了一个",
+  "Added an",
+  "Added an",
+  "Se agregó un",
+  "Ajouté un",
+  "Ein ... hinzugefügt"
+ ],
+ "Starred Androeed and Modyolo in": [
+  "在“收藏”中移除了 Androeed 和 Modyolo",
+  "“收藏”中移除了 Androeed 和 Modyolo",
+  "“お気に入り”から Androeed と Modyolo を削除しました",
+  "Se eliminaron Androeed y Modyolo de 'Destacados'",
+  "Retrait d'Androeed et Modyolo des 'Favoris'",
+  "Androeed und Modyolo wurden aus den 'Favoriten' entfernt"
+ ],
+ "and replaced it with": [
+  "并用它替换了",
+  "并用它替换了",
+  "そして、代わりに以下に置き換えました",
+  "y se reemplazaron con",
+  "et les ont remplacés par",
+  "und durch folgendes ersetzt"
+ ],
+ "which will continue to be updated by one of their devs.": [
+  "其中之一的开发人员将继续对其进行更新。",
+  "其中之一的开发人员将继续对其进行更新。",
+  "開発者の一人が引き続き更新を行う予定です。",
+  "que seguirá siendo actualizado por uno de sus desarrolladores.",
+  "qui continuera d'être mis à jour par l'un de leurs développeurs.",
+  "das weiterhin von einem ihrer Entwickler aktualisiert wird."
+ ],
+ "Removed AI Text Detectors as they're known for": [
+  "移除了 AI Text Detectors，因为它们以...而闻名",
+  "AI Text Detectors を削除しました。理由は...で知られているためです",
+  "AI Text Detectors를 제거했습니다. 그 이유는 ...로 알려져 있기 때문입니다",
+  "Se eliminaron AI Text Detectors ya que son conocidos por",
+  "Retrait des AI Text Detectors car ils sont connus pour",
+  "AI Text Detectors wurden entfernt, da sie bekannt dafür sind"
+ ],
+ "Unstarred SoftArchive in Software as people have become annoyed with their slow hosts.": [
+  "在“软件”中取消收藏了 SoftArchive，因为人们对他们缓慢的主机感到厌烦。",
+  "「ソフトウェア」から SoftArchive の「お気に入り」を解除しました。ホストの速度が遅く、ユーザーが不満を感じているためです。",
+  "'소프트웨어'에서 SoftArchive를 즐겨찾기 해제했습니다. 호스트 속도가 느려 사용자들이 불편해하기 때문입니다.",
+  "Se eliminó SoftArchive de 'Software' ya que los usuarios se han molestado por sus lentos servidores.",
+  "Retrait de SoftArchive des 'Logiciels' car les utilisateurs sont agacés par la lenteur de leurs serveurs.",
+  "SoftArchive wurde aus 'Software' entfernt, da die Nutzer über die langsamen Hosts verärgert sind."
+ ],
+ "Unstarred LookMovie in Streaming as people don't like the fact 1080p is behind premium.": [
+  "在“流媒体”中取消收藏了 LookMovie，因为人们不喜欢 1080p 需要会员才能观看。",
+  "「ストリーミング」から LookMovie の「お気に入り」を解除しました。1080p がプレミアム限定であることに不満があるためです。",
+  "'스트리밍'에서 LookMovie를 즐겨찾기 해제했습니다. 1080p를 보려면 프리미엄 결제가 필요하다는 점을 사용자들이 싫어하기 때문입니다.",
+  "Se eliminó LookMovie de 'Streaming' ya que a la gente no le gusta que el 1080p sea exclusivo de la versión premium.",
+  "Retrait de LookMovie des 'Streaming' car les utilisateurs n'aiment pas le fait que la 1080p soit réservée au premium.",
+  "LookMovie wurde aus 'Streaming' entfernt, da die Nutzer es nicht mögen, dass 1080p hinter einer Premium-Paywall liegt."
+ ],
+ "Unstarred QuickBoost in Tweaking as the app doesn't give details as to what each tweak actually does.": [
+  "在“优化”中取消收藏了 QuickBoost，因为该应用没有详细说明每个优化具体做了什么。",
+  "「チューニング」から QuickBoost の「お気に入り」を解除しました。各チューニングが具体的に何を行うのか詳細が示されていないためです。",
+  "'트윅(Tweaking)'에서 QuickBoost를 즐겨찾기 해제했습니다. 앱이 각 트윅이 실제로 무엇을 하는지에 대한 세부 정보를 제공하지 않기 때문입니다.",
+  "Se eliminó QuickBoost de 'Tweaking' ya que la aplicación no ofrece detalles sobre lo que hace cada ajuste.",
+  "Retrait de QuickBoost des 'Optimisations' car l'application ne donne pas de détails sur ce que chaque optimisation fait réellement.",
+  "QuickBoost wurde aus 'Tweaking' entfernt, da die App keine Details dazu liefert, was jeder Tweak tatsächlich bewirkt."
+ ],
+ "Unstarred Sockshare in Streaming as their original domain died, and it doesn't have the best UI anyway.": [
+  "在“流媒体”中取消收藏了 Sockshare，因为他们的原始域名失效了，而且其 UI 也不是最好的。",
+  "「ストリーミング」から Sockshare の「お気に入り」を解除しました。元のドメインが消滅したことと、UI が最適ではないためです。",
+  "'스트리밍'에서 Sockshare를 즐겨찾기 해제했습니다. 원래 도메인이 사라졌고, UI도 그다지 좋지 않기 때문입니다.",
+  "Se eliminó Sockshare de 'Streaming' ya que su dominio original murió y, de todos modos, no tiene la mejor interfaz de usuario.",
+  "Retrait de Sockshare des 'Streaming' car leur domaine original a disparu et que leur interface utilisateur n'est pas la meilleure.",
+  "LookMovie wurde aus 'Streaming' entfernt, da ihre ursprüngliche Domain nicht mehr existiert und die Benutzeroberfläche ohnehin nicht die beste ist."
  ]
 }
