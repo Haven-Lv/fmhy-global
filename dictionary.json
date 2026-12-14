@@ -129118,5 +129118,261 @@
   "Ambos",
   "Les deux",
   "Beides"
+ ],
+ "and combined all FMHY related projects into it.": [
+  "并将所有 FMHY 相关项目都整合到了其中。",
+  "そして、すべての FMHY 関連プロジェクトをそこに統合しました。",
+  "并将所有 FMHY 相关项目都整合到了其中。",
+  "y combinó todos los proyectos relacionados con FMHY en él.",
+  "et a combiné tous les projets liés à FMHY en son sein.",
+  "und hat alle FMHY-bezogenen Projekte darin zusammengeführt."
+ ],
+ "with new links, a FAQ section, and more.": [
+  "包含新链接、常见问题解答部分等内容。",
+  "新しいリンク、FAQセクション、その他が含まれています。",
+  "새로운 링크, FAQ 섹션 등이 포함되어 있습니다.",
+  "con nuevos enlaces, una sección de preguntas frecuentes y más.",
+  "avec de nouveaux liens, une section FAQ et plus encore.",
+  "mit neuen Links, einem FAQ-Bereich und mehr."
+ ],
+ "Imgur is removing everything not tied to an account, so we've gone through and replaced all our images with ImgBB.": [
+  "Imgur 正在删除所有未绑定账号的内容，因此我们已经检查并用 ImgBB 替换了我们所有的图片。",
+  "Imgurはアカウントに紐付いていないものをすべて削除しているため、すべての画像をImgBBに置き換えました。",
+  "Imgur는 계정에 연결되지 않은 모든 항목을 삭제하고 있으므로, 모든 이미지를 ImgBB로 교체했습니다.",
+  "Imgur está eliminando todo lo que no esté vinculado a una cuenta, por lo que hemos revisado y reemplazado todas nuestras imágenes con ImgBB.",
+  "Imgur supprime tout ce qui n'est pas lié à un compte, nous avons donc parcouru et remplacé toutes nos images par ImgBB.",
+  "Imgur löscht alles, was nicht mit einem Konto verknüpft ist, daher haben wir alle unsere Bilder durch ImgBB ersetzt."
+ ],
+ "to our sidebar.": [
+  "添加到我们的侧边栏。",
+  "サイドバーに追加。",
+  "사이드바에 추가되었습니다.",
+  "a nuestra barra lateral.",
+  "à notre barre latérale.",
+  "zu unserer Seitenleiste."
+ ],
+ "in Gaming Sites. Multi-site game download search.": [
+  "在游戏网站中。多站点游戏下载搜索。",
+  "Gaming Sites 内。マルチサイトのゲームダウンロード検索。",
+  "Gaming Sites 내. 멀티 사이트 게임 다운로드 검색.",
+  "en Sitios de Juegos. Búsqueda de descarga de juegos en múltiples sitios.",
+  "dans les sites de jeux. Recherche de téléchargement de jeux multi-sites.",
+  "in Gaming-Seiten. Multi-Site-Suche für Spiele-Downloads."
+ ],
+ "in AI Chatbots.": [
+  "在 AI 聊天机器人中。",
+  "AI チャットボット内。",
+  "AI 챗봇 내.",
+  "en Chatbots de IA.",
+  "dans les chatbots IA.",
+  "in KI-Chatbots."
+ ],
+ "in Image Generators.": [
+  "在图像生成器中。",
+  "画像生成器内。",
+  "이미지 생성기 내.",
+  "en Generadores de Imágenes.",
+  "dans les générateurs d'images.",
+  "in Bildgeneratoren."
+ ],
+ "in ChatGPT prompts.": [
+  "在 ChatGPT 提示词中。",
+  "ChatGPT プロンプト内。",
+  "ChatGPT 프롬프트 내.",
+  "en prompts de ChatGPT.",
+  "dans les prompts ChatGPT.",
+  "in ChatGPT-Prompts."
+ ],
+ "in Text to Speech.": [
+  "在文本转语音中。",
+  "テキスト読み上げにおいて。",
+  "텍스트 음성 변환에서.",
+  "en Texto a voz.",
+  "dans la synthèse vocale.",
+  "in Text-to-Speech."
+ ],
+ "in Audio Downloading.": [
+  "在音频下载中。",
+  "オーディオダウンロードにおいて。",
+  "오디오 다운로드에서.",
+  "en Descarga de audio.",
+  "dans le téléchargement audio.",
+  "im Audio-Download."
+ ],
+ "in Freeware Sites.": [
+  "在免费软件网站中。",
+  "フリーウェアサイトにおいて。",
+  "프리웨어 사이트에서.",
+  "en Sitios de freeware.",
+  "dans les sites de freeware.",
+  "auf Freeware-Seiten."
+ ],
+ "in System Tweaking.": [
+  "在系统优化中。",
+  "システムチューニングにおいて。",
+  "시스템 최적화에서.",
+  "en Optimización del sistema.",
+  "dans l'optimisation du système.",
+  "beim System-Tweaking."
+ ],
+ "in Android Tools.": [
+  "在安卓工具中。",
+  "Androidツールにおいて。",
+  "안드로이드 도구에서.",
+  "en Herramientas de Android.",
+  "dans les outils Android.",
+  "in Android-Tools."
+ ],
+ "in Tracking / Discovery.": [
+  "在追踪 / 发现中。",
+  "トラッキング / 発見において。",
+  "추적 / 발견에서.",
+  "en Seguimiento / Descubrimiento.",
+  "dans le suivi / la découverte.",
+  "beim Tracking / Entdecken."
+ ],
+ "in Ambient / Relaxation.": [
+  "在环境 / 放松中。",
+  "環境 / リラクゼーションにおいて。",
+  "환경 / 휴식에서.",
+  "en Ambiente / Relajación.",
+  "dans l'ambiance / la relaxation.",
+  "für Ambient / Entspannung."
+ ],
+ "in Chat / Forums. Made by members of the Facepunch forums after it shut down.": [
+  "在聊天 / 论坛中。由 Facepunch 论坛关闭后的成员制作。",
+  "チャット / フォーラムにおいて。Facepunch フォーラムの閉鎖後にメンバーによって制作されました。",
+  "채팅 / 포럼에서. Facepunch 포럼 폐쇄 후 멤버들에 의해 제작되었습니다.",
+  "en Chat / Foros. Hecho por miembros de los foros de Facepunch tras su cierre.",
+  "dans le Chat / Forums. Réalisé par des membres des forums Facepunch après leur fermeture.",
+  "in Chat / Foren. Erstellt von Mitgliedern der Facepunch-Foren nach deren Schließung."
+ ],
+ "June 2024 updates • Jun 1": [
+  "2024年6月更新 • 6月1日",
+  "2024年6月更新 • 6月1日",
+  "2024년 6월 업데이트 • 6월 1일",
+  "Actualizaciones de junio de 2024 • 1 de jun",
+  "Mises à jour de juin 2024 • 1 juin",
+  "Juni 2024 Updates • 1. Jun"
+ ],
+ "sections to Homebrew.": [
+  "添加到 Homebrew 部分。",
+  "Homebrew セクションに追加。",
+  "Homebrew 섹션에 추가됨.",
+  "secciones a Homebrew.",
+  "sections à Homebrew.",
+  "Abschnitte zu Homebrew."
+ ],
+ "sections to Dev Tools.": [
+  "添加到 Dev Tools 部分。",
+  "Dev Tools セクションに追加。",
+  "Dev Tools 섹션에 추가됨.",
+  "secciones a Dev Tools.",
+  "sections à Dev Tools.",
+  "Abschnitte zu Dev Tools."
+ ],
+ "section to Travel.": [
+  "添加到 Travel 部分。",
+  "Travel セクションに追加。",
+  "Travel 섹션에 추가됨.",
+  "sección a Travel.",
+  "section à Travel.",
+  "Abschnitt zu Travel."
+ ],
+ "Organized the Maps section and added multiple": [
+  "整理了 Maps 部分并添加了多个",
+  "Maps セクションを整理し、複数の要素を",
+  "Maps 섹션을 정리하고 여러 가지를",
+  "Organizó la sección de Maps y añadió múltiples",
+  "Organisé la section Maps et ajouté plusieurs",
+  "Maps-Abschnitt organisiert und mehrere hinzugefügt"
+ ],
+ "to it.": [
+  "到其中。",
+  "追加しました。",
+  "추가했습니다.",
+  "a ella.",
+  "à celle-ci.",
+  "dazu."
+ ],
+ "Debloated": [
+  "精简了",
+  "デブロート（不要な機能を削除）",
+  "불필요한 기능 제거",
+  "Eliminación de bloatware",
+  "Débloatage",
+  "Debloated"
+ ],
+ "Re-added our": [
+  "重新添加了我们的",
+  "私たちのを再追加しました",
+  "우리의 것을 다시 추가했습니다",
+  "Reañadimos nuestro",
+  "Réajouté notre",
+  "Wieder hinzugefügt unser"
+ ],
+ "This can be added to uBlock to stop anything in": [
+  "这可以添加到 uBlock 中以阻止任何内容在",
+  "これをuBlockに追加して、ブラウザでの読み込みを停止できます。",
+  "이것을 uBlock에 추가하여 브라우저에서 로드되는 모든 것을 차단할 수 있습니다.",
+  "Esto se puede añadir a uBlock para evitar que cualquier cosa se cargue en",
+  "Ceci peut être ajouté à uBlock pour empêcher tout chargement dans",
+  "Dies kann zu uBlock hinzugefügt werden, um das Laden von allem in"
+ ],
+ "from loading in your browser.": [
+  "在您的浏览器中加载。",
+  "ブラウザで読み込まれるのを防ぎます。",
+  "브라우저에서 로드되는 것을 방지합니다.",
+  "en su navegador.",
+  "dans votre navigateur.",
+  "in Ihrem Browser zu verhindern."
+ ],
+ "We compared FMHY to the badware filter list to make sure we didn't have anything on it": [
+  "我们将 FMHY 与恶意软件过滤器列表进行了比较，以确保我们没有包含其中的任何内容",
+  "FMHYをbadwareフィルターリストと比較し、リストに含まれていないことを確認しました。",
+  "FMHY를 badware 필터 목록과 비교하여 목록에 포함된 내용이 없는지 확인했습니다.",
+  "Comparamos FMHY con la lista de filtros de badware para asegurarnos de no tener nada en ella",
+  "Nous avons comparé FMHY à la liste de filtres badware pour nous assurer que nous n'avions rien dedans",
+  "Wir haben FMHY mit der Badware-Filterliste verglichen, um sicherzustellen, dass wir nichts davon enthalten"
+ ],
+ "Added an optional": [
+  "添加了一个可选的",
+  "オプションのを追加しました。",
+  "선택 사항을 추가했습니다.",
+  "Se ha añadido un",
+  "Ajout d'un",
+  "Ein optionaler wurde hinzugefügt"
+ ],
+ "to our website.": [
+  "到我们的网站。",
+  "私たちのウェブサイトに。",
+  "저희 웹사이트에.",
+  "a nuestro sitio web.",
+  "à notre site web.",
+  "zu unserer Website hinzugefügt."
+ ],
+ "Starred both squid.wtf and MP3 Daddy in": [
+  "在...中将 squid.wtf 和 MP3 Daddy 都标为了星标",
+  "squid.wtf と MP3 Daddy の両方を...でスター付きにしました。",
+  "squid.wtf와 MP3 Daddy를 ...에서 즐겨찾기에 추가했습니다.",
+  "Se marcaron con estrella tanto squid.wtf como MP3 Daddy en",
+  "Les sites squid.wtf et MP3 Daddy ont été marqués d'une étoile dans",
+  "Sowohl squid.wtf als auch MP3 Daddy wurden in ... mit einem Stern markiert"
+ ],
+ "Deezer ripping sites both capable of getting FLAC files.": [
+  "Deezer 扒轨网站，两者都能够获取 FLAC 文件。",
+  "FLACファイルを取得できるDeezerリッピングサイトです。",
+  "Deezer 리핑 사이트로, 둘 다 FLAC 파일을 가져올 수 있습니다.",
+  "sitios de extracción de Deezer, ambos capaces de obtener archivos FLAC.",
+  "sites de ripping Deezer, tous deux capables d'obtenir des fichiers FLAC.",
+  "Deezer-Ripping-Seiten, die beide in der Lage sind, FLAC-Dateien zu erhalten."
+ ],
+ "in Online Chatbots. GPT-4o-powered search w/ no limits.": [
+  "在在线聊天机器人中。由 GPT-4o 提供支持的无限制搜索。",
+  "オンラインチャットボット内。制限なしの GPT-4o 対応検索。",
+  "온라인 챗봇에서. 제한 없는 GPT-4o 기반 검색.",
+  "en Chatbots en línea. Búsqueda con tecnología GPT-4o sin límites.",
+  "dans les Chatbots en ligne. Recherche propulsée par GPT-4o sans limites.",
+  "in Online-Chatbots. GPT-4o-gestützte Suche ohne Limits."
  ]
 }
