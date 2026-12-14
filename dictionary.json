@@ -127654,5 +127654,381 @@
   "secciones a iOS.",
   "sections à iOS.",
   "Abschnitte zu iOS."
+ ],
+ "to Audio Tracking.": [
+  "到音频追踪。",
+  "オーディオトラッキングへ。",
+  "오디오 트래킹으로.",
+  "a Audio Tracking.",
+  "à Audio Tracking.",
+  "zu Audio Tracking."
+ ],
+ "Cleaned up the Font section + split it into subcategories:": [
+  "清理了字体部分 + 将其拆分为子类别：",
+  "フォントセクションを整理 + サブカテゴリに分割：",
+  "글꼴 섹션 정리 + 하위 카테고리로 분할:",
+  "Limpió la sección de fuentes + la dividió en subcategorías:",
+  "Nettoyage de la section Polices + division en sous-catégories :",
+  "Font-Bereich bereinigt + in Unterkategorien aufgeteilt:"
+ ],
+ "Added guides + better descriptions to the": [
+  "为 ... 添加了指南 + 更详细的描述",
+  "～にガイド + より詳細な説明を追加",
+  "...에 가이드 + 더 나은 설명을 추가함",
+  "Se agregaron guías + mejores descripciones a",
+  "Ajout de guides + de meilleures descriptions à",
+  "Anleitungen + bessere Beschreibungen zu ... hinzugefügt"
+ ],
+ "Added License Tags to": [
+  "向 ... 添加了许可证标签",
+  "～にライセンスタグを追加",
+  "...에 라이선스 태그를 추가함",
+  "Se agregaron etiquetas de licencia a",
+  "Ajout de tags de licence à",
+  "Lizenz-Tags zu ... hinzugefügt"
+ ],
+ "De-bloated the": [
+  "精简了 ...",
+  "～を軽量化",
+  "...을(를) 최적화(경량화)함",
+  "Se eliminó el exceso de ...",
+  "Allègement de ...",
+  "Entschlackung von ..."
+ ],
+ "in Image Gen +": [
+  "在图像生成中 +",
+  "画像生成における +",
+  "이미지 생성 내 +",
+  "en Image Gen +",
+  "dans Image Gen +",
+  "in Image Gen +"
+ ],
+ "in Video Gen. AI generators made by Google; US only.": [
+  "在视频生成中。由 Google 开发的 AI 生成器；仅限美国。",
+  "ビデオ生成における。Google製のAIジェネレーター；米国のみ。",
+  "비디오 생성 내. Google에서 만든 AI 생성기; 미국 전용.",
+  "en Video Gen. Generadores de IA hechos por Google; solo EE. UU.",
+  "dans Video Gen. Générateurs d'IA conçus par Google ; États-Unis uniquement.",
+  "in Video Gen. Von Google entwickelte KI-Generatoren; nur USA."
+ ],
+ "in Proxy Sites. Proxy site similar to things like HolyUnblocker.": [
+  "在代理网站中。类似于 HolyUnblocker 等内容的代理网站。",
+  "プロキシサイトにて。HolyUnblockerのようなプロキシサイト。",
+  "프록시 사이트 내. HolyUnblocker와 유사한 프록시 사이트.",
+  "en Proxy Sites. Sitio proxy similar a cosas como HolyUnblocker.",
+  "dans les Proxy Sites. Site proxy similaire à des choses comme HolyUnblocker.",
+  "in Proxy Sites. Proxy-Seite ähnlich wie Dinge wie HolyUnblocker."
+ ],
+ "in Wallpaper Managers. Feature-rich live wallpaper manager for Windows.": [
+  "在壁纸管理器中。功能丰富的 Windows 动态壁纸管理器。",
+  "壁紙マネージャーにて。機能豊富な Windows 用ライブ壁紙マネージャー。",
+  "월페이퍼 매니저에서. 기능이 풍부한 Windows용 라이브 월페이퍼 매니저입니다.",
+  "en los Gestores de fondos de pantalla. Gestor de fondos de pantalla animados rico en funciones para Windows.",
+  "dans les gestionnaires de fonds d'écran. Gestionnaire de fonds d'écran animés riche en fonctionnalités pour Windows.",
+  "in Wallpaper Managers. Funktionsreicher Live-Wallpaper-Manager für Windows."
+ ],
+ "in Audio Browser Editors. Popular and feature-rich digital audio workstation.": [
+  "在音频浏览器编辑器中。流行且功能丰富的数字音频工作站。",
+  "オーディオブラウザエディタにて。人気のある機能豊富なデジタル・オーディオ・ワークステーション。",
+  "오디오 브라우저 에디터에서. 인기 있고 기능이 풍부한 디지털 오디오 워크스테이션입니다.",
+  "en los Editores de navegador de audio. Estación de trabajo de audio digital popular y rica en funciones.",
+  "dans les éditeurs de navigateur audio. Station de travail audio numérique populaire et riche en fonctionnalités.",
+  "in Audio Browser Editors. Beliebte und funktionsreiche Digital Audio Workstation."
+ ],
+ "in Android App Launchers. Feature-rich, search-focused launcher.": [
+  "在 Android 应用启动器中。功能丰富、专注于搜索的启动器。",
+  "Androidアプリランチャーにて。機能豊富で検索に特化したランチャー。",
+  "Android 앱 런처에서. 기능이 풍부하고 검색에 특화된 런처입니다.",
+  "en los Lanzadores de aplicaciones Android. Lanzador rico en funciones y centrado en la búsqueda.",
+  "dans les lanceurs d'applications Android. Lanceur riche en fonctionnalités et axé sur la recherche.",
+  "in Android App Launchers. Funktionsreicher, suchorientierter Launcher."
+ ],
+ "in iOS Sideloading. Fork of AltStore that doesn't require a PC.": [
+  "在 iOS 侧载中。不需要 PC 的 AltStore 分支。",
+  "iOSサイドローディングにて。PCを必要としないAltStoreのフォーク。",
+  "iOS 사이드로딩에서. PC가 필요 없는 AltStore의 포크 버전입니다.",
+  "en el Sideloading de iOS. Fork de AltStore que no requiere un PC.",
+  "dans le Sideloading iOS. Fork d'AltStore qui ne nécessite pas de PC.",
+  "in iOS Sideloading. Fork von AltStore, der keinen PC erfordert."
+ ],
+ "in iOS YouTube apps. Modded YouTube IPA.": [
+  "在 iOS YouTube 应用中。修改过的 YouTube IPA。",
+  "iOS YouTubeアプリにて。改造されたYouTube IPA。",
+  "iOS YouTube 앱에서. 수정된 YouTube IPA입니다.",
+  "en las aplicaciones de YouTube para iOS. IPA de YouTube modificado.",
+  "dans les applications YouTube pour iOS. IPA YouTube modifié.",
+  "in iOS YouTube apps. Modifiziertes YouTube IPA."
+ ],
+ "in Linux Software. Lists, manuals, cheatsheets, tools, and more.": [
+  "在 Linux 软件中。列表、手册、速查表、工具等。",
+  "Linuxソフトウェアにて。リスト、マニュアル、チートシート、ツールなど。",
+  "Linux 소프트웨어에서. 목록, 매뉴얼, 치트 시트, 도구 등.",
+  "en el Software de Linux. Listas, manuales, hojas de trucos, herramientas y más.",
+  "dans les logiciels Linux. Listes, manuels, aide-mémoire, outils et plus encore.",
+  "in Linux Software. Listen, Handbücher, Cheat Sheets, Tools und mehr."
+ ],
+ "in CSS Tools. Curated list of CSS demos.": [
+  "在 CSS 工具中。精选的 CSS 演示列表。",
+  "CSSツールにて。厳選されたCSSデモのリスト。",
+  "CSS 도구에서. 엄선된 CSS 데모 목록입니다.",
+  "en las Herramientas CSS. Lista curada de demostraciones de CSS.",
+  "dans les outils CSS. Liste organisée de démos CSS.",
+  "in CSS Tools. Kuratierte Liste von CSS-Demos."
+ ],
+ "Removed Filehaus as they've": [
+  "已移除 Filehaus，因为他们已经",
+  "Filehausを削除しました。理由は、彼らが",
+  "Filehaus를 제거했습니다. 그들이",
+  "Se eliminó Filehaus porque han",
+  "Removed Filehaus car ils ont",
+  "Filehaus wurde entfernt, da sie"
+ ],
+ "Unstarred GoGoAnime as they're no longer adding new content.": [
+  "未加星的 GoGoAnime，因为他们不再添加新内容。",
+  "未加星の GoGoAnime、新しいコンテンツが追加されなくなったため。",
+  "더 이상 새로운 콘텐츠를 추가하지 않으므로 별표를 표시하지 않은 GoGoAnime입니다.",
+  "GoGoAnime sin estrellas, ya que no están añadiendo contenido nuevo.",
+  "GoGoAnime non étoilé car ils n'ajoutent plus de nouveau contenu.",
+  "Unstarred GoGoAnime, da sie keine neuen Inhalte mehr hinzufügen."
+ ],
+ "January 2026 updates • Jan 1": [
+  "2026年1月更新 • 1月1日",
+  "2026年1月アップデート • 1月1日",
+  "2026년 1월 업데이트 • 1월 1일",
+  "Actualizaciones de enero de 2026 • 1 de enero",
+  "Mises à jour de janvier 2026 • 1er janv.",
+  "Updates im Januar 2026 • 1. Jan."
+ ],
+ "to our Backups Page (Samidy, JBugel, ArtistGrid).": [
+  "到我们的备份页面 (Samidy, JBugel, ArtistGrid)。",
+  "私たちのバックアップページ (Samidy, JBugel, ArtistGrid) へ。",
+  "저희의 백업 페이지 (Samidy, JBugel, ArtistGrid)로.",
+  "a nuestra página de copias de seguridad (Samidy, JBugel, ArtistGrid).",
+  "à notre page de sauvegardes (Samidy, JBugel, ArtistGrid).",
+  "zu unserer Backup-Seite (Samidy, JBugel, ArtistGrid)."
+ ],
+ "as an option in our color picker. Thank you to Samidy for doing this.": [
+  "作为我们颜色选择器中的一个选项。感谢 Samidy 完成此项工作。",
+  "カラーピッカーのオプションとして。これを行ってくれた Samidy に感謝します。",
+  "색상 선택기의 옵션으로 추가되었습니다. 이를 수행해 준 Samidy에게 감사드립니다.",
+  "como una opción en nuestro selector de colores. Gracias a Samidy por hacer esto.",
+  "comme option dans notre sélecteur de couleurs. Merci à Samidy pour cela.",
+  "als Option in unserem Farbwähler. Vielen Dank an Samidy für die Umsetzung."
+ ],
+ "Added a new section for": [
+  "添加了一个新章节用于",
+  "新しいセクションを追加しました：",
+  "새로운 섹션을 추가했습니다:",
+  "Se ha añadido una nueva sección para",
+  "Ajout d'une nouvelle section pour",
+  "Ein neuer Abschnitt wurde hinzugefügt für"
+ ],
+ "Merged Linux + Mac Torrent Clients into the": [
+  "将 Linux + Mac Torrent 客户端合并到",
+  "Linux + Mac Torrent クライアントを以下に統合しました：",
+  "Linux + Mac 토렌트 클라이언트를 다음으로 통합했습니다:",
+  "Se han fusionado Linux + Mac Torrent Clients en el",
+  "Fusion de Linux + Mac Torrent Clients dans le",
+  "Linux + Mac Torrent Clients in den ... zusammengeführt"
+ ],
+ "and added labels + platform icons.": [
+  "并添加了标签 + 平台图标。",
+  "ラベルとプラットフォームのアイコンを追加しました。",
+  "레이블 + 플랫폼 아이콘을 추가했습니다.",
+  "y se han añadido etiquetas + iconos de plataforma.",
+  "et a ajouté des étiquettes + des icônes de plateforme.",
+  "und Labels + Plattform-Icons hinzugefügt."
+ ],
+ "based on library size and UI, added labels, removed small libraries, and starred two that stood out (NovelCool + WuxiaClick).": [
+  "根据库的大小和 UI，添加了标签，移除了小型库，并为两个突出的库加了星 (NovelCool + WuxiaClick)。",
+  "ライブラリのサイズと UI に基づいて、ラベルを追加し、小さなライブラリを削除し、目立つ 2 つ (NovelCool + WuxiaClick) に星を付けました。",
+  "라이브러리 크기와 UI를 기준으로 레이블을 추가하고, 작은 라이브러리를 제거했으며, 눈에 띄는 두 곳(NovelCool + WuxiaClick)에 별표를 추가했습니다.",
+  "basado en el tamaño de la biblioteca y la interfaz de usuario, se añadieron etiquetas, se eliminaron las bibliotecas pequeñas y se marcaron con estrella dos que destacaban (NovelCool + WuxiaClick).",
+  "basé sur la taille de la bibliothèque et l'interface utilisateur, ajout de labels, suppression des petites bibliothèques et ajout d'étoiles à deux qui sortaient du lot (NovelCool + WuxiaClick).",
+  "basierend auf Bibliotheksgröße und UI, Labels hinzugefügt, kleine Bibliotheken entfernt und zwei herausragende mit einem Stern markiert (NovelCool + WuxiaClick)."
+ ],
+ "Debloated the": [
+  "精简了",
+  "精簡化しました",
+  "최적화했습니다",
+  "Se eliminó lo innecesario de",
+  "Débloaté le",
+  "Entschlackt"
+ ],
+ "section + added a new section for": [
+  "部分 + 为...添加了新部分",
+  "セクション + ...のための新しいセクションを追加",
+  "섹션 + ...을 위한 새로운 섹션 추가",
+  "sección + se añadió una nueva sección para",
+  "section + ajouté une nouvelle section pour",
+  "Abschnitt + ein neuer Abschnitt für wurde hinzugefügt"
+ ],
+ "Added Labels to both": [
+  "为两者都添加了标签",
+  "両方にラベルを追加",
+  "양쪽 모두에 라벨 추가",
+  "Se agregaron etiquetas a ambos",
+  "Ajout de libellés aux deux",
+  "Labels für beide hinzugefügt"
+ ],
+ "Thank you to": [
+  "感谢",
+  "...に感謝します",
+  "...에게 감사드립니다",
+  "Gracias a",
+  "Merci à",
+  "Danke an"
+ ],
+ "Revamped our": [
+  "翻新了我们的",
+  "私たちの...を刷新しました",
+  "우리의 ...을 개편했습니다",
+  "Renovamos nuestro",
+  "Remanié notre",
+  "Unser ... wurde überarbeitet"
+ ],
+ "to try to improve its look. Thank you to Samidy for doing this.": [
+  "试图改善其外观。感谢 Samidy 的付出。",
+  "見た目を改善するために。Samidyさんに感謝します。",
+  "외관을 개선하기 위해 노력했습니다. Samidy에게 감사드립니다.",
+  "para intentar mejorar su aspecto. Gracias a Samidy por hacer esto.",
+  "pour essayer d'améliorer son apparence. Merci à Samidy pour cela.",
+  "um das Aussehen zu verbessern. Danke an Samidy für die Arbeit."
+ ],
+ "Added a backup / frontend for our": [
+  "为我们的...添加了备份/前端",
+  "私たちの...のバックアップ/フロントエンドを追加",
+  "우리의 ...를 위한 백업/프론트엔드를 추가했습니다",
+  "Se añadió un respaldo / frontend para nuestro",
+  "Ajout d'une sauvegarde / d'un frontend pour notre",
+  "Ein Backup / Frontend für unser wurde hinzugefügt"
+ ],
+ "and moved both our": [
+  "并移动了我们的两者",
+  "両方を移動しました",
+  "그리고 우리의 둘 다를 이동했습니다",
+  "y movimos ambos nuestros",
+  "et avons déplacé nos deux",
+  "und haben beide unsere verschoben"
+ ],
+ "pages to our website instead of Reddit/GitHub. Thank you to Roi Goat + Samidy for doing this.": [
+  "访问我们的网站而不是 Reddit/GitHub。感谢 Roi Goat + Samidy 的付出。",
+  "私たちのウェブサイトへ、Reddit/GitHubではなく。Roi Goat + Samidy に感謝します。",
+  "Reddit/GitHub 대신 저희 웹사이트로 접속해 주세요. Roi Goat + Samidy 님께 감사드립니다.",
+  "páginas a nuestro sitio web en lugar de Reddit/GitHub. Gracias a Roi Goat + Samidy por hacer esto.",
+  "pages vers notre site web au lieu de Reddit/GitHub. Merci à Roi Goat + Samidy pour cela.",
+  "unserer Website statt Reddit/GitHub. Vielen Dank an Roi Goat + Samidy für die Umsetzung."
+ ],
+ "Improved our": [
+  "改进了我们的",
+  "私たちの〜を改善しました",
+  "우리의 〜을 개선했습니다",
+  "Mejoramos nuestro",
+  "Amélioré notre",
+  "Verbesserte unser"
+ ],
+ "which will help us more easily switch or add themes in the future (like Halloween, Christmas, etc.). Thank you to Land for doing this.": [
+  "这将有助于我们在未来更轻松地切换或添加主题（如万圣节、圣诞节等）。感谢 Land 的付出。",
+  "これにより、将来テーマ（ハロウィン、クリスマスなど）をより簡単に切り替えたり追加したりできるようになります。Land に感謝します。",
+  "이는 향후 테마(할로윈, 크리스마스 등)를 더 쉽게 전환하거나 추가하는 데 도움이 될 것입니다. Land 님께 감사드립니다.",
+  "lo que nos ayudará a cambiar o añadir temas más fácilmente en el futuro (como Halloween, Navidad, etc.). Gracias a Land por hacer esto.",
+  "ce qui nous aidera à changer ou ajouter des thèmes plus facilement à l'avenir (comme Halloween, Noël, etc.). Merci à Land pour cela.",
+  "was uns helfen wird, Themen in Zukunft einfacher zu wechseln oder hinzuzufügen (wie Halloween, Weihnachten usw.). Danke an Land für die Umsetzung."
+ ],
+ "Added 360 Total Security to unsafe sites. If you install any of their apps, it will keep giving the user popups to install their \"toolbox,\" or will install it without consent if you use clean, repair, or optimize options. Once installed, the toolbox will then": [
+  "将 360 Total Security 添加到不安全网站。如果您安装了他们的任何应用，它会不断向用户弹出安装其“工具箱”的窗口，或者如果您使用清理、修复或优化选项，它会在未经同意的情况下安装它。一旦安装，该工具箱将会",
+  "360 Total Security を安全でないサイトに追加しました。彼らのアプリをインストールすると、ユーザーに「ツールボックス」のインストールを促すポップアップが繰り返し表示されたり、クリーン、修復、最適化オプションを使用すると同意なしにインストールされたりします。インストールされると、このツールボックスは",
+  "unsafe sites에 360 Total Security를 추가했습니다. 이들의 앱 중 하나라도 설치하면 사용자에게 \"toolbox\"를 설치하라는 팝업을 계속 띄우거나, clean, repair 또는 optimize 옵션을 사용할 경우 동의 없이 설치합니다. 일단 설치되면, 이 toolbox는",
+  "Agregó 360 Total Security a los sitios inseguros. Si instala cualquiera de sus aplicaciones, seguirá mostrando ventanas emergentes al usuario para instalar su \"toolbox\", o lo instalará sin consentimiento si utiliza las opciones de limpieza, reparación u optimización. Una vez instalado, la caja de herramientas",
+  "Ajouté 360 Total Security aux sites non sécurisés. Si vous installez l'une de leurs applications, elle continuera à afficher des fenêtres contextuelles à l'utilisateur pour installer leur « toolbox », ou l'installera sans consentement si vous utilisez les options de nettoyage, de réparation ou d'optimisation. Une fois installé, la toolbox",
+  "360 Total Security zu unsicheren Websites hinzugefügt. Wenn Sie eine ihrer Apps installieren, werden dem Benutzer ständig Pop-ups zur Installation ihres „Toolbox“ angezeigt, oder sie wird ohne Zustimmung installiert, wenn Sie die Optionen Clean, Repair oder Optimize verwenden. Einmal installiert, wird die Toolbox"
+ ],
+ "such as your browser) and switch them all to 360 options.": [
+  "例如您的浏览器）并将它们全部切换为 360 选项。",
+  "（ブラウザなど）を、すべて 360 のオプションに切り替えます。",
+  "예를 들어 브라우저)와 같이 모두 360 옵션으로 전환합니다.",
+  "como su navegador) y cambiará todos a las opciones de 360.",
+  "comme votre navigateur) et les basculera tous vers les options 360.",
+  "wie Ihren Browser) und wechselt sie alle zu 360-Optionen."
+ ],
+ "in Video Download. Has both 4K + 1080p content, uses only fast hosts, and has a huge library.": [
+  "在视频下载方面。拥有 4K + 1080p 内容，仅使用快速主机，并拥有庞大的库。",
+  "ビデオダウンロードにおいて。4K + 1080p コンテンツを備え、高速ホストのみを使用し、膨大なライブラリを持っています。",
+  "비디오 다운로드에서. 4K + 1080p 콘텐츠를 모두 보유하고 있으며, 빠른 호스트만 사용하고, 방대한 라이브러리를 갖추고 있습니다.",
+  "en la descarga de video. Tiene contenido tanto 4K + 1080p, utiliza solo hosts rápidos y tiene una enorme biblioteca.",
+  "dans le téléchargement vidéo. Propose du contenu 4K + 1080p, utilise uniquement des hôtes rapides et possède une immense bibliothèque.",
+  "beim Video-Download. Verfügt sowohl über 4K- als auch über 1080p-Inhalte, nutzt nur schnelle Hosts und bietet eine riesige Bibliothek."
+ ],
+ "in Anime Streaming. Good sources, nice UI, auto-next, custom player, and multi-language support.": [
+  "在动漫流媒体方面。资源优质，界面美观，支持自动下一集、自定义播放器和多语言支持。",
+  "アニメストリーミングにおいて。優れたソース、素敵な UI、自動次へ、カスタムプレーヤー、多言語サポートを備えています。",
+  "애니메이션 스트리밍에서. 좋은 소스, 멋진 UI, 자동 다음 재생, 커스텀 플레이어 및 다국어 지원을 제공합니다.",
+  "en el streaming de anime. Buenas fuentes, interfaz agradable, reproducción automática de la siguiente, reproductor personalizado y soporte multiidioma.",
+  "dans le streaming d'anime. Bonnes sources, belle interface utilisateur, lecture automatique de la suivante, lecteur personnalisé et prise en charge multilingue.",
+  "beim Anime-Streaming. Gute Quellen, schönes UI, Auto-Next, benutzerdefinierter Player und mehrsprachige Unterstützung."
+ ],
+ "in Telegram Audio Bots. Supports lots of sites, has good quality, and is easy to use.": [
+  "在 Telegram 音频机器人中。支持大量网站，质量好，且易于使用。",
+  "Telegram オーディオボットにおいて。多くのサイトをサポートし、品質が良く、使いやすい。",
+  "Telegram 오디오 봇에서. 많은 사이트를 지원하며, 품질이 좋고 사용하기 쉽습니다.",
+  "en los bots de audio de Telegram. Soporta muchos sitios, tiene buena calidad y es fácil de usar.",
+  "dans les bots audio Telegram. Prend en charge de nombreux sites, offre une bonne qualité et est facile à utiliser.",
+  "in Telegram Audio Bots. Unterstützt viele Seiten, hat eine gute Qualität und ist einfach zu bedienen."
+ ],
+ "in Game Downloading. Big library, fast hosts, pre-installs, and allows requests.": [
+  "在游戏下载中。资源库庞大，主机速度快，支持预安装，并允许请求。",
+  "ゲームダウンロードにおいて。膨大なライブラリ、高速ホスト、プリインストール対応、リクエスト可能。",
+  "게임 다운로드에서. 방대한 라이브러리, 빠른 호스트, 사전 설치 지원 및 요청 가능.",
+  "en la descarga de juegos. Gran biblioteca, hosts rápidos, preinstalaciones y permite solicitudes.",
+  "dans le téléchargement de jeux. Grande bibliothèque, hôtes rapides, préinstallations et permet les requêtes.",
+  "beim Herunterladen von Spielen. Große Bibliothek, schnelle Hosts, Pre-Installs und erlaubt Anfragen."
+ ],
+ "in Manga Sites. Big library, allows uploads, nice UI, and will be adding more languages soon.": [
+  "在漫画网站中。资源库庞大，允许上传，界面精美，并将很快增加更多语言。",
+  "マンガサイトにおいて。膨大なライブラリ、アップロード可能、優れたUI、まもなく多言語対応予定。",
+  "만화 사이트에서. 방대한 라이브러리, 업로드 가능, 멋진 UI, 곧 더 많은 언어 추가 예정.",
+  "en sitios de manga. Gran biblioteca, permite subidas, interfaz de usuario agradable y pronto añadirá más idiomas.",
+  "sur les sites de manga. Grande bibliothèque, permet les téléchargements, belle interface utilisateur et ajoutera bientôt plus de langues.",
+  "auf Manga-Seiten. Große Bibliothek, ermöglicht Uploads, schönes UI und wird bald mehr Sprachen hinzufügen."
+ ],
+ "in Audio Streaming. No sign-up needed, multi-API integrations, Last.fm integration, customizable, and a big library.": [
+  "在音频流媒体中。无需注册，支持多 API 集成，Last.fm 集成，可自定义，且资源库庞大。",
+  "オーディオストリーミングにおいて。登録不要、マルチAPI統合、Last.fm統合、カスタマイズ可能、そして膨大なライブラリ。",
+  "오디오 스트리밍에서. 회원가입 불필요, 멀티 API 통합, Last.fm 통합, 커스터마이징 가능, 방대한 라이브러리.",
+  "en streaming de audio. No requiere registro, integraciones multi-API, integración con Last.fm, personalizable y una gran biblioteca.",
+  "dans le streaming audio. Pas d'inscription requise, intégrations multi-API, intégration Last.fm, personnalisable et une grande bibliothèque.",
+  "beim Audio-Streaming. Keine Anmeldung erforderlich, Multi-API-Integrationen, Last.fm-Integration, anpassbar und eine große Bibliothek."
+ ],
+ "in Streaming. These have nice custom players, lots of features, fast streams, and impressive UIs.": [
+  "在流媒体中。这些拥有精美的自定义播放器，功能丰富，流媒体速度快，且 UI 令人印象深刻。",
+  "ストリーミングにおいて。優れたカスタムプレーヤー、豊富な機能、高速ストリーム、そして印象的なUIを備えています。",
+  "스트리밍에서. 멋진 커스텀 플레이어, 많은 기능, 빠른 스트림, 그리고 인상적인 UI를 제공합니다.",
+  "en streaming. Tienen reproductores personalizados agradables, muchas funciones, transmisiones rápidas e interfaces de usuario impresionantes.",
+  "dans le streaming. Ils disposent de superbes lecteurs personnalisés, de nombreuses fonctionnalités, des flux rapides et des interfaces utilisateur impressionnantes.",
+  "beim Streaming. Diese haben schöne benutzerdefinierte Player, viele Funktionen, schnelle Streams und beeindruckende UIs."
+ ],
+ "in Live Sports. Has fast servers and a solid UI.": [
+  "在体育直播中。拥有快速的服务器和稳健的 UI。",
+  "ライブスポーツにおいて。高速サーバーと安定したUIを備えています。",
+  "라이브 스포츠에서. 빠른 서버와 탄탄한 UI를 갖추고 있습니다.",
+  "en deportes en vivo. Tiene servidores rápidos y una interfaz de usuario sólida.",
+  "dans le sport en direct. Dispose de serveurs rapides et d'une interface utilisateur solide.",
+  "bei Live-Sport. Hat schnelle Server und ein solides UI."
+ ],
+ "in Twitter/X Customization. Adds a lot of extra features, lets you hide sections you don't use, improves UI, and much more.": [
+  "在 Twitter/X 自定义中。增加了许多额外功能，允许隐藏不使用的板块，改进了 UI，以及更多功能。",
+  "Twitter/X のカスタマイズにおいて。多くの追加機能を追加し、使用しないセクションを非表示にでき、UIを改善するなど、さらに多くの機能を提供します。",
+  "Twitter/X 커스터마이징에서. 많은 추가 기능을 제공하며, 사용하지 않는 섹션을 숨길 수 있고, UI를 개선하는 등 훨씬 더 많은 기능을 제공합니다.",
+  "en la personalización de Twitter/X. Añade muchas funciones extra, permite ocultar las secciones que no uses, mejora la interfaz de usuario y mucho más.",
+  "dans la personnalisation de Twitter/X. Ajoute beaucoup de fonctionnalités supplémentaires, vous permet de masquer les sections que vous n'utilisez pas, améliore l'interface utilisateur et bien plus encore.",
+  "bei der Twitter/X-Anpassung. Fügt viele zusätzliche Funktionen hinzu, lässt dich ungenutzte Abschnitte ausblenden, verbessert das UI und vieles mehr."
+ ],
+ "in File Hosts. Good speed, 25GB per file, and lasts 15 days after the last download.": [
+  "在文件托管中。速度快，每个文件 25GB，且在最后一次下载后保留 15 天。",
+  "ファイルホストにおいて。高速、ファイルあたり25GB、最終ダウンロードから15日間保持。",
+  "파일 호스트에서. 속도가 빠르고, 파일당 25GB를 지원하며, 마지막 다운로드 후 15일 동안 유지됩니다.",
+  "en hosts de archivos. Buena velocidad, 25 GB por archivo y dura 15 días después de la última descarga.",
+  "dans les hébergeurs de fichiers. Bonne vitesse, 25 Go par fichier et dure 15 jours après le dernier téléchargement.",
+  "bei File-Hosts. Gute Geschwindigkeit, 25 GB pro Datei und hält 15 Tage nach dem letzten Download."
  ]
 }
