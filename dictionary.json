@@ -132718,5 +132718,261 @@
   "en DDL de cursos. Gran biblioteca con cursos difíciles de encontrar en otros lugares.",
   "dans le DDL de cours. Grande bibliothèque avec des cours difficiles à trouver ailleurs.",
   "in Course DDL. Große Bibliothek mit Kursen, die anderweitig schwer zu finden sind."
+ ],
+ "in Drawing Tools. Feature-rich compared to similar web apps.": [
+  "在绘图工具中。与类似的 Web 应用相比，功能丰富。",
+  "在描画ツール内で。同様のWebアプリと比較して機能が豊富です。",
+  "그리기 도구에 있습니다. 유사한 웹 앱에 비해 기능이 풍부합니다.",
+  "en las Herramientas de dibujo. Rico en funciones en comparación con aplicaciones web similares.",
+  "dans les outils de dessin. Riche en fonctionnalités par rapport aux applications web similaires.",
+  "in den Zeichenwerkzeugen. Funktionsreich im Vergleich zu ähnlichen Web-Apps."
+ ],
+ "and starred ones that stood out the most.": [
+  "以及最突出的星标项。",
+  "そして最も際立っていたスター付きの項目。",
+  "以及最突出的星标项。",
+  "y los destacados que más resaltaban.",
+  "et les éléments étoilés qui se démarquaient le plus.",
+  "und die am meisten herausstechen markierten Einträge."
+ ],
+ "Removed Mutaz as they no longer host cracked software.": [
+  "移除了 Mutaz，因为他们不再托管破解软件。",
+  "Mutazは、クラックされたソフトウェアをホストしなくなったため削除しました。",
+  "Mutaz를 제거했습니다. 더 이상 크랙 소프트웨어를 호스팅하지 않기 때문입니다.",
+  "Se eliminó Mutaz ya que ya no alojan software crackeado.",
+  "Suppression de Mutaz car ils n'hébergent plus de logiciels crackés.",
+  "Mutaz wurde entfernt, da sie keine cracked Software mehr hosten."
+ ],
+ "Removed Fey as the free tier is too limited now.": [
+  "移除了 Fey，因为现在的免费层级限制太多。",
+  "Feyは、無料プランが現在制限されすぎているため削除しました。",
+  "Fey를 제거했습니다. 현재 무료 티어가 너무 제한적이기 때문입니다.",
+  "Se eliminó Fey ya que el nivel gratuito es demasiado limitado ahora.",
+  "Suppression de Fey car l'offre gratuite est devenue trop limitée.",
+  "Fey wurde entfernt, da die kostenlose Version jetzt zu eingeschränkt ist."
+ ],
+ "Unstarred BetterDiscord as it runs poorly for many people due to bad optimization, and there are better options like Vencord.": [
+  "取消了 BetterDiscord 的星标，因为它由于优化不佳导致许多人运行效果差，而且有像 Vencord 这样更好的选择。",
+  "最適化不足により多くのユーザーで動作が不安定なため、BetterDiscordのスターを外しました。Vencordのようなより良い選択肢もあります。",
+  "BetterDiscord의 별표를 해제했습니다. 최적화가 제대로 되지 않아 많은 사람들에게 실행 성능이 떨어지며, Vencord와 같은 더 나은 옵션이 있기 때문입니다.",
+  "Se desmarcó BetterDiscord ya que funciona mal para mucha gente debido a una mala optimización, y hay mejores opciones como Vencord.",
+  "Retrait de l'étoile de BetterDiscord car il fonctionne mal pour beaucoup de gens en raison d'une mauvaise optimisation, et il existe de meilleures options comme Vencord.",
+  "BetterDiscord wurde nicht mehr markiert, da es aufgrund schlechter Optimierung bei vielen schlecht läuft und es bessere Optionen wie Vencord gibt."
+ ],
+ "Unstarred OlaMovies as they now require Google logins.": [
+  "取消了 OlaMovies 的星标，因为他们现在需要 Google 登录。",
+  "Googleログインが必要になったため、OlaMoviesのスターを外しました。",
+  "OlaMovies의 별표를 해제했습니다. 이제 Google 로그인이 필요하기 때문입니다.",
+  "Se desmarcó OlaMovies ya que ahora requieren inicios de sesión de Google.",
+  "Retrait de l'étoile de OlaMovies car ils nécessitent désormais une connexion Google.",
+  "OlaMovies wurde nicht mehr markiert, da sie nun Google-Logins erfordern."
+ ],
+ "Unstarred PDALife as many apps are outdated, their official app isn't maintained, and there are better sites.": [
+  "取消了 PDALife 的星标，因为许多应用都已过时，他们的官方应用也无人维护，而且有更好的网站。",
+  "多くのアプリが古くなっており、公式アプリもメンテナンスされていないため、PDALifeのスターを外しました。他にもっと良いサイトがあります。",
+  "PDALife의 별표를 해제했습니다. 많은 앱이 오래되었고, 공식 앱이 관리되지 않으며, 더 나은 사이트들이 있기 때문입니다.",
+  "Se desmarcó PDALife ya que muchas aplicaciones están desactualizadas, su aplicación oficial no se mantiene y hay mejores sitios.",
+  "Retrait de l'étoile de PDALife car de nombreuses applications sont obsolètes, leur application officielle n'est plus maintenue et il existe de meilleurs sites.",
+  "PDALife wurde nicht mehr markiert, da viele Apps veraltet sind, ihre offizielle App nicht gepflegt wird und es bessere Seiten gibt."
+ ],
+ "Unstarred Not Diamond as it isn't unlimited anymore.": [
+  "取消了 Not Diamond 的星标，因为它不再是无限使用了。",
+  "Not Diamondは、もはや無制限ではなくなったため、スターを外しました。",
+  "Not Diamond의 별표를 해제했습니다. 더 이상 무제한이 아니기 때문입니다.",
+  "Se desmarcó Not Diamond ya que ya no es ilimitado.",
+  "Retrait de l'étoile de Not Diamond car ce n'est plus illimité.",
+  "Not Diamond wurde nicht mehr markiert, da es nicht mehr unbegrenzt ist."
+ ],
+ "Unstarred ElevenLabs as it's capped at 10 mins, limiting its usefulness.": [
+  "未将 ElevenLabs 加入收藏，因为它限制在 10 分钟，限制了其用途。",
+  "ElevenLabsをスターにしませんでした。10分間の制限があり、使い勝手が悪いためです。",
+  "ElevenLabs을 즐겨찾기에 추가하지 않았습니다. 10분 제한이 있어 유용성이 떨어집니다.",
+  "No marqué ElevenLabs con estrella ya que tiene un límite de 10 minutos, lo que limita su utilidad.",
+  "Je n'ai pas mis ElevenLabs en favoris car il est limité à 10 minutes, ce qui restreint son utilité.",
+  "Ich habe ElevenLabs nicht markiert, da es auf 10 Minuten begrenzt ist, was seinen Nutzen einschränkt."
+ ],
+ "November 2026 updates • Nov 1": [
+  "2026年11月更新 • 11月1日",
+  "2026年11月のアップデート • 11月1日",
+  "2026년 11월 업데이트 • 11월 1일",
+  "Actualizaciones de noviembre de 2026 • 1 de nov.",
+  "Mises à jour de novembre 2026 • 1 nov.",
+  "Updates im November 2026 • 1. Nov."
+ ],
+ "Added FMHY": [
+  "已添加到 FMHY",
+  "FMHYを追加しました",
+  "FMHY 추가됨",
+  "Añadido a FMHY",
+  "Ajouté à FMHY",
+  "Zu FMHY hinzugefügt"
+ ],
+ "to sites dropdown. TY to @cufiy for these.": [
+  "至 sites 下拉菜单。感谢 @cufiy 提供这些内容。",
+  "sites ドロップダウンに追加。これらを提供してくれた @cufiy に感謝します。",
+  "sites 드롭다운에 추가됨. 이것들을 제공해 준 @cufiy에게 감사드립니다.",
+  "al menú desplegable de sites. Gracias a @cufiy por estos.",
+  "au menu déroulant des sites. Merci à @cufiy pour ceux-ci.",
+  "im sites-Dropdown-Menü. Danke an @cufiy für diese."
+ ],
+ "to FMHY backups (hoffnung, jvbf & vencat). TY to members who set these up.": [
+  "至 FMHY 备份 (hoffnung, jvbf & vencat)。感谢设置这些内容的成员。",
+  "FMHY バックアップ (hoffnung, jvbf & vencat) に追加。これらをセットアップしてくれたメンバーに感謝します。",
+  "FMHY 백업(hoffnung, jvbf & vencat)에 추가됨. 이를 설정해 준 멤버들에게 감사드립니다.",
+  "a las copias de seguridad de FMHY (hoffnung, jvbf & vencat). Gracias a los miembros que las configuraron.",
+  "aux sauvegardes FMHY (hoffnung, jvbf & vencat). Merci aux membres qui les ont mises en place.",
+  "zu den FMHY-Backups (hoffnung, jvbf & vencat). Danke an die Mitglieder, die diese eingerichtet haben."
+ ],
+ "desktop) based on polls and conversations that took place + added platform icons (ty @vencat), thank you to everyone who voted and gave their thoughts.": [
+  "桌面版) 基于进行的投票和对话 + 添加了平台图标 (感谢 @vencat)，感谢所有投票并提供意见的人。",
+  "デスクトップ版) 実施された投票と会話に基づき作成 + プラットフォームアイコンを追加 (@vencat に感謝)。投票し意見をくれた皆さんに感謝します。",
+  "데스크톱 버전) 진행된 투표와 대화를 바탕으로 제작 + 플랫폼 아이콘 추가 (@vencat에게 감사), 투표하고 의견을 주신 모든 분들께 감사드립니다.",
+  "escritorio) basado en encuestas y conversaciones realizadas + se agregaron iconos de plataforma (gracias @vencat), gracias a todos los que votaron y dieron su opinión.",
+  "bureau) basé sur les sondages et les conversations qui ont eu lieu + ajout d'icônes de plateforme (merci @vencat), merci à tous ceux qui ont voté et donné leur avis.",
+  "Desktop) basierend auf Umfragen und Gesprächen + Plattform-Icons hinzugefügt (danke @vencat), danke an alle, die abgestimmt und ihre Meinung geäußert haben."
+ ],
+ "Split Antivirus / Malware into": [
+  "将杀毒软件 / 恶意软件拆分为",
+  "アンチウイルス / マルウェアを分割",
+  "백신 / 멀웨어 분리",
+  "Dividir Antivirus / Malware en",
+  "Diviser Antivirus / Malware en",
+  "Antivirus / Malware aufgeteilt in"
+ ],
+ "TY to @May for the idea.": [
+  "感谢 @May 提供这个想法。",
+  "@May さん、アイデアをありがとうございます。",
+  "@May 님의 아이디어에 감사드립니다.",
+  "Gracias a @May por la idea.",
+  "Merci à @May pour l'idée.",
+  "Danke an @May für die Idee."
+ ],
+ "to Shopping.": [
+  "前往购物。",
+  "ショッピングへ。",
+  "쇼핑으로.",
+  "a Shopping.",
+  "vers Shopping.",
+  "zu Shopping."
+ ],
+ "to Text Tools. TY to @wispy for the idea.": [
+  "前往文本工具。感谢 @wispy 提供创意。",
+  "テキストツールへ。アイデアをくれた @wispy に感謝。",
+  "텍스트 도구로. 아이디어를 준 @wispy에게 감사.",
+  "a Text Tools. Gracias a @wispy por la idea.",
+  "vers Outils de texte. Merci à @wispy pour l'idée.",
+  "zu Text Tools. Danke an @wispy für die Idee."
+ ],
+ "to Audio. TY to @Dan for doing this.": [
+  "前往音频。感谢 @Dan 的制作。",
+  "オーディオへ。これを作成してくれた @Dan に感謝。",
+  "오디오로. 이것을 해준 @Dan에게 감사.",
+  "a Audio. Gracias a @Dan por hacer esto.",
+  "vers Audio. Merci à @Dan pour avoir fait cela.",
+  "zu Audio. Danke an @Dan für die Umsetzung."
+ ],
+ "to Gaming Tools. TY to @Dan for doing this.": [
+  "前往游戏工具。感谢 @Dan 的制作。",
+  "ゲーミングツールへ。これを作成してくれた @Dan に感謝。",
+  "게임 도구로. 이것을 해준 @Dan에게 감사.",
+  "a Gaming Tools. Gracias a @Dan por hacer esto.",
+  "vers Outils de jeu. Merci à @Dan pour avoir fait cela.",
+  "zu Gaming Tools. Danke an @Dan für die Umsetzung."
+ ],
+ "to Multiplayer Tools.": [
+  "前往多人游戏工具。",
+  "マルチプレイヤーツールへ。",
+  "멀티플레이어 도구로.",
+  "a Multiplayer Tools.",
+  "vers Outils multijoueurs.",
+  "zu Multiplayer Tools."
+ ],
+ "to Browser Games.": [
+  "前往浏览器游戏。",
+  "ブラウザゲームへ。",
+  "브라우저 게임으로.",
+  "a Juegos de navegador.",
+  "vers Jeux de navigateur.",
+  "zu Browser-Spiele."
+ ],
+ "to AI.": [
+  "前往 AI。",
+  "AIへ。",
+  "AI로.",
+  "a AI.",
+  "vers IA.",
+  "zu KI."
+ ],
+ "into 2 separate sections.": [
+  "分为 2 个独立部分。",
+  "2つのセクションに分けます。",
+  "2개의 별도 섹션으로.",
+  "en 2 secciones separadas.",
+  "en 2 sections séparées.",
+  "in 2 separate Abschnitte."
+ ],
+ "in Music Tracking / Databases, one of the largest, best maintained, and well respected music databases.": [
+  "在音乐追踪/数据库领域，是规模最大、维护最好且最受尊敬的音乐数据库之一。",
+  "マンガにおいて、優れたUIとリーダーを備え、マルチソースであり、人気があるようです。",
+  "만화 분야에서, 멋진 UI와 리더를 갖추고 있으며, 멀티 소스를 지원하여 인기가 많은 것으로 보입니다.",
+  "en Manga, una interfaz de usuario y lector excelentes, de múltiples fuentes, parece ser muy apreciado.",
+  "en Manga, une belle interface utilisateur et un bon lecteur, multi-sources, semble être très apprécié.",
+  "im Manga-Bereich, schöne UI & Reader, Multi-Source, scheint sehr beliebt zu sein."
+ ],
+ "in Manga, nice UI & reader, multi-source, seems to be well liked.": [
+  "在漫画领域，界面友好，阅读体验佳，来源广泛，似乎很受欢迎。",
+  "マンガにおいて、優れたUIとリーダーを備え、マルチソースであり、人気があるようです。",
+  "만화 분야에서, 멋진 UI와 리더를 갖추고 있으며, 멀티 소스를 지원하여 인기가 많은 것으로 보입니다.",
+  "en Manga, una interfaz de usuario y lector excelentes, de múltiples fuentes, parece ser muy apreciado.",
+  "en Manga, une belle interface utilisateur et un bon lecteur, multi-sources, semble être très apprécié.",
+  "im Manga-Bereich, schöne UI & Reader, Multi-Source, scheint sehr beliebt zu sein."
+ ],
+ "in Interesting Section, high-quality interactive data visualizations and visual essays.": [
+  "在有趣板块，提供高质量的交互式数据可视化和视觉论文。",
+  "興味深いセクションにおいて、高品質なインタラクティブ・データ・ビジュアライゼーションとビジュアル・エッセイを提供しています。",
+  "흥미로운 섹션에서, 고품질의 인터랙티브 데이터 시각화 및 비주얼 에세이를 제공합니다.",
+  "en la Sección de Interés, visualizaciones de datos interactivas de alta calidad y ensayos visuales.",
+  "dans la section Intéressante, des visualisations de données interactives de haute qualité et des essais visuels.",
+  "im Bereich Interessantes, hochwertige interaktive Datenvisualisierungen und visuelle Essays."
+ ],
+ "in Pastebins, has multi-syntax, markdown support and edit codes.": [
+  "在代码粘贴板领域，支持多种语法、Markdown 以及编辑代码。",
+  "ペーストビンにおいて、マルチ構文、Markdownサポート、コード編集機能を備えています。",
+  "Pastebins에서, 멀티 구문, 마크다운 지원 및 코드 편집 기능을 제공합니다.",
+  "en Pastebins, tiene multi-sintaxis, soporte para markdown y edición de códigos.",
+  "dans les Pastebins, dispose de la multi-syntaxe, du support markdown et de l'édition de codes.",
+  "in Pastebins, verfügt über Multi-Syntax, Markdown-Unterstützung und Code-Bearbeitung."
+ ],
+ "in Painting / Drawing Section, open-source vector graphics editor, considered by many to be a good free alt to Illustrator.": [
+  "在绘画/绘图板块，是一款开源矢量图形编辑器，被许多人视为 Illustrator 的优秀免费替代品。",
+  "ペインティング/ドローイングセクションにおいて、オープンソースのベクターグラフィックスエディタであり、多くの人にIllustratorの優れた無料の代替品と見なされています。",
+  "그림/드로잉 섹션에서, 오픈 소스 벡터 그래픽 편집기로, 많은 이들이 Illustrator의 좋은 무료 대안으로 여깁니다.",
+  "en la Sección de Pintura / Dibujo, un editor de gráficos vectoriales de código abierto, considerado por muchos como una buena alternativa gratuita a Illustrator.",
+  "dans la section Peinture / Dessin, un éditeur de graphiques vectoriels open-source, considéré par beaucoup comme une bonne alternative gratuite à Illustrator.",
+  "im Bereich Malen / Zeichnen, ein Open-Source-Vektor-Grafikeditor, der von vielen als gute kostenlose Alternative zu Illustrator angesehen wird."
+ ],
+ "in Anime Streaming, both are fast, have nice UIs / features, and seem to be well liked.": [
+  "在动漫流媒体领域，两者都很快，拥有良好的界面和功能，且似乎很受欢迎。",
+  "アニメストリーミングにおいて、両方とも高速で、優れたUI/機能を備えており、人気があるようです。",
+  "애니메이션 스트리밍에서, 둘 다 빠르고, 멋진 UI/기능을 갖추고 있으며, 인기가 많은 것으로 보입니다.",
+  "en Streaming de Anime, ambos son rápidos, tienen buenas interfaces/funciones y parecen ser muy apreciados.",
+  "en Streaming d'Anime, les deux sont rapides, ont de belles interfaces/fonctionnalités et semblent être très appréciés.",
+  "im Anime-Streaming, beide sind schnell, haben schöne UIs / Funktionen und scheinen sehr beliebt zu sein."
+ ],
+ "in Streaming, these have custom players, nice UIs, and solid servers.": [
+  "在流媒体领域，这些平台拥有自定义播放器、精美的界面和稳定的服务器。",
+  "ストリーミングにおいて、これらはカスタムプレーヤー、優れたUIを備え、サーバーも安定しています。",
+  "스트리밍에서, 이들은 커스텀 플레이어, 멋진 UI 및 안정적인 서버를 갖추고 있습니다.",
+  "en Streaming, estos tienen reproductores personalizados, interfaces agradables y servidores sólidos.",
+  "en Streaming, ceux-ci ont des lecteurs personnalisés, de belles interfaces et des serveurs solides.",
+  "im Streaming, diese haben benutzerdefinierte Player, schöne UIs und solide Server."
+ ],
+ "in Stock Image Section, huge library, high-quality images, no signup required.": [
+  "在库存图片板块，拥有海量库、高质量图片，且无需注册。",
+  "ストックフォトセクションにおいて、膨大なライブラリ、高品質な画像、登録不要です。",
+  "스톡 이미지 섹션에서, 방대한 라이브러리, 고품질 이미지, 회원가입이 필요 없습니다.",
+  "en la Sección de Imágenes de Stock, enorme biblioteca, imágenes de alta calidad, no requiere registro.",
+  "dans la section Images de Stock, une immense bibliothèque, des images de haute qualité, aucune inscription requise.",
+  "im Stockfoto-Bereich, riesige Bibliothek, hochwertige Bilder, keine Anmeldung erforderlich."
  ]
 }
