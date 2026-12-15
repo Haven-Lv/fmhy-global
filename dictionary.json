@@ -130262,5 +130262,261 @@
   "Se agregaron etiquetas / rótulos a los",
   "Ajout de tags / étiquettes aux",
   "Tags / Labels zu den hinzugefügt"
+ ],
+ "Muse Spark 1.3 / Muse Glimmer 30B / May Require Meta Account / Unlimited": [
+  "Muse Spark 1.3 / Muse Glimmer 30B / 可能需要 Meta 账号 / 无限制",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Metaアカウントが必要な場合があります / 無制限",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Meta 계정이 필요할 수 있음 / 무제한",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Puede requerir una cuenta de Meta / Ilimitado",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Peut nécessiter un compte Meta / Illimité",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Erfordert möglicherweise ein Meta-Konto / Unbegrenzt"
+ ],
+ "10 Daily / Sign-Up": [
+  "每日 10 次 / 注册",
+  "毎日 10 回 / サインアップ",
+  "일일 10회 / 가입",
+  "10 diarios / Registro",
+  "10 par jour / Inscription",
+  "10 täglich / Anmeldung"
+ ],
+ "AI Prompts / Jailbreaking": [
+  "AI 提示词 / 越狱",
+  "AI プロンプト / ジェイルブレイク",
+  "AI 프롬프트 / 탈옥",
+  "Prompts de IA / Jailbreaking",
+  "Prompts IA / Jailbreaking",
+  "KI-Prompts / Jailbreaking"
+ ],
+ "Prompt Directories / Abliteration": [
+  "提示词目录 / Abliteration",
+  "プロンプトディレクトリ / Abliteration",
+  "프롬프트 디렉토리 / Abliteration",
+  "Directorios de prompts / Abliteration",
+  "Répertoires de prompts / Abliteration",
+  "Prompt-Verzeichnisse / Abliteration"
+ ],
+ "Abliteration Prompt Assistant": [
+  "Abliteration 提示词助手",
+  "Abliteration プロンプトアシスタント",
+  "Abliteration 프롬프트 어시스턴트",
+  "Asistente de prompts de Abliteration",
+  "Assistant de prompts Abliteration",
+  "Abliteration Prompt-Assistent"
+ ],
+ "Abliteration Toolkit": [
+  "Abliteration 工具包",
+  "Abliteration ツールキット",
+  "Abliteration 툴킷",
+  "Kit de herramientas de Abliteration",
+  "Kit d'outils Abliteration",
+  "Abliteration Toolkit"
+ ],
+ "Command-line DNS Client": [
+  "命令行 DNS 客户端",
+  "コマンドライン DNS クライアント",
+  "커맨드 라인 DNS 클라이언트",
+  "Cliente DNS de línea de comandos",
+  "Client DNS en ligne de commande",
+  "DNS-Befehlszeilen-Client"
+ ],
+ "4K / Dual Audio / Pop up + Redirect Free": [
+  "4K / 双语音频 / 无弹窗 + 无重定向",
+  "4K / デュアルオーディオ / ポップアップ + リダイレクトなし",
+  "4K / 이중 오디오 / 팝업 + 리디렉션 없음",
+  "4K / Audio dual / Sin ventanas emergentes + Sin redirecciones",
+  "4K / Double audio / Sans fenêtre contextuelle + Sans redirection",
+  "4K / Dualer Audio / Keine Pop-ups + Keine Weiterleitungen"
+ ],
+ "12 Sources / Ad-Toggle": [
+  "12个来源 / 广告开关",
+  "12個ソース / 広告切り替え",
+  "12개 소스 / 광고 토글",
+  "12 Fuentes / Alternar Anuncio",
+  "12 Sources / Bascule de publicité",
+  "12 Quellen / Ad-Toggle"
+ ],
+ "Full Concerts / Festivals / Opera / Regional & Time Restrictions": [
+  "完整音乐会 / 音乐节 / 歌剧 / 地区与时间限制",
+  "フルコンサート / フェスティバル / オペラ / 地域・時間制限",
+  "전체 콘서트 / 페스티벌 / 오페라 / 지역 및 시간 제한",
+  "Conciertos Completos / Festivales / Ópera / Restricciones Regionales y de Tiempo",
+  "Concerts Complets / Festivals / Opéra / Restrictions Régionales et Temporelles",
+  "Vollständige Konzerte / Festivals / Oper / Regionale & Zeitliche Einschränkungen"
+ ],
+ "Contemporary / Uplifting Ambient Radio": [
+  "当代 / 励志氛围电台",
+  "コンテンポラリー / アップリフティング・アンビエント・ラジオ",
+  "컨템포러리 / 업리프팅 앰비언트 라디오",
+  "Contemporáneo / Radio Ambiental Motivadora",
+  "Contemporain / Radio Ambientale Motivante",
+  "Zeitgenössisch / Uplifting Ambient Radio"
+ ],
+ "Multi-Site / FLAC / AAC / MP3": [
+  "多站点 / FLAC / AAC / MP3",
+  "マルチサイト / FLAC / AAC / MP3",
+  "멀티 사이트 / FLAC / AAC / MP3",
+  "Multi-sitio / FLAC / AAC / MP3",
+  "Multi-site / FLAC / AAC / MP3",
+  "Multi-Site / FLAC / AAC / MP3"
+ ],
+ "Deezer / Qobuz / Tidal / Amazon Music / FLAC": [
+  "Deezer / Qobuz / Tidal / Amazon Music / FLAC",
+  "Deezer / Qobuz / Tidal / Amazon Music / FLAC",
+  "Deezer / Qobuz / Tidal / Amazon Music / FLAC",
+  "Deezer / Qobuz / Tidal / Amazon Music / FLAC",
+  "Deezer / Qobuz / Tidal / Amazon Music / FLAC",
+  "Deezer / Qobuz / Tidal / Amazon Music / FLAC"
+ ],
+ "Modular Audio Plugin Host": [
+  "模块化音频插件宿主",
+  "モジュラーオーディオプラグインホスト",
+  "모듈러 오디오 플러그인 호스트",
+  "Host de Plugins de Audio Modular",
+  "Hôte de Plug-in Audio Modulaire",
+  "Modularer Audio-Plugin-Host"
+ ],
+ "Browser Games / Creator": [
+  "浏览器游戏 / 创作者",
+  "ブラウザゲーム / クリエイター",
+  "브라우저 게임 / 크리에이터",
+  "Juegos de Navegador / Creador",
+  "Jeux par Navigateur / Créateur",
+  "Browser-Spiele / Creator"
+ ],
+ "Auto-Claim Free Games": [
+  "自动领取免费游戏",
+  "無料ゲーム自動取得",
+  "무료 게임 자동 클레임",
+  "Reclamación Automática de Juegos Gratuitos",
+  "Réclamation Automatique de Jeux Gratuits",
+  "Auto-Claim kostenloser Spiele"
+ ],
+ "Video / Voice Chat": [
+  "视频 / 语音聊天",
+  "ビデオ / ボイスチャット",
+  "비디오 / 음성 채팅",
+  "Video / Chat de voz",
+  "Vidéo / Chat vocal",
+  "Video / Sprachchat"
+ ],
+ "RSS Tools / Resources": [
+  "RSS 工具 / 资源",
+  "RSS ツール / リソース",
+  "RSS 도구 / 리소스",
+  "Herramientas / Recursos RSS",
+  "Outils / Ressources RSS",
+  "RSS-Tools / Ressourcen"
+ ],
+ "Game Chapter Ratings / Interactive Charts / Community Rankings": [
+  "游戏章节评分 / 交互式图表 / 社区排名",
+  "ゲームチャプター評価 / インタラクティブチャート / コミュニティランキング",
+  "게임 챕터 평점 / 인터랙티브 차트 / 커뮤니티 순위",
+  "Calificaciones de capítulos de juego / Gráficos interactivos / Clasificaciones de la comunidad",
+  "Évaluations de chapitres de jeu / Graphiques interactifs / Classements de la communauté",
+  "Spielkapitel-Bewertungen / Interaktive Diagramme / Community-Rankings"
+ ],
+ "Self-Hosted Remote Play": [
+  "自托管远程游玩",
+  "セルフホスト型リモートプレイ",
+  "셀프 호스팅 리모트 플레이",
+  "Remote Play autoalojado",
+  "Remote Play auto-hébergé",
+  "Selbst gehostetes Remote Play"
+ ],
+ "Interactive Depth of Field & Bokeh Simulators": [
+  "交互式景深与虚化模拟器",
+  "インタラクティブな被写界深度 & ボケシミュレーター",
+  "인터랙티브 피사체 심도 및 보케 시뮬레이터",
+  "Simuladores interactivos de profundidad de campo y bokeh",
+  "Simulateurs interactifs de profondeur de champ et bokeh",
+  "Interaktive Tiefenschärfe- & Bokeh-Simulatoren"
+ ],
+ "Bypassing chatbot safeguards (aka jailbreaking / abliteration) is against the TOS of most AI services, so use them at your own risk.": [
+  "绕过聊天机器人防护措施（即越狱 / 消融）违反了大多数 AI 服务的服务条款，因此请自行承担风险。",
+  "チャットボットのセーフガードを回避すること（いわゆるジェイルブレイク / アブリレーション）は、ほとんどのAIサービスの利用規約に違反するため、自己責任で使用してください。",
+  "챗봇의 안전 장치를 우회하는 것(일명 탈옥 / 에이블레이션)은 대부분의 AI 서비스 이용 약관에 위배되므로, 사용 시 주의하시기 바랍니다.",
+  "Evadir las protecciones de los chatbots (también conocido como jailbreaking / abliteration) va en contra de los TOS de la mayoría de los servicios de IA, así que úsalos bajo tu propio riesgo.",
+  "Contourner les protections des chatbots (également appelé jailbreaking / abliteration) va à l'encontre des TOS de la plupart des services d'IA, utilisez-les donc à vos propres risques.",
+  "Das Umgehen von Chatbot-Schutzmaßnahmen (auch bekannt als Jailbreaking / Abliteration) verstößt gegen die Nutzungsbedingungen der meisten KI-Dienste, verwenden Sie diese daher auf eigene Gefahr."
+ ],
+ "Eapy": [
+  "Eapy",
+  "Eapy",
+  "Eapy",
+  "Eapy",
+  "Eapy",
+  "Eapy"
+ ],
+ "Star Rocketry": [
+  "Star Rocketry",
+  "Star Rocketry",
+  "Star Rocketry",
+  "Star Rocketry",
+  "Star Rocketry",
+  "Star Rocketry"
+ ],
+ "to our site as a": [
+  "到我们的网站作为一个",
+  "を私たちのサイトに一つの",
+  "우리 사이트에 하나의",
+  "a nuestro sitio como un",
+  "à notre site en tant que",
+  "auf unsere Website als ein"
+ ],
+ "that can be turned on or off. Thank you to @Land for doing this.": [
+  "可以开启或关闭。感谢 @Land 的付出。",
+  "オン/オフを切り替えられます。@Land 氏に感謝します。",
+  "켜거나 끌 수 있습니다. @Land 님 감사합니다.",
+  "que se puede activar o desactivar. Gracias a @Land por hacer esto.",
+  "qui peut être activé ou désactivé. Merci à @Land pour cela.",
+  "das ein- oder ausgeschaltet werden kann. Danke an @Land für die Umsetzung."
+ ],
+ "Built an": [
+  "构建了一个",
+  "を構築しました",
+  "을(를) 구축했습니다",
+  "Construí un",
+  "Construit un",
+  "Einen ... gebaut"
+ ],
+ "that should work better in most cases than the built-in VitePress search on our website.": [
+  "在大多数情况下应该比我们网站上内置的 VitePress 搜索效果更好。",
+  "ほとんどの場合、ウェブサイトに組み込まれている VitePress 検索よりもうまく機能するはずです。",
+  "대부분의 경우 우리 웹사이트의 내장 VitePress 검색보다 더 잘 작동할 것입니다.",
+  "que debería funcionar mejor en la mayoría de los casos que la búsqueda integrada de VitePress en nuestro sitio web.",
+  "qui devrait mieux fonctionner dans la plupart des cas que la recherche VitePress intégrée sur notre site web.",
+  "das in den meisten Fällen besser funktionieren sollte als die integrierte VitePress-Suche auf unserer Website."
+ ],
+ "Renamed Multi Hosts to": [
+  "将 Multi Hosts 重命名为",
+  "Multi Hosts を ... にリネームしました",
+  "Multi Hosts를 ...로 이름을 변경했습니다",
+  "Renombrado Multi Hosts a",
+  "Renommé Multi Hosts en",
+  "Multi Hosts in ... umbenannt"
+ ],
+ "Dedicated Hosts to": [
+  "Dedicated Hosts",
+  "Dedicated Hosts",
+  "Dedicated Hosts",
+  "Dedicated Hosts",
+  "Dedicated Hosts",
+  "Dedicated Hosts"
+ ],
+ "and bumped Multi above Single as they're generally better.": [
+  "并将 Multi 置于 Single 之上，因为它们通常更好。",
+  "そして、一般的に優れているため、Multi を Single の上に移動しました。",
+  "그리고 일반적으로 더 나은 Multi를 Single 위로 올렸습니다.",
+  "y subí Multi por encima de Single ya que generalmente son mejores.",
+  "et j'ai placé Multi au-dessus de Single car ils sont généralement meilleurs.",
+  "und Multi über Single geschoben, da sie im Allgemeinen besser sind."
+ ],
+ "Moved all the APK sections out of storage, and back into the main": [
+  "将所有 APK 部分从存储中移出，并移回主",
+  "すべての APK セクションをストレージから移動し、メインの ... に戻しました",
+  "모든 APK 섹션을 스토리지에서 꺼내 메인 ...으로 다시 이동했습니다",
+  "Moví todas las secciones de APK fuera de almacenamiento y de vuelta a la principal",
+  "Déplacé toutes les sections APK hors du stockage et de retour dans la principale",
+  "Alle APK-Abschnitte aus dem Speicher heraus und zurück in den Haupt..."
  ]
 }
