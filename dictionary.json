@@ -131606,5 +131606,389 @@
   "en Búsqueda Inversa de Imágenes. Motor de búsqueda multi-sitio.",
   "dans la Recherche d'Image Inversée. Moteur de recherche multi-sites.",
   "in der Rückwärtssuche von Bildern. Multi-Site-Suchmaschine."
+ ],
+ "in OS Emulators. Session-saving browser operating system.": [
+  "在 OS 模拟器中。保存会话的浏览器操作系统。",
+  "OS エミュレータにて。セッション保存機能付きのブラウザ OS。",
+  "OS 에뮬레이터에서. 세션 저장 기능이 있는 브라우저 운영 체제.",
+  "en emuladores de SO. Sistema operativo de navegador con guardado de sesión.",
+  "dans les émulateurs d'OS. Système d'exploitation de navigateur avec sauvegarde de session.",
+  "in OS-Emulatoren. Browser-Betriebssystem mit Sitzungsspeicherung."
+ ],
+ "in Minecraft Servers. Easy-to-set-up Minecraft servers.": [
+  "在 Minecraft 服务器中。易于设置的 Minecraft 服务器。",
+  "Minecraft サーバーにて。セットアップが簡単な Minecraft サーバー。",
+  "Minecraft 서버에서. 설정이 간편한 Minecraft 서버.",
+  "en servidores de Minecraft. Servidores de Minecraft fáciles de configurar.",
+  "dans les serveurs Minecraft. Serveurs Minecraft faciles à configurer.",
+  "in Minecraft-Servern. Einfach einzurichtende Minecraft-Server."
+ ],
+ "in Minecraft Tools. Comprehensive block info database.": [
+  "在 Minecraft 工具中。全面的方块信息数据库。",
+  "Minecraft ツールにて。包括的なブロック情報データベース。",
+  "Minecraft 도구에서. 포괄적인 블록 정보 데이터베이스.",
+  "en herramientas de Minecraft. Base de datos completa de información de bloques.",
+  "dans les outils Minecraft. Base de données complète d'informations sur les blocs.",
+  "in Minecraft-Tools. Umfassende Block-Informationsdatenbank."
+ ],
+ "in Song Identification. Popular song identification tools.": [
+  "在歌曲识别中。流行的歌曲识别工具。",
+  "楽曲識別にて。人気の楽曲識別ツール。",
+  "곡 식별에서. 인기 있는 곡 식별 도구.",
+  "en identificación de canciones. Herramientas populares de identificación de canciones.",
+  "dans l'identification de chansons. Outils populaires d'identification de chansons.",
+  "in der Song-Identifizierung. Beliebte Tools zur Song-Identifizierung."
+ ],
+ "Removed MrGamingStreams as they've shut down.": [
+  "已移除 MrGamingStreams，因为他们已关闭。",
+  "MrGamingStreams は閉鎖されたため削除しました。",
+  "MrGamingStreams가 폐쇄되어 제거되었습니다.",
+  "Se eliminó MrGamingStreams ya que han cerrado.",
+  "Suppression de MrGamingStreams car ils ont fermé.",
+  "MrGamingStreams wurde entfernt, da sie den Betrieb eingestellt haben."
+ ],
+ "Removed IDM Activation Script as it's been archived.": [
+  "已移除 IDM Activation Script，因为它已被存档。",
+  "IDM Activation Script はアーカイブされたため削除しました。",
+  "IDM Activation Script가 아카이브되어 제거되었습니다.",
+  "Se eliminó IDM Activation Script ya que ha sido archivado.",
+  "Suppression de IDM Activation Script car il a été archivé.",
+  "IDM Activation Script wurde entfernt, da es archiviert wurde."
+ ],
+ "May 2025 updates. • May 1": [
+  "2025 年 5 月更新。• 5 月 1 日",
+  "2025年5月の更新。• 5月1日",
+  "2025년 5월 업데이트. • 5월 1일",
+  "Actualizaciones de mayo de 2025. • 1 de mayo",
+  "Mises à jour de mai 2025. • 1er mai",
+  "Updates im Mai 2025. • 1. Mai"
+ ],
+ "Made a FMHY": [
+  "制作了一个 FMHY",
+  "FMHY を作成しました",
+  "FMHY를 만들었습니다",
+  "Hice un FMHY",
+  "J'ai fait un FMHY",
+  "Ein FMHY erstellt"
+ ],
+ "our": [
+  "我们的",
+  "私たちの",
+  "우리의",
+  "nuestro",
+  "notre",
+  "unser"
+ ],
+ "is working again too.": [
+  "也在恢复工作了。",
+  "も再び動作しています。",
+  "또한 다시 작동합니다.",
+  "también está funcionando de nuevo.",
+  "fonctionne à nouveau aussi.",
+  "funktioniert auch wieder."
+ ],
+ "section in Gaming Tools.": [
+  "Gaming Tools 中的部分。",
+  "Gaming Tools 内のセクション。",
+  "Gaming Tools 섹션.",
+  "sección en Gaming Tools.",
+  "section dans Video Tools.",
+  "Abschnitt in Gaming Tools."
+ ],
+ "sections in Reading.": [
+  "Reading 中的部分。",
+  "Reading 内のセクション。",
+  "Reading 섹션.",
+  "secciones en Reading.",
+  "sections dans Reading.",
+  "Abschnitte in Reading."
+ ],
+ "sections in Video Tools.": [
+  "Video Tools 中的部分。",
+  "Video Tools 内のセクション。",
+  "Video Tools 섹션.",
+  "secciones en Video Tools.",
+  "sections dans Video Tools.",
+  "Abschnitte in Video Tools."
+ ],
+ "Split the Steam / Epic section into subsections:": [
+  "将 Steam / Epic 部分拆分为子部分：",
+  "Steam / Epic セクションをサブセクションに分割：",
+  "Steam / Epic 섹션을 하위 섹션으로 분할：",
+  "Dividir la sección Steam / Epic en subsecciones:",
+  "Diviser la section Steam / Epic en sous-sections :",
+  "Teilen Sie den Steam / Epic Abschnitt in Unterabschnitte auf:"
+ ],
+ "Split the macOS section into subsections:": [
+  "将 macOS 部分拆分为子部分：",
+  "macOS セクションをサブセクションに分割：",
+  "macOS 섹션을 하위 섹션으로 분할：",
+  "Dividir la sección macOS en subsecciones:",
+  "Diviser la section macOS en sous-sections :",
+  "Teilen Sie den macOS Abschnitt in Unterabschnitte auf:"
+ ],
+ "Split PDF Tools into subsections:": [
+  "将 PDF Tools 拆分为子部分：",
+  "PDF Tools をサブセクションに分割：",
+  "PDF Tools를 하위 섹션으로 분할：",
+  "Dividir PDF Tools en subsecciones:",
+  "Diviser PDF Tools en sous-sections :",
+  "Teilen Sie PDF Tools in Unterabschnitte auf:"
+ ],
+ "Split Video Processing into": [
+  "将视频处理拆分为",
+  "ビデオ処理を分割して",
+  "비디오 프로세싱을 분할하여",
+  "Dividir el procesamiento de video en",
+  "Diviser le traitement vidéo en",
+  "Videoverarbeitung in ... aufteilen"
+ ],
+ "Re-organized & added labels to": [
+  "重新整理并添加了标签至",
+  "ラベルを再編成および追加しました",
+  "레이블을 재구성 및 추가했습니다",
+  "Reorganizado y se agregaron etiquetas a",
+  "Réorganisé et ajouté des étiquettes à",
+  "Neu organisiert & Labels zu ... hinzugefügt"
+ ],
+ "Re-organized the": [
+  "重新整理了",
+  "〜を再編成しました",
+  "〜을(를) 재구성했습니다",
+  "Reorganizado el",
+  "Réorganisé le",
+  "Neu organisiert der"
+ ],
+ "Congrats to ComicK for coming out on top.": [
+  "祝贺 ComicK 荣登榜首。",
+  "ComicK の首位獲得おめでとうございます。",
+  "ComicK의 1위 등극을 축하합니다.",
+  "Felicidades a ComicK por quedar en primer lugar.",
+  "Félicitations à ComicK pour sa première place.",
+  "Glückwunsch an ComicK zum ersten Platz."
+ ],
+ "out of storage, re-organized, and added labels.": [
+  "存储空间已耗尽，已重新整理并添加了标签。",
+  "ストレージがいっぱいになったため、再編成し、ラベルを追加しました。",
+  "저장 공간이 부족하여 재구성 및 레이블을 추가했습니다.",
+  "Sin espacio de almacenamiento, reorganizado y se agregaron etiquetas.",
+  "Plus d'espace de stockage, réorganisé et ajouté des étiquettes.",
+  "Speicherplatz voll, neu organisiert und Labels hinzugefügt."
+ ],
+ "All media tracking sections have now been split into Tracking / Databases and Recommendations. This applies to Streaming, Gaming, Reading, and Audio sections.": [
+  "所有媒体追踪板块现已拆分为“追踪 / 数据库”和“推荐”。这适用于流媒体、游戏、阅读和音频板块。",
+  "すべてのメディア追跡セクションは、現在「追跡 / データベース」と「おすすめ」に分割されています。これはストリーミング、ゲーム、読書、オーディオの各セクションに適用されます。",
+  "모든 미디어 트래킹 섹션이 이제 트래킹 / 데이터베이스 및 추천으로 분리되었습니다. 이는 스트리밍, 게임, 독서 및 오디오 섹션에 적용됩니다.",
+  "Todas las secciones de seguimiento de medios se han dividido ahora en Seguimiento / Bases de datos y Recomendaciones. Esto se aplica a las secciones de Streaming, Gaming, Reading y Audio.",
+  "Toutes les sections de suivi des médias ont été divisées en Suivi / Bases de données et Recommandations. Cela s'applique aux sections Streaming, Gaming, Reading et Audio.",
+  "Alle Medien-Tracking-Bereiche wurden nun in Tracking / Datenbanken und Empfehlungen aufgeteilt. Dies gilt für die Bereiche Streaming, Gaming, Reading und Audio."
+ ],
+ "in Anime Streaming. Feature-rich, huge library, fast servers. People seem to really like it, so we've moved it to the #1 spot.": [
+  "在动漫流媒体领域。功能丰富，库容量大，服务器速度快。大家似乎非常喜欢它，所以我们将其移至了第 1 位。",
+  "アニメストリーミング部門にて。機能が豊富で、膨大なライブラリ、高速サーバー。非常に人気があるようなので、第1位に移動しました。",
+  "애니메이션 스트리밍 분야에서. 기능이 풍부하고, 방대한 라이브러리, 빠른 서버. 사람들이 정말 좋아하는 것 같아서 1위로 옮겼습니다.",
+  "en Anime Streaming. Con muchas funciones, una biblioteca enorme y servidores rápidos. Parece que a la gente le gusta mucho, así que lo hemos movido al puesto #1.",
+  "dans le Streaming Anime. Riche en fonctionnalités, énorme bibliothèque, serveurs rapides. Les gens semblent beaucoup l'apprécier, nous l'avons donc déplacé à la 1ère place.",
+  "im Bereich Anime Streaming. Funktionsreich, riesige Bibliothek, schnelle Server. Die Leute scheinen es wirklich zu mögen, daher haben wir es auf Platz 1 gesetzt."
+ ],
+ "in Drives / Directories. Both have fast speeds and lots of content.": [
+  "在驱动器 / 目录中。两者都有极快的速度和丰富的内容。",
+  "ドライブ / ディレクトリにて。どちらも高速でコンテンツが豊富です。",
+  "드라이브 / 디렉토리에서. 둘 다 속도가 빠르고 콘텐츠가 많습니다.",
+  "en Drives / Directories. Ambos tienen velocidades rápidas y mucho contenido.",
+  "dans Drives / Répertoires. Les deux offrent des vitesses rapides et beaucoup de contenu.",
+  "in Laufwerke / Verzeichnissen. Beide bieten hohe Geschwindigkeiten und viele Inhalte."
+ ],
+ "in Comic Sites. New comic site with tracking, ratings, and a nice UI.": [
+  "在漫画网站中。带有追踪、评分和精美 UI 的新漫画网站。",
+  "コミックサイトにて。トラッキング、評価、優れたUIを備えた新しいコミックサイト。",
+  "만화 사이트에서. 트래킹, 평점, 멋진 UI를 갖춘 새로운 만화 사이트입니다.",
+  "en sitios de cómics. Nuevo sitio de cómics con seguimiento, calificaciones y una interfaz de usuario agradable.",
+  "dans les sites de bandes dessinées. Nouveau site de BD avec suivi, évaluations et une belle interface utilisateur.",
+  "in Comic-Seiten. Neue Comic-Seite mit Tracking, Bewertungen und einer schönen Benutzeroberfläche."
+ ],
+ "in P2P File Transfer. Open-source, easy to use, and allows creating rooms.": [
+  "在 P2P 文件传输中。开源、易于使用，并允许创建房间。",
+  "P2Pファイル転送にて。オープンソースで使いやすく、ルーム作成も可能です。",
+  "P2P 파일 전송에서. 오픈 소스이며 사용하기 쉽고 방 생성이 가능합니다.",
+  "en transferencia de archivos P2P. Código abierto, fácil de usar y permite crear salas.",
+  "dans le transfert de fichiers P2P. Open-source, facile à utiliser et permet de créer des salons.",
+  "im P2P-Dateitransfer. Open Source, einfach zu bedienen und ermöglicht das Erstellen von Räumen."
+ ],
+ "in Book Recommendations. Expert-recommended top 5 lists with lots of categories.": [
+  "在图书推荐中。包含大量类别的专家推荐前 5 名列表。",
+  "書籍レコメンドにて。豊富なカテゴリーを備えた、専門家推奨のトップ5リスト。",
+  "도서 추천에서. 다양한 카테고리를 포함한 전문가 추천 Top 5 리스트.",
+  "en recomendaciones de libros. Listas de los 5 mejores recomendadas por expertos con muchas categorías.",
+  "dans les recommandations de livres. Listes des 5 meilleurs recommandées par des experts avec de nombreuses catégories.",
+  "bei Buchempfehlungen. Expertenempfohlene Top-5-Listen mit vielen Kategorien."
+ ],
+ "in Game Recommendations. Game top 1,000 list that people in our server find useful.": [
+  "在游戏推荐中。我们服务器中人们认为很有用的游戏前 1,000 名列表。",
+  "ゲームレコメンドにて。私たちのサーバーのメンバーが役立つと感じているゲームトップ1,000リスト。",
+  "게임 추천에서. 우리 서버 사람들이 유용하다고 생각하는 게임 Top 1,000 리스트.",
+  "en recomendaciones de juegos. Lista de los 1,000 mejores juegos que la gente de nuestro servidor encuentra útil.",
+  "dans les recommandations de jeux. Liste des 1 000 meilleurs jeux que les membres de notre serveur trouvent utiles.",
+  "bei Spieleempfehlungen. Eine Liste der Top 1.000 Spiele, die die Leute in unserem Server nützlich finden."
+ ],
+ "in URL Tools. Lets you create custom QR code art.": [
+  "在 URL 工具中。让你创建自定义二维码艺术。",
+  "URLツールにて。カスタムQRコードアートを作成できます。",
+  "URL 도구에서. 맞춤형 QR 코드 아트를 만들 수 있습니다.",
+  "en herramientas de URL. Te permite crear arte de códigos QR personalizados.",
+  "dans les outils URL. Vous permet de créer des œuvres d'art de codes QR personnalisées.",
+  "in URL-Tools. Ermöglicht es Ihnen, benutzerdefinierte QR-Code-Kunst zu erstellen."
+ ],
+ "in Android Productivity Trackers. Open-source, updated regularly, and has a nice UI.": [
+  "在 Android 生产力追踪器中。开源、定期更新，并具有精美的 UI。",
+  "Android生産性トラッカーにて。オープンソースで定期的に更新されており、UIも優れています。",
+  "Android 생산성 트래커에서. 오픈 소스이며 정기적으로 업데이트되고 멋진 UI를 가지고 있습니다.",
+  "en rastreadores de productividad para Android. Open-source, actualizado regularmente y con una interfaz de usuario agradable.",
+  "dans les trackers de productivité Android. Open-source, mis à jour régulièrement et doté d'une belle interface utilisateur.",
+  "in Android-Produktivitätstrackern. Open Source, regelmäßig aktualisiert und mit einer schönen Benutzeroberfläche."
+ ],
+ "in Background Removers as they seemed to work the best.": [
+  "在背景移除工具中，因为它们看起来效果最好。",
+  "背景削除ツールにて。最も効果が高いようです。",
+  "배경 제거 도구에서. 가장 효과가 좋은 것으로 보입니다.",
+  "en eliminadores de fondo, ya que parecían ser los que mejor funcionaban.",
+  "dans les suppresseurs d'arrière-plan, car ils semblaient être les plus efficaces.",
+  "bei Hintergrundentfernern, da sie am besten zu funktionieren schienen."
+ ],
+ "in Encyclopedias. Combines two dozen encyclopedias into one search engine.": [
+  "在百科全书中。将二十几种百科全书合并为一个搜索引擎。",
+  "百科事典にて。24もの百科事典を1つの検索エンジンに統合しています。",
+  "백과사전에서. 20여 개의 백과사전을 하나의 검색 엔진으로 통합했습니다.",
+  "en enciclopedias. Combina dos docenas de enciclopedias en un solo motor de búsqueda.",
+  "dans les encyclopédies. Combine deux douzaines d'encyclopédies en un seul moteur de recherche.",
+  "in Enzyklopädien. Kombiniert zwei Dutzend Enzyklopädien in einer Suchmaschine."
+ ],
+ "in Audio Ripping. Popular CD ripping tool, recommended in Redacted's interview guide.": [
+  "在音频抓取方面。流行的 CD 抓取工具，在 Redacted 的访谈指南中被推荐。",
+  "オーディオリッピングにおいて。Redactedのインタビューガイドで推奨されている、人気のCDリッピングツール。",
+  "오디오 리핑 분야에서. Redacted의 인터뷰 가이드에서 추천된 인기 CD 리핑 도구.",
+  "En el ripping de audio. Popular herramienta de ripping de CD, recomendada en la guía de entrevistas de Redacted.",
+  "Dans le ripping audio. Outil de ripping de CD populaire, recommandé dans le guide d'entretien de Redacted.",
+  "Beim Audio-Ripping. Beliebtes CD-Ripping-Tool, empfohlen im Interview-Leitfaden von Redacted."
+ ],
+ "Switched to": [
+  "已切换至",
+  "〜に切り替え",
+  "〜로 전환됨",
+  "Cambiado a",
+  "Passé à",
+  "Gewechselt zu"
+ ],
+ "as Google's main chatbot as it works well on mobile, is less laggy, has chat history, and has less censorship than Gemini.": [
+  "作为 Google 的主要聊天机器人，因为它在移动端运行良好，延迟较低，具有聊天历史记录，且审查比 Gemini 少。",
+  "Googleのメインチャットボットとして。モバイルでの動作が良好で、ラグが少なく、チャット履歴があり、Geminiよりも検閲が少ないため。",
+  "Google의 주요 챗봇으로. 모바일에서 잘 작동하고, 지연이 적으며, 채팅 기록이 있고, Gemini보다 검열이 적기 때문입니다.",
+  "como el chatbot principal de Google, ya que funciona bien en móviles, tiene menos retraso, tiene historial de chat y tiene menos censura que Gemini.",
+  "comme le chatbot principal de Google car il fonctionne bien sur mobile, est moins lent, possède un historique de chat et est moins censuré que Gemini.",
+  "als Googles Haupt-Chatbot, da er auf Mobilgeräten gut funktioniert, weniger Verzögerungen aufweist, einen Chatverlauf hat und weniger Zensur als Gemini erfährt."
+ ],
+ "as an index emoji in Free w/ Ads. Not a star, but we feel it's good enough to mention.": [
+  "作为 Free w/ Ads 中的索引表情符号。不是星标，但我们觉得值得一提。",
+  "Free w/ Adsのインデックス絵文字として。星ではありませんが、言及する価値はあると考えています。",
+  "Free w/ Ads의 인덱스 이모지로. 별은 아니지만, 언급할 만한 가치가 있다고 생각합니다.",
+  "como un emoji de índice en Free w/ Ads. No es una estrella, pero creemos que vale la pena mencionarlo.",
+  "comme un emoji d'index dans Free w/ Ads. Ce n'est pas une étoile, mais nous pensons que cela vaut la peine d'être mentionné.",
+  "als Index-Emoji in Free w/ Ads. Kein Stern, aber wir finden, dass es erwähnenswert ist."
+ ],
+ "Removed ReVanced MMT as it's no longer maintained.": [
+  "删除了 ReVanced MMT，因为它不再维护。",
+  "メンテナンスが終了したため、ReVanced MMTを削除しました。",
+  "ReVanced MMT를 삭제했습니다. 더 이상 유지 관리되지 않기 때문입니다.",
+  "Se eliminó ReVanced MMT ya que ya no recibe mantenimiento.",
+  "Suppression de ReVanced MMT car il n'est plus maintenu.",
+  "ReVanced MMT wurde entfernt, da es nicht mehr gepflegt wird."
+ ],
+ "May 2026 updates. • May 1": [
+  "2026年5月更新。• 5月1日",
+  "2026年5月のアップデート。• 5月1日",
+  "2026년 5월 업데이트. • 5월 1일",
+  "Actualizaciones de mayo de 2026. • 1 de mayo",
+  "Mises à jour de mai 2026. • 1er mai",
+  "Updates im Mai 2026. • 1. Mai"
+ ],
+ "to Special Interest.": [
+  "移至 特殊兴趣。",
+  "「特別関心」へ移動。",
+  "특수 관심사로 이동.",
+  "Movido a Interés especial.",
+  "Déplacé vers Intérêts particuliers.",
+  "Zu Sonderinteressen verschoben."
+ ],
+ "to Language Learning, thank you to @leitzentrale for the idea + sites.": [
+  "移至 语言学习，感谢 @leitzentrale 提供的想法 + 网站。",
+  "「言語学習」へ移動。アイデアとサイトを提供してくれた @leitzentrale に感謝します。",
+  "언어 학습으로 이동, 아이디어와 사이트를 제공해 준 @leitzentrale 에 감사드립니다.",
+  "Movido a Aprendizaje de idiomas, gracias a @leitzentrale por la idea + sitios.",
+  "Déplacé vers Apprentissage des langues, merci à @leitzentrale pour l'idée + les sites.",
+  "Zu Sprachenlernen verschoben, danke an @leitzentrale für die Idee + Websites."
+ ],
+ "thank you to @Waflenoob for doing this.": [
+  "感谢 @Waflenoob 的付出。",
+  "@Waflenoob さん、ありがとうございます。",
+  "@Waflenoob 님, 감사합니다.",
+  "gracias a @Waflenoob por hacer esto.",
+  "merci à @Waflenoob pour cela.",
+  "vielen Dank an @Waflenoob für die Unterstützung."
+ ],
+ "Added Platform Icons + Improved Descriptions in": [
+  "添加了平台图标 + 改进了描述，位于",
+  "プラットフォームアイコンを追加 + 説明文を改善しました（",
+  "플랫폼 아이콘 추가 + 설명 개선됨 (",
+  "Se agregaron iconos de plataforma + descripciones mejoradas en",
+  "Ajout d'icônes de plateforme + descriptions améliorées dans",
+  "Plattform-Icons hinzugefügt + Beschreibungen verbessert in"
+ ],
+ "thank you to @RansomQ for doing this.": [
+  "感谢 @RansomQ 的付出。",
+  "@RansomQ さん、ありがとうございます。",
+  "@RansomQ 님, 감사합니다.",
+  "gracias a @RansomQ por hacer esto.",
+  "merci à @RansomQ pour cela.",
+  "vielen Dank an @RansomQ für die Unterstützung."
+ ],
+ "section, thank you to @znarfm for doing this.": [
+  "板块，感谢 @znarfm 的付出。",
+  "セクション、@znarfm さん、ありがとうございます。",
+  "섹션, @znarfm 님, 감사합니다.",
+  "sección, gracias a @znarfm por hacer esto.",
+  "section, merci à @znarfm pour cela.",
+  "Abschnitt, vielen Dank an @znarfm für die Unterstützung."
+ ],
+ "section, thank you to @RansomQ for doing this.": [
+  "板块，感谢 @RansomQ 的付出。",
+  "セクション、@RansomQ さん、ありがとうございます。",
+  "섹션, @RansomQ 님, 감사합니다.",
+  "sección, gracias a @RansomQ por hacer esto.",
+  "section, merci à @RansomQ pour cela.",
+  "Abschnitt, vielen Dank an @RansomQ für die Unterstützung."
+ ],
+ "in Wallpapers, minimalist wallpaper collection that people seem to really like, has options for both desktop + mobile.": [
+  "在 Wallpapers 中，这是一个人们似乎非常喜欢的极简主义壁纸系列，同时支持桌面端 + 移动端。",
+  "Wallpapers 内、人々から非常に人気のあるミニマリスト壁紙コレクションがあり、デスクトップとモバイルの両方のオプションがあります。",
+  "Wallpapers에서, 사람들이 정말 좋아하는 것 같은 미니멀리스트 배경화면 컬렉션이 있으며, 데스크톱 + 모바일 옵션을 모두 제공합니다.",
+  "en Wallpapers, una colección de fondos de pantalla minimalistas que a la gente parece gustarle mucho, tiene opciones tanto para escritorio + móvil.",
+  "dans Wallpapers, une collection de fonds d'écran minimalistes qui semble beaucoup plaire aux gens, propose des options pour bureau + mobile.",
+  "in Wallpapers, eine minimalistische Wallpaper-Sammlung, die den Leuten anscheinend sehr gefällt, bietet Optionen für Desktop + Mobil."
+ ],
+ "in PDF Search, big library, fast downloads, allows users to request books they're missing.": [
+  "在 PDF Search 中，拥有庞大的库、快速的下载，并允许用户请求他们缺失的书籍。",
+  "PDF Search 内、大規模なライブラリ、高速ダウンロード、ユーザーが不足している本をリクエストできる機能があります。",
+  "PDF Search에서, 방대한 라이브러리, 빠른 다운로드, 사용자가 누락된 책을 요청할 수 있는 기능을 제공합니다.",
+  "en PDF Search, gran biblioteca, descargas rápidas, permite a los usuarios solicitar los libros que les faltan.",
+  "dans PDF Search, grande bibliothèque, téléchargements rapides, permet aux utilisateurs de demander les livres qui leur manquent.",
+  "in PDF Search, große Bibliothek, schnelle Downloads, ermöglicht es Benutzern, Bücher anzufordern, die ihnen fehlen."
+ ],
+ "in Anime Streaming, very fast servers, has auto-play / auto-next and clean interface.": [
+  "在 Anime Streaming 中，服务器非常快，具有自动播放 / 自动下一集功能和简洁的界面。",
+  "Anime Streaming 内、非常に高速なサーバー、自動再生 / 自動次へ機能、そしてクリーンなインターフェースを備えています。",
+  "Anime Streaming에서, 매우 빠른 서버, 자동 재생 / 자동 다음 기능 및 깔끔한 인터페이스를 제공합니다.",
+  "en Anime Streaming, servidores muy rápidos, tiene reproducción automática / siguiente automático e interfaz limpia.",
+  "dans Anime Streaming, serveurs très rapides, dispose de la lecture automatique / suivant automatique et d'une interface épurée.",
+  "in Anime Streaming, sehr schnelle Server, verfügt über Auto-Play / Auto-Next und eine saubere Benutzeroberfläche."
  ]
 }
