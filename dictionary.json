@@ -134054,5 +134054,389 @@
   "en reproductores de IPTV, interfaz agradable, rico en funciones, buscador de puntuaciones/partidos, listas de reproducción personalizadas, integración con trakt/simkl y más.",
   "dans les lecteurs IPTV, belle interface, riche en fonctionnalités, recherche de score/match, listes de lecture personnalisées, intégration trakt/simkl et plus encore.",
   "bei IPTV-Playern, schönes UI, funktionsreich, Score-/Match-Finder, benutzerdefinierte Playlists, Trakt/Simkl-Integration und mehr."
+ ],
+ "Removed GOG Games as it's now officially offline. Huge thank you and respect to their team for maintaining such a uniquely high-quality site for so long.": [
+  "移除了 GOG Games，因为它现在已正式停止运营。非常感谢并尊敬他们的团队，长期以来一直维护着这样一个品质如此独特的网站。",
+  "GOG Gamesを削除しました。現在は公式にオフラインとなっているためです。長期間にわたり、これほどまでに独自の高品質なサイトを維持してきた彼らのチームに、多大なる感謝と敬意を表します。",
+  "GOG Games를 제거했습니다. 현재 공식적으로 오프라인 상태이기 때문입니다. 오랫동안 이토록 독보적인 고품질 사이트를 유지해 온 그들의 팀에 깊은 감사와 존경을 표합니다.",
+  "Se eliminó GOG Games ya que ahora está oficialmente fuera de línea. Un enorme agradecimiento y respeto a su equipo por mantener un sitio de una calidad tan única durante tanto tiempo.",
+  "Retrait de GOG Games car il est désormais officiellement hors ligne. Un immense merci et tout notre respect à leur équipe pour avoir maintenu un site d'une qualité aussi unique pendant si longtemps.",
+  "GOG Games wurde entfernt, da es nun offiziell offline ist. Ein riesiges Dankeschön und Respekt an ihr Team, das so lange eine so einzigartig hochwertige Seite aufrechterhalten hat."
+ ],
+ "Removed UnTrap (Distraction-Free YouTube Extension) as they seem to of put many useful features behind a paywall.": [
+  "移除了 UnTrap (Distraction-Free YouTube Extension)，因为他们似乎将许多实用功能设为了付费墙。",
+  "UnTrap (Distraction-Free YouTube Extension) を削除しました。多くの便利な機能がペイウォールの後ろに置かれているようです。",
+  "UnTrap (Distraction-Free YouTube Extension)을 제거했습니다. 유용한 많은 기능들을 유료 결제 장벽 뒤로 옮긴 것으로 보입니다.",
+  "Se eliminó UnTrap (Distraction-Free YouTube Extension) ya que parece que han puesto muchas funciones útiles tras un muro de pago.",
+  "Retrait de UnTrap (Distraction-Free YouTube Extension) car ils semblent avoir placé de nombreuses fonctionnalités utiles derrière un mur de paiement.",
+  "UnTrap (Distraction-Free YouTube Extension) wurde entfernt, da sie anscheinend viele nützliche Funktionen hinter eine Paywall gelegt haben."
+ ],
+ "Removed all file hosts that have malicious ads. Note that some of these are planning to switch to different ads on Nov 1st, and may be reconsidered at that time if they follow through.": [
+  "移除了所有带有恶意广告的文件托管站。请注意，其中一些计划在 11 月 1 日切换到不同的广告，如果他们照做，届时可能会重新考虑。",
+  "悪質な広告があるすべてのファイルホストを削除しました。これらの一部は11月1日に異なる広告に切り替える予定であることに注意してください。もし実行された場合は、その時点で再検討される可能性があります。",
+  "악성 광고가 있는 모든 파일 호스트를 제거했습니다. 이 중 일부는 11월 1일에 다른 광고로 전환할 계획임을 유의하십시오. 만약 계획대로 진행한다면 그때 재검토될 수 있습니다.",
+  "Se eliminaron todos los servidores de alojamiento de archivos que tienen anuncios maliciosos. Ten en cuenta que algunos de estos planean cambiar a anuncios diferentes el 1 de noviembre, y podrían ser reconsiderados en ese momento si lo llevan a cabo.",
+  "Retrait de tous les hébergeurs de fichiers qui présentent des publicités malveillantes. Notez que certains d'entre eux prévoient de passer à des publicités différentes le 1er novembre, et pourraient être reconsidérés à ce moment-là s'ils vont au bout de leur projet.",
+  "Alle Filehosts mit bösartigen Werbeanzeigen wurden entfernt. Beachten Sie, dass einige davon planen, am 1. November auf andere Werbung umzustellen, und zu diesem Zeitpunkt möglicherweise neu bewertet werden, falls sie dies umsetzen."
+ ],
+ "Removed UnionCrax as they're stepping down.": [
+  "由于 UnionCrax 正在退出，已将其移除。",
+  "UnionCraxは退任するため、削除しました。",
+  "UnionCrax가 물러남에 따라 제거되었습니다.",
+  "Se eliminó UnionCrax ya que se retiran.",
+  "Retrait de UnionCrax car ils se retirent.",
+  "UnionCrax wurde entfernt, da sie sich zurückziehen."
+ ],
+ "Various tools to help you query FMHY. • Jan 7": [
+  "帮助您查询 FMHY 的各种工具。 • 1 月 7 日",
+  "FMHYを検索するのに役立つさまざまなツール。 • 1月7日",
+  "FMHY를 검색하는 데 도움이 되는 다양한 도구들. • 1월 7일",
+  "Varias herramientas para ayudarte a consultar FMHY. • 7 de enero",
+  "Divers outils pour vous aider à interroger FMHY. • 7 janv.",
+  "Verschiedene Tools, die Ihnen helfen, FMHY abzufragen. • 7. Jan."
+ ],
+ "Streamlit Search": [
+  "Streamlit 搜索",
+  "Streamlit 検索",
+  "Streamlit 검색",
+  "Búsqueda de Streamlit",
+  "Recherche Streamlit",
+  "Streamlit-Suche"
+ ],
+ "Search engine hosted on Streamlit": [
+  "托管在 Streamlit 上的搜索引擎",
+  "Streamlitでホストされている検索エンジン",
+  "Streamlit에서 호스팅되는 검색 엔진",
+  "Motor de búsqueda alojado en Streamlit",
+  "Moteur de recherche hébergé sur Streamlit",
+  "Auf Streamlit gehostete Suchmaschine"
+ ],
+ "Website Search": [
+  "网站搜索",
+  "ウェブサイト検索",
+  "웹사이트 검색",
+  "Búsqueda en el sitio web",
+  "Recherche sur le site web",
+  "Website-Suche"
+ ],
+ "Built-in search on": [
+  "内置搜索功能于",
+  "内置検索機能は",
+  "내장 검색 기능은",
+  "Búsqueda integrada en",
+  "Recherche intégrée sur",
+  "Integrierte Suche auf"
+ ],
+ "fmhy.net": [
+  "fmhy.net",
+  "fmhy.net",
+  "fmhy.net",
+  "fmhy.net",
+  "fmhy.net",
+  "fmhy.net"
+ ],
+ "and its mirrors.": [
+  "及其镜像站。",
+  "およびそのミラーサイト。",
+  "및 그 미러 사이트.",
+  "y sus espejos.",
+  "et ses miroirs.",
+  "und seinen Mirrors."
+ ],
+ "GitHub Search": [
+  "GitHub 搜索",
+  "GitHub 検索",
+  "GitHub 검색",
+  "Búsqueda de GitHub",
+  "Recherche GitHub",
+  "GitHub-Suche"
+ ],
+ "GitHub page search engine": [
+  "GitHub 页面搜索引擎",
+  "GitHub ページ検索エンジン",
+  "GitHub 페이지 검색 엔진",
+  "Motor de búsqueda de páginas de GitHub",
+  "Moteur de recherche de pages GitHub",
+  "GitHub-Seiten-Suchmaschine"
+ ],
+ "Bookmark Extension": [
+  "书签扩展程序",
+  "ブックマーク拡張機能",
+  "북마크 확장 프로그램",
+  "Extensión de marcadores",
+  "Extension de favoris",
+  "Lesezeichen-Erweiterung"
+ ],
+ "Bookmark HTML": [
+  "书签 HTML",
+  "ブックマーク HTML",
+  "북마크 HTML",
+  "Marcadores HTML",
+  "Favoris HTML",
+  "Lesezeichen HTML"
+ ],
+ "Turn FMHY into browser bookmarks": [
+  "将 FMHY 转换为浏览器书签",
+  "FMHYをブラウザのブックマークに変換",
+  "FMHY를 브라우저 북마크로 변환",
+  "Convierte FMHY en marcadores del navegador",
+  "Convertissez FMHY en favoris de navigateur",
+  "Verwandeln Sie FMHY in Browser-Lesezeichen"
+ ],
+ "FMHY Goggles": [
+  "FMHY Goggles",
+  "FMHY Goggles",
+  "FMHY Goggles",
+  "FMHY Goggles",
+  "FMHY Goggles",
+  "FMHY Goggles"
+ ],
+ "Search FMHY using Brave Goggles": [
+  "使用 Brave Goggles 搜索 FMHY",
+  "Brave Gogglesを使用してFMHYを検索",
+  "Brave Goggles를 사용하여 FMHY 검색",
+  "Buscar FMHY usando Brave Goggles",
+  "Rechercher FMHY via Brave Goggles",
+  "FMHY über Brave Goggles suchen"
+ ],
+ "Python Script": [
+  "Python 脚本",
+  "Python スクリプト",
+  "Python 스크립트",
+  "Script de Python",
+  "Script Python",
+  "Python-Skript"
+ ],
+ "Search the Markdown via a Python script": [
+  "通过 Python 脚本搜索 Markdown",
+  "Python スクリプト経由でMarkdownを検索",
+  "Python 스크립트를 통해 Markdown 검색",
+  "Buscar el Markdown mediante un script de Python",
+  "Rechercher le Markdown via un script Python",
+  "Markdown über ein Python-Skript durchsuchen"
+ ],
+ "Raw Markdown": [
+  "原始 Markdown",
+  "生 Markdown",
+  "Raw Markdown",
+  "Markdown sin formato",
+  "Markdown brut",
+  "Roh-Markdown"
+ ],
+ "Search the Markdown manually (Ctrl+F)": [
+  "手动搜索 Markdown (Ctrl+F)",
+  "Markdownを手動で検索 (Ctrl+F)",
+  "Markdown 수동 검색 (Ctrl+F)",
+  "Buscar el Markdown manualmente (Ctrl+F)",
+  "Rechercher le Markdown manuellement (Ctrl+F)",
+  "Markdown manuell durchsuchen (Strg+F)"
+ ],
+ "Dupe Checker": [
+  "重复检查器",
+  "重複チェッカー",
+  "중복 확인기",
+  "Comprobador de duplicados",
+  "Vérificateur de doublons",
+  "Duplikatsprüfer"
+ ],
+ "Alt": [
+  "备用",
+  "Alt",
+  "대체",
+  "Alt",
+  "Alt",
+  "Alt"
+ ],
+ "FMHY Dupe Check Tool": [
+  "FMHY Dupe Check Tool",
+  "FMHY Dupe Check Tool",
+  "FMHY Dupe Check Tool",
+  "FMHY Dupe Check Tool",
+  "FMHY Dupe Check Tool",
+  "FMHY Dupe Check Tool"
+ ],
+ "Search Page Backups": [
+  "Search Page Backups",
+  "検索ページバックアップ",
+  "검색 페이지 백업",
+  "Copias de seguridad de la página de búsqueda",
+  "Sauvegardes de la page de recherche",
+  "Suchseiten-Backups"
+ ],
+ "September 2023 updates. • Sep 1": [
+  "September 2023 updates. • Sep 1",
+  "2023年9月のアップデート • 9月1日",
+  "2023년 9월 업데이트 • 9월 1일",
+  "Actualizaciones de septiembre de 2023. • 1 de sep",
+  "Mises à jour de septembre 2023. • 1 sept.",
+  "September 2023 Updates. • 1. Sep."
+ ],
+ "Split Linux Tools into subcategories:": [
+  "Split Linux Tools into subcategories:",
+  "Linux Toolsをサブカテゴリに分割:",
+  "Linux Tools를 하위 카테고리로 분할:",
+  "Dividir Linux Tools en subcategorías:",
+  "Diviser Linux Tools en sous-catégories :",
+  "Linux Tools in Unterkategorien aufteilen:"
+ ],
+ "NSFW has been": [
+  "NSFW has been",
+  "NSFWが",
+  "NSFW가",
+  "NSFW ha sido",
+  "NSFW a été",
+  "NSFW wurde"
+ ],
+ "with a bunch of new sites and sections.": [
+  "with a bunch of new sites and sections.",
+  "たくさんの新しいサイトとセクションと共に。",
+  "많은 새로운 사이트와 섹션과 함께.",
+  "con un montón de nuevos sitios y secciones.",
+  "avec un tas de nouveaux sites et sections.",
+  "mit einer Reihe neuer Seiten und Abschnitte."
+ ],
+ "Added Z-Lib's new": [
+  "Added Z-Lib's new",
+  "Z-Libの新しいを追加",
+  "Z-Lib의 새로운 것을 추가함",
+  "Se ha añadido el nuevo Z-Lib",
+  "Ajout du nouveau Z-Lib",
+  "Z-Libs neues hinzugefügt"
+ ],
+ "in Reading Sites.": [
+  "in Reading Sites.",
+  "Reading Sites内に。",
+  "Reading Sites에.",
+  "en Reading Sites.",
+  "dans Reading Sites.",
+  "in Reading Sites."
+ ],
+ "Replaced 9anime with": [
+  "用 9anime 替换了",
+  "用 9anime 替换了",
+  "9anime로 교체했습니다",
+  "Reemplazó 9anime con",
+  "A remplacé 9anime par",
+  "Ersetzte 9anime durch"
+ ],
+ "as they've": [
+  "因为他们已经",
+  "因为他们已经",
+  "그들이 이미",
+  "ya que han",
+  "car ils ont",
+  "da sie bereits"
+ ],
+ "to avoid blocking.": [
+  "为了避免被封锁。",
+  "为了避免被封锁。",
+  "차단을 피하기 위해.",
+  "para evitar el bloqueo.",
+  "pour éviter le blocage.",
+  "um eine Sperrung zu vermeiden."
+ ],
+ "Replaced the link to IDM in Download Managers with an": [
+  "将下载管理器中的 IDM 链接替换为",
+  "将下载管理器中的 IDM 链接替换为",
+  "다운로드 관리자의 IDM 링크를 다음으로 교체했습니다",
+  "Reemplazó el enlace a IDM en los Gestores de Descargas con un",
+  "A remplacé le lien vers IDM dans les Gestionnaires de téléchargement par un",
+  "Ersetzte den Link zu IDM in den Download-Managern durch einen"
+ ],
+ "Replaced /r/VPN with": [
+  "用 /r/VPN 替换了",
+  "用 /r/VPN 替换了",
+  "/r/VPN으로 교체했습니다",
+  "Reemplazó /r/VPN con",
+  "A remplacé /r/VPN par",
+  "Ersetzte /r/VPN durch"
+ ],
+ "in our sidebar, as it allows users to discuss specific providers.": [
+  "在我们的侧边栏中，因为这允许用户讨论特定的供应商。",
+  "在我们的侧边栏中，因为这允许用户讨论特定的供应商。",
+  "사이드바에 추가하여 사용자들이 특정 제공업체에 대해 토론할 수 있도록 했습니다.",
+  "en nuestra barra lateral, ya que permite a los usuarios discutir proveedores específicos.",
+  "dans notre barre latérale, car cela permet aux utilisateurs de discuter de fournisseurs spécifiques.",
+  "in unserer Seitenleiste, da es den Nutzern ermöglicht, über bestimmte Anbieter zu diskutieren."
+ ],
+ "Starred SusFlix and The Movie Archive in": [
+  "在 中收藏了 SusFlix 和 The Movie Archive",
+  "在 中收藏了 SusFlix 和 The Movie Archive",
+  "SusFlix 및 The Movie Archive를 즐겨찾기에 추가했습니다",
+  "Marcó SusFlix y The Movie Archive con estrella en",
+  "A marqué SusFlix et The Movie Archive comme favoris dans",
+  "Markierte SusFlix und The Movie Archive als Favoriten in"
+ ],
+ "Big libraries, 4K quality.": [
+  "海量资源，4K 画质。",
+  "海量资源，4K 画质。",
+  "방대한 라이브러리, 4K 화질.",
+  "Grandes bibliotecas, calidad 4K.",
+  "Grandes bibliothèques, qualité 4K.",
+  "Große Bibliotheken, 4K-Qualität."
+ ],
+ "in Video Downloading. Big drive, fast downloads.": [
+  "在视频下载领域。大容量驱动，下载速度快。",
+  "ビデオダウンロードにおいて。大容量ドライブ、高速ダウンロード。",
+  "비디오 다운로드 분야에서. 대용량 드라이브, 빠른 다운로드.",
+  "en la descarga de vídeos. Gran unidad, descargas rápidas.",
+  "dans le téléchargement de vidéos. Grand disque, téléchargements rapides.",
+  "beim Videodownloading. Große Festplatte, schnelle Downloads."
+ ],
+ "in AI Chatbots. Huge list of free chatbots.": [
+  "在 AI 聊天机器人领域。海量的免费聊天机器人列表。",
+  "AIチャットボットにおいて。膨大な無料チャットボットのリスト。",
+  "AI 챗봇 분야에서. 방대한 무료 챗봇 목록.",
+  "en los chatbots de IA. Una enorme lista de chatbots gratuitos.",
+  "dans les chatbots IA. Une immense liste de chatbots gratuits.",
+  "bei KI-Chatbots. Riesige Liste kostenloser Chatbots."
+ ],
+ "in File Archivers. Open-source, modern design, and preferred over 7-Zip by some.": [
+  "在文件压缩工具领域。开源、设计现代，有些人更倾向于使用它而非 7-Zip。",
+  "ファイルアーカイブにおいて。オープンソース、モダンなデザイン、一部の人には7-Zipより好まれています。",
+  "파일 압축 프로그램 분야에서. 오픈 소스, 현대적인 디자인, 일부 사용자에게는 7-Zip보다 선호됨.",
+  "en archivadores de archivos. Código abierto, diseño moderno y preferido por algunos sobre 7-Zip.",
+  "dans les archiveurs de fichiers. Open-source, design moderne, et préféré à 7-Zip par certains.",
+  "bei Dateiarchiven. Open-Source, modernes Design und von einigen gegenüber 7-Zip bevorzugt."
+ ],
+ "in Torrent Clients. Open-source client with many useful": [
+  "在 Torrent 客户端领域。具有许多实用功能的开源客户端。",
+  "トレントクライアントにおいて。多くの便利な機能を持つオープンソースクライアント。",
+  "토렌트 클라이언트 분야에서. 많은 유용한 기능을 가진 오픈 소스 클라이언트.",
+  "en clientes de torrent. Cliente de código abierto con muchas funciones útiles",
+  "dans les clients torrent. Client open-source avec de nombreuses fonctionnalités utiles",
+  "bei Torrent-Clients. Open-Source-Client mit vielen nützlichen"
+ ],
+ "in Android Audio. Open-source YouTube Music client.": [
+  "在 Android 音频领域。开源的 YouTube Music 客户端。",
+  "Androidオーディオにおいて。オープンソースのYouTube Musicクライアント。",
+  "Android 오디오 분야에서. 오픈 소스 YouTube Music 클라이언트.",
+  "en audio para Android. Cliente de YouTube Music de código abierto.",
+  "dans l'audio Android. Client YouTube Music open-source.",
+  "bei Android-Audio. Open-Source-YouTube-Music-Client."
+ ],
+ "Starred APKPure and UpToDown in": [
+  "在 ... 中将 APKPure 和 UpToDown 设为星标",
+  "... で APKPure と UpToDown をスター付きに設定",
+  "...에서 APKPure 및 UpToDown을 즐겨찾기에 추가",
+  "Marcó APKPure y UpToDown con estrella en",
+  "A mis en favori APKPure et UpToDown dans",
+  "Starred APKPure und UpToDown in"
+ ],
+ "Starred EverythingMoe and Ripped in": [
+  "在 ... 中将 EverythingMoe 和 Ripped 设为星标",
+  "... で EverythingMoe と Ripped をスター付きに設定",
+  "...에서 EverythingMoe 및 Ripped를 즐겨찾기에 추가",
+  "Marcó EverythingMoe y Ripped con estrella en",
+  "A mis en favori EverythingMoe et Ripped dans",
+  "Starred EverythingMoe und Ripped in"
+ ],
+ "Solid piracy indexes.": [
+  "可靠的盗版索引。",
+  "確かな海賊版インデックス。",
+  "신뢰할 수 있는 불법 복제 인덱스.",
+  "Índices de piratería sólidos.",
+  "Des index de piratage solides.",
+  "Solide Piraterie-Indizes."
  ]
 }
