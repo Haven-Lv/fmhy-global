@@ -131222,5 +131222,389 @@
   "en Agregadores de Torrent.",
   "dans les Agrégateurs de Torrent.",
   "bei Torrent-Aggregatoren."
+ ],
+ "in Live TV. Fast streams, nice UI, no ads.": [
+  "在电视直播中。流媒体速度快，界面美观，无广告。",
+  "スポーツストリーミングにて。スポーツのリプレイ torrent。",
+  "YouTube カスタマイズにて。YouTube 拡張機能。",
+  "en TV en vivo. Transmisiones rápidas, interfaz agradable, sin anuncios.",
+  "dans la TV en direct. Flux rapides, belle interface, sans publicité.",
+  "Live TV에서. 高速 스트리밍, 깔끔한 UI, 광고 없음."
+ ],
+ "in Sports Streaming. Sport replay torrents.": [
+  "在体育流媒体中。体育回放种子。",
+  "スポーツストリーミングにて。スポーツのリプレイ torrent。",
+  "스포츠 스트리밍에서. 스포츠 다시보기 토렌트.",
+  "en Streaming Deportivo. Torrents de repeticiones deportivas.",
+  "dans le streaming sportif. Torrents de rediffusions sportives.",
+  "스포츠 스트리밍에서. 스포츠 다시보기 토렌트."
+ ],
+ "in YouTube Customization. YouTube enhancement extension.": [
+  "在 YouTube 定制中。YouTube 增强扩展程序。",
+  "YouTube カスタマイズにて。YouTube 拡張機能。",
+  "YouTube 커스텀 설정에서. YouTube 개선 확장 프로그램.",
+  "en Personalización de YouTube. Extensión de mejora de YouTube.",
+  "dans la personnalisation YouTube. Extension d'amélioration de YouTube.",
+  "YouTube 커스텀 설정에서. YouTube 개선 확장 프로그램."
+ ],
+ "in Tracking / Discovery. Sync media ratings between sites.": [
+  "在追踪/发现中。同步不同网站之间的媒体评分。",
+  "トラッキング / 発見にて。サイト間でメディアの評価を同期。",
+  "트래킹 / 탐색에서. 사이트 간 미디어 평점 동기화.",
+  "en Seguimiento / Descubrimiento. Sincroniza las calificaciones de medios entre sitios.",
+  "dans le Suivi / Découverte. Synchronisez les évaluations de médias entre les sites.",
+  "트래킹 / 탐색에서. 사이트 간 미디어 평점 동기화."
+ ],
+ "Removed Vendetta from Android as the devs have": [
+  "由于开发人员的原因，已从 Android 中移除 Vendetta。",
+  "開発者が...のため、Android から Vendetta を削除しました。",
+  "개발자들이...하여 Android에서 Vendetta를 제거했습니다.",
+  "Se eliminó Vendetta de Android ya que los desarrolladores han",
+  "Suppression de Vendetta sur Android car les développeurs ont",
+  "개발자들이...하여 Android에서 Vendetta를 제거했습니다."
+ ],
+ "Removed TTV LOL as it stopped working.": [
+  "由于 TTV LOL 停止工作，已将其移除。",
+  "TTV LOL が動作しなくなったため削除しました。",
+  "TTV LOL이 작동을 중단하여 제거했습니다.",
+  "Se eliminó TTV LOL ya que dejó de funcionar.",
+  "Suppression de TTV LOL car il ne fonctionnait plus.",
+  "TTV LOL이 작동을 중단하여 제거했습니다."
+ ],
+ "Unstarred bypass.vip and FastForward as they": [
+  "取消了 bypass.vip 和 FastForward 的收藏，因为它们",
+  "bypass.vip と FastForward のスターを外しました。なぜならそれらは",
+  "bypass.vip와 FastForward의 즐겨찾기를 해제했습니다. 왜냐하면 그것들이",
+  "Se quitaron las estrellas a bypass.vip y FastForward ya que",
+  "Retrait des étoiles de bypass.vip et FastForward car ils",
+  "bypass.vip와 FastForward의 즐겨찾기를 해제했습니다. 왜냐하면 그것들이"
+ ],
+ "as they used to.": [
+  "因为它们以前是那样。",
+  "以前はそうだったため。",
+  "예전에는 그랬기 때문에.",
+  "porque solían serlo.",
+  "parce qu'ils l'étaient auparavant.",
+  "예전에는 그랬기 때문에."
+ ],
+ "Unstarred Claude in chatbots as it requires email + phone number and doesn't give as good results as it used to.": [
+  "聊天机器人中的 Claude 未被收藏，因为它需要电子邮件 + 电话号码，且结果不如以前好。",
+  "チャットボットの Claude は、メールと電話番号が必要なこと、および以前ほど良い結果が得られないため、未評価です。",
+  "챗봇의 Claude는 이메일과 전화번호를 요구하며 이전만큼 좋은 결과를 제공하지 않기 때문에 별점을 주지 않았습니다.",
+  "Claude en los chatbots no recibió estrellas ya que requiere correo electrónico + número de teléfono y no ofrece resultados tan buenos como antes.",
+  "Claude dans les chatbots n'a pas été étoilé car il nécessite un e-mail + un numéro de téléphone et ne donne pas de meilleurs résultats qu'auparavant.",
+  "Claude in den Chatbots wurde nicht bewertet, da es eine E-Mail + Telefonnummer erfordert und nicht mehr so gute Ergebnisse liefert wie früher."
+ ],
+ "Unstarred Harmonoid as it's no longer being updated and has 100+ issues on GitHub.": [
+  "Harmonoid 未被收藏，因为它不再更新，且在 GitHub 上有 100 多个问题。",
+  "Harmonoid は、更新が停止しており、GitHub に 100 件以上の問題があるため、未評価です。",
+  "Harmonoid는 더 이상 업데이트되지 않고 GitHub에 100개 이상의 이슈가 있어 별점을 주지 않았습니다.",
+  "Harmonoid no recibió estrellas ya que ya no se actualiza y tiene más de 100 problemas en GitHub.",
+  "Harmonoid n'a pas été étoilé car il n'est plus mis à jour et présente plus de 100 problèmes sur GitHub.",
+  "Harmonoid wurde nicht bewertet, da es nicht mehr aktualisiert wird und über 100 Probleme auf GitHub hat."
+ ],
+ "May 2023 updates. • May 1": [
+  "2023 年 5 月更新。• 5 月 1 日",
+  "2023年5月のアップデート。• 5月1日",
+  "2023년 5월 업데이트. • 5월 1일",
+  "Actualizaciones de mayo de 2023. • 1 de mayo",
+  "Mises à jour de mai 2023. • 1er mai",
+  "Updates vom Mai 2023. • 1. Mai"
+ ],
+ "where we've organized and provided explanations for every piracy-related term we could think of.": [
+  "在这里，我们整理并解释了我们能想到的每一个与盗版相关的术语。",
+  "ここでは、考えられるあらゆる海賊版関連の用語を整理し、解説を提供しています。",
+  "여기에서 우리는 생각할 수 있는 모든 불법 복제 관련 용어를 정리하고 설명을 제공했습니다.",
+  "donde hemos organizado y proporcionado explicaciones para cada término relacionado con la piratería que se nos ocurrió.",
+  "où nous avons organisé et fourni des explications pour chaque terme lié au piratage que nous avons pu imaginer.",
+  "wo wir jeden uns vorstellbaren Begriff im Zusammenhang mit Piraterie organisiert und erklärt haben."
+ ],
+ "Added Optimization, Tweaking, Virtual Machines, and Terminal / CLI subsections to": [
+  "向 ... 添加了 Optimization, Tweaking, Virtual Machines, 和 Terminal / CLI 子章节",
+  "「Optimization, Tweaking, Virtual Machines, および Terminal / CLI」のサブセクションを追加しました",
+  "...에 Optimization, Tweaking, Virtual Machines, 및 Terminal / CLI 하위 섹션을 추가했습니다",
+  "Se agregaron las subsecciones Optimization, Tweaking, Virtual Machines y Terminal / CLI a",
+  "Ajout des sous-sections Optimization, Tweaking, Virtual Machines et Terminal / CLI à",
+  "Die Unterabschnitte Optimization, Tweaking, Virtual Machines und Terminal / CLI wurden zu hinzugefügt"
+ ],
+ "Added Chat / Forums, Image / Video, Interactive, Interesting, and Random subsections to": [
+  "向 ... 添加了 Chat / Forums, Image / Video, Interactive, Interesting, 和 Random 子章节",
+  "「Chat / Forums, Image / Video, Interactive, Interesting, および Random」のサブセクションを追加しました",
+  "...에 Chat / Forums, Image / Video, Interactive, Interesting, 및 Random 하위 섹션을 추가했습니다",
+  "Se agregaron las subsecciones Chat / Forums, Image / Video, Interactive, Interesting y Random a",
+  "Ajout des sous-sections Chat / Forums, Image / Video, Interactive, Interesting et Random à",
+  "Die Unterabschnitte Chat / Forums, Image / Video, Interactive, Interesting und Random wurden zu hinzugefügt"
+ ],
+ "out of the Software sites.": [
+  "从软件网站中。",
+  "ソフトウェアサイトから。",
+  "소프트웨어 사이트에서.",
+  "de los sitios de Software.",
+  "des sites de logiciels.",
+  "aus den Software-Seiten."
+ ],
+ "in Gaming Sites. Torrminatorr is back!": [
+  "在游戏网站中。Torrminatorr 回来了！",
+  "ゲームサイトにて。Torrminatorr が帰ってきた！",
+  "게임 사이트에서. Torrminatorr가 돌아왔습니다!",
+  "en los sitios de Gaming. ¡Torrminatorr ha vuelto!",
+  "dans les sites de Gaming. Torrminatorr est de retour !",
+  "in Gaming-Seiten. Torrminatorr ist zurück!"
+ ],
+ "in Gaming Sites. GOG is back on the Clearnet!": [
+  "在游戏网站中。GOG 回归明网！",
+  "ゲームサイトにて。GOGがクリーンネットに復帰！",
+  "게임 사이트에서. GOG가 클리어넷으로 돌아왔습니다!",
+  "en sitios de juegos. ¡GOG ha vuelto a la Clearnet!",
+  "sur les sites de jeux. GOG est de retour sur le Clearnet !",
+  "in Gaming Sites. GOG ist zurück im Clearnet!"
+ ],
+ "in Software Sites. FileCR has removed their anti-adblock.": [
+  "在软件网站中。FileCR 已移除其反广告拦截功能。",
+  "ソフトウェアサイトにて。FileCRが広告ブロック回避機能を削除しました。",
+  "소프트웨어 사이트에서. FileCR이 광고 차단 방지 기능을 제거했습니다.",
+  "en sitios de software. FileCR ha eliminado su anti-adblock.",
+  "sur les sites de logiciels. FileCR a supprimé son anti-adblock.",
+  "in Software Sites. FileCR hat seinen Anti-Adblock entfernt."
+ ],
+ "in Anime Downloading. Anime site with single-click DDLs.": [
+  "在动漫下载中。提供一键直接下载链接的动漫网站。",
+  "アニメダウンロードにて。ワンクリックDDLが可能なアニメサイト。",
+  "애니메이션 다운로드에서. 원클릭 DDL을 제공하는 애니메이션 사이트.",
+  "en descargas de anime. Sitio de anime con DDL de un solo clic.",
+  "en téléchargement d'anime. Site d'anime avec des DDL en un clic.",
+  "in Anime Downloading. Anime-Seite mit One-Click-DDLs."
+ ],
+ "in Manga Sites. Multi-site manga scraper.": [
+  "在漫画网站中。多站点漫画抓取工具。",
+  "マンガサイトにて。マルチサイトマンガスクレイパー。",
+  "만화 사이트에서. 멀티 사이트 만화 스크레이퍼.",
+  "en sitios de manga. Scraper de manga multi-sitio.",
+  "sur les sites de manga. Scraper de manga multi-sites.",
+  "in Manga Sites. Multi-Site-Manga-Scraper."
+ ],
+ "in Browser Extensions.": [
+  "在浏览器扩展中。",
+  "ブラウザ拡張機能にて。",
+  "브라우저 확장 프로그램에서.",
+  "en extensiones de navegador.",
+  "sur les extensions de navigateur.",
+  "in Browser Extensions."
+ ],
+ "Re-added + starred": [
+  "重新添加 + 已加星标",
+  "再追加 + スター付き",
+  "재추가 + 즐겨찾기됨",
+  "Reañadido + marcado con estrella",
+  "Réajouté + mis en favoris",
+  "Wieder hinzugefügt + markiert"
+ ],
+ "in Cartoon Streaming. This went paid for a bit but seems to be free again.": [
+  "在卡通流媒体中。这曾一度收费，但现在似乎又免费了。",
+  "カートゥーンストリーミングにて。一時有料になりましたが、再び無料になったようです。",
+  "애니메이션 스트리밍에서. 잠시 유료였으나 다시 무료가 된 것 같습니다.",
+  "en streaming de dibujos animados. Esto fue de pago por un tiempo, pero parece ser gratuito de nuevo.",
+  "en streaming de dessins animés. C'est devenu payant pendant un temps, mais cela semble être de nouveau gratuit.",
+  "in Cartoon Streaming. Dies war eine Zeit lang kostenpflichtig, scheint aber wieder kostenlos zu sein."
+ ],
+ "in Android Streaming. Some extensions are still getting updates.": [
+  "在 Android 流媒体中。部分扩展仍在更新中。",
+  "Androidストリーミングにて。一部の拡張機能はまだ更新中です。",
+  "안드로이드 스트리밍에서. 일부 확장 프로그램은 여전히 업데이트 중입니다.",
+  "en streaming de Android. Algunas extensiones aún se están actualizando.",
+  "en streaming Android. Certaines extensions sont encore en cours de mise à jour.",
+  "in Android Streaming. Einige Erweiterungen werden noch aktualisiert."
+ ],
+ "Unstarred WebOasis in Indexes. Doesn't seem to be getting updated anymore. RIP Webby.": [
+  "Indexes 中的 WebOasis 未被收藏。似乎不再更新了。Webby 安息吧。",
+  "Indexes の WebOasis が未スター付き。更新されていないようです。RIP Webby。",
+  "Indexes의 WebOasis가 즐겨찾기에서 해제되었습니다. 더 이상 업데이트되지 않는 것 같습니다. Webby의 명복을 빕니다.",
+  "WebOasis en Indexes no está marcado como favorito. Parece que ya no se actualiza. QEP Webby.",
+  "WebOasis dans Indexes n'est pas mis en favori. Il ne semble plus être mis à jour. RIP Webby.",
+  "WebOasis in Indexes nicht markiert. Scheint nicht mehr aktualisiert zu werden. RIP Webby."
+ ],
+ "Unstarred UniqueStream, HDMovieBox, and Pirate-Media in Streaming for being slow or dead.": [
+  "Streaming 中的 UniqueStream, HDMovieBox 和 Pirate-Media 因速度慢或失效未被收藏。",
+  "Streaming の UniqueStream, HDMovieBox, および Pirate-Media が、速度が遅い、または停止しているため未スター付き。",
+  "Streaming의 UniqueStream, HDMovieBox 및 Pirate-Media가 느리거나 작동하지 않아 즐겨찾기에서 해제되었습니다.",
+  "UniqueStream, HDMovieBox y Pirate-Media en Streaming no están marcados como favoritos por ser lentos o estar inactivos.",
+  "UniqueStream, HDMovieBox et Pirate-Media dans Streaming ne sont pas mis en favoris car ils sont lents ou inactifs.",
+  "UniqueStream, HDMovieBox und Pirate-Media in Streaming wurden nicht markiert, da sie langsam sind oder nicht mehr funktionieren."
+ ],
+ "Unstarred Soft98 in Software as most downloads are dead.": [
+  "Software 中的 Soft98 未被收藏，因为大多数下载链接已失效。",
+  "Software の Soft98 が未スター付き。ほとんどのダウンロードが機能していません。",
+  "Software의 Soft98이 대부분의 다운로드가 작동하지 않아 즐겨찾기에서 해제되었습니다.",
+  "Soft98 en Software no está marcado como favorito ya que la mayoría de las descargas no funcionan.",
+  "Soft98 dans Software n'est pas mis en favori car la plupart des téléchargements ne fonctionnent plus.",
+  "Soft98 in Software nicht markiert, da die meisten Downloads nicht mehr funktionieren."
+ ],
+ "Removed Midjourney in Image Gen as it's": [
+  "从 Image Gen 中移除了 Midjourney，因为它",
+  "Image Gen から Midjourney を削除しました。なぜなら、それは",
+  "Image Gen에서 Midjourney를 제거했습니다. 왜냐하면 그것은",
+  "Se eliminó Midjourney en Image Gen porque es",
+  "Retrait de Midjourney dans Image Gen car il est",
+  "Midjourney wurde aus Image Gen entfernt, da es"
+ ],
+ "May 2024 updates • May 1": [
+  "2024年5月更新 • 5月1日",
+  "2024年5月更新 • 5月1日",
+  "2024년 5월 업데이트 • 5월 1일",
+  "Actualizaciones de mayo de 2024 • 1 de mayo",
+  "Mises à jour de mai 2024 • 1 mai",
+  "Updates Mai 2024 • 1. Mai"
+ ],
+ "sections to Browser Games.": [
+  "移至浏览器游戏板块。",
+  "ブラウザゲームセクションへ移動。",
+  "브라우저 게임 섹션으로 이동.",
+  "Movido a las secciones de Browser Games.",
+  "Déplacé vers les sections Browser Games.",
+  "Verschoben in die Bereiche Browser Games."
+ ],
+ "sections to Education.": [
+  "移至教育板块。",
+  "教育セクションへ移動。",
+  "교육 섹션으로 이동.",
+  "Movido a las secciones de Education.",
+  "Déplacé vers les sections Education.",
+  "Verschoben in die Bereiche Education."
+ ],
+ "sections to Linux.": [
+  "移至 Linux 板块。",
+  "Linuxセクションへ移動。",
+  "Linux 섹션으로 이동.",
+  "Movido a las secciones de Linux.",
+  "Déplacé vers les sections Linux.",
+  "Verschoben in die Bereiche Linux."
+ ],
+ "Renamed Audio Download to": [
+  "将 Audio Download 重命名为",
+  "Audio Download を「\" にリネームしました",
+  "Audio Download을(를) \"로 이름 변경했습니다",
+  "Renombró Audio Download a",
+  "A renommé Audio Download en",
+  "Audio Download in \" umbenannt"
+ ],
+ "cleaned up the section, and separated sites and tools into their own subsections.": [
+  "清理了该部分，并将网站和工具分到了各自的子部分中。",
+  "セクションを整理し、サイトとツールをそれぞれのサブセクションに分けました。",
+  "섹션을 정리하고 사이트와 도구를 각각의 하위 섹션으로 분리했습니다.",
+  "limpió la sección y separó los sitios y las herramientas en sus propias subsecciones.",
+  "a nettoyé la section et a séparé les sites et les outils dans leurs propres sous-sections.",
+  "den Abschnitt aufgeräumt und Websites und Tools in eigene Unterabschnitte aufgeteilt."
+ ],
+ "Cleaned up the": [
+  "清理了",
+  "\" を整理しました",
+  "\"을(를) 정리했습니다",
+  "Limpió el/la",
+  "Nettoyé le/la",
+  "Bereinigt"
+ ],
+ "out of storage into main sections.": [
+  "从存储中移出到主部分中。",
+  "ストレージからメインセクションに移動しました。",
+  "저장소에서 메인 섹션으로 이동했습니다.",
+  "sacado de almacenamiento a las secciones principales.",
+  "sorti du stockage pour les mettre dans les sections principales.",
+  "aus dem Speicher in die Hauptabschnitte verschoben."
+ ],
+ "out of Gaming onto its own page.": [
+  "从 Gaming 中移出到它自己的页面。",
+  "Gaming から独自のページに移動しました。",
+  "Gaming에서 별도의 페이지로 이동했습니다.",
+  "sacado de Gaming a su propia página.",
+  "sorti de Gaming pour l'amener sur sa propre page.",
+  "aus Gaming auf eine eigene Seite verschoben."
+ ],
+ "into their own sections.": [
+  "到它们各自的部分中。",
+  "それぞれのセクションに分けました。",
+  "각자의 섹션으로 분리했습니다.",
+  "a sus propias secciones.",
+  "dans leurs propres sections.",
+  "in eigene Abschnitte aufgeteilt."
+ ],
+ "Starred the": [
+  "将 \" 设为星标",
+  "\" をスター付きにしました",
+  "\"을(를) 즐겨찾기에 추가했습니다",
+  "Marcó \" con una estrella",
+  "A marqué \" d'une étoile",
+  "\" mit einem Stern markiert"
+ ],
+ "in System Debloating. Collaborative project by our Discord members; let us know what you think or if you have any suggestions for it.": [
+  "在 System Debloating 中。由我们的 Discord 成员共同完成的项目；请告诉我们您的想法或任何建议。",
+  "System Debloating 内。Discord 成员共同参与的项目；请告诉我们您的想法或建议。",
+  "System Debloating 내. Discord 멤버들이 협업한 프로젝트입니다. 의견이나 제안이 있다면 알려주세요.",
+  "en System Debloating. Proyecto colaborativo de nuestros miembros de Discord; cuéntanos qué piensas o si tienes alguna sugerencia.",
+  "dans System Debloating. Projet collaboratif de nos membres Discord ; faites-nous part de vos avis ou de vos suggestions.",
+  "in System Debloating. Ein gemeinschaftliches Projekt unserer Discord-Mitglieder; lassen Sie uns wissen, was Sie denken oder ob Sie Vorschläge haben."
+ ],
+ "in Streaming. Multi-server streaming with fast hosts and a nice UI.": [
+  "在流媒体领域。具有快速主机和精美 UI 的多服务器流媒体。",
+  "ストリーミング分野。高速ホストと優れたUIを備えたマルチサーバーストリーミング。",
+  "스트리밍 분야. 빠른 호스트와 멋진 UI를 갖춘 멀티 서버 스트리밍.",
+  "en Streaming. Streaming multiserver con hosts rápidos y una interfaz de usuario agradable.",
+  "dans le Streaming. Streaming multi-serveur avec des hôtes rapides et une belle interface utilisateur.",
+  "im Streaming. Multi-Server-Streaming mit schnellen Hosts und einer schönen Benutzeroberfläche."
+ ],
+ "in Software as they've started uploading software recently.": [
+  "在软件领域，因为他们最近开始上传软件了。",
+  "ソフトウェア分野。最近ソフトウェアのアップロードを開始したため。",
+  "소프트웨어 분야. 최근 소프트웨어를 업로드하기 시작했기 때문입니다.",
+  "en Software, ya que han empezado a subir software recientemente.",
+  "dans le Logiciel, car ils ont commencé à télécharger des logiciels récemment.",
+  "in Software, da sie vor Kurzem damit begonnen haben, Software hochzuladen."
+ ],
+ "in Streaming Tools. Fragmentation streaming which speeds up browser video buffering.": [
+  "在流媒体工具领域。分片流媒体技术可加快浏览器视频缓冲速度。",
+  "ストリーミングツール分野。ブラウザのビデオバッファリングを高速化するフラグメンテーションストリーミング。",
+  "스트리밍 도구 분야. 브라우저 비디오 버퍼링 속도를 높여주는 프래그멘테이션 스트리밍.",
+  "en Herramientas de Streaming. Streaming de fragmentación que acelera el almacenamiento en búfer de video en el navegador.",
+  "dans les Outils de Streaming. Streaming par fragmentation qui accélère la mise en mémoire tampon des vidéos dans le navigateur.",
+  "in Streaming-Tools. Fragmentierungs-Streaming, das das Buffering von Browser-Videos beschleunigt."
+ ],
+ "in Chat Tools. Old-school voice chat client used and loved by many.": [
+  "在聊天工具领域。许多人使用并喜爱的老派语音聊天客户端。",
+  "チャットツール分野。多くの人に愛用されているオールドスクールなボイスチャットクライアント。",
+  "채팅 도구 분야. 많은 이들이 사용하고 사랑하는 올드스쿨 음성 채팅 클라이언트.",
+  "en Herramientas de Chat. Cliente de chat de voz de la vieja escuela usado y amado por muchos.",
+  "dans les Outils de Chat. Client de chat vocal à l'ancienne, utilisé et apprécié par beaucoup.",
+  "in Chat-Tools. Ein Old-School-Voice-Chat-Client, der von vielen genutzt und geliebt wird."
+ ],
+ "in Torrent Clients. Simple client still popular in some circles.": [
+  "在 Torrent 客户端领域。在某些圈子中仍然流行的简单客户端。",
+  "Torrentクライアント分野。一部のコミュニティで依然として人気のあるシンプルなクライアント。",
+  "Torrent 클라이언트 분야. 일부 커뮤니티에서 여전히 인기 있는 심플한 클라이언트.",
+  "en Clientes Torrent. Cliente sencillo que sigue siendo popular en algunos círculos.",
+  "dans les Clients Torrent. Client simple qui reste populaire dans certains cercles.",
+  "in Torrent-Clients. Ein einfacher Client, der in einigen Kreisen immer noch beliebt ist."
+ ],
+ "in Gaming Optimization. Feature-rich game optimization tool.": [
+  "在游戏优化领域。功能丰富的游戏优化工具。",
+  "ゲーミング最適化分野。機能豊富なゲーム最適化ツール。",
+  "게임 최적화 분야. 기능이 풍부한 게임 최적화 도구.",
+  "en Optimización de Juegos. Herramienta de optimización de juegos rica en funciones.",
+  "dans l'Optimisation de Jeux. Outil d'optimisation de jeux riche en fonctionnalités.",
+  "in Gaming-Optimierung. Funktionsreiches Spieloptimierungstool."
+ ],
+ "in Image Viewers. Minimal and efficient open-source image viewer.": [
+  "在图片查看器领域。极简且高效的开源图片查看器。",
+  "画像ビューア分野。ミニマルで効率的なオープンソースの画像ビューア。",
+  "이미지 뷰어 분야. 미니멀하고 효율적인 오픈 소스 이미지 뷰어.",
+  "en Visores de Imágenes. Visor de imágenes de código abierto, minimalista y eficiente.",
+  "dans les Visionneuses d'Images. Visionneuse d'images open-source, minimaliste et efficace.",
+  "in Bildbetrachtern. Minimalistischer und effizienter Open-Source-Bildbetrachter."
+ ],
+ "in Reverse Image Search. Multi-site search engine.": [
+  "在反向图像搜索领域。多站点搜索引擎。",
+  "画像逆検索分野。マルチサイト検索エンジン。",
+  "역 이미지 검색 분야. 멀티 사이트 검색 엔진.",
+  "en Búsqueda Inversa de Imágenes. Motor de búsqueda multi-sitio.",
+  "dans la Recherche d'Image Inversée. Moteur de recherche multi-sites.",
+  "in der Rückwärtssuche von Bildern. Multi-Site-Suchmaschine."
  ]
 }
