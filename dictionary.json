@@ -132974,5 +132974,389 @@
   "en la Sección de Imágenes de Stock, enorme biblioteca, imágenes de alta calidad, no requiere registro.",
   "dans la section Images de Stock, une immense bibliothèque, des images de haute qualité, aucune inscription requise.",
   "im Stockfoto-Bereich, riesige Bibliothek, hochwertige Bilder, keine Anmeldung erforderlich."
+ ],
+ "in Course Streaming, big collection of high quality lectures, covers many topics.": [
+  "在课程流媒体中，拥有大量高质量讲座，涵盖许多主题。",
+  "コースストリーミングにおいて、高品質な講義の膨大なコレクションがあり、多くのトピックをカバーしています。",
+  "코스 스트리밍에서 고품질 강의의 방대한 컬렉션을 제공하며, 많은 주제를 다룹니다.",
+  "En Course Streaming, una gran colección de conferencias de alta calidad, cubre muchos temas.",
+  "Dans Course Streaming, une grande collection de cours de haute qualité, couvre de nombreux sujets.",
+  "In Course Streaming, eine große Sammlung hochwertiger Vorlesungen, deckt viele Themen ab."
+ ],
+ "in Offline Image Galleries, popular, works well, backed by FUTO.": [
+  "在离线图库中，很受欢迎，运行良好，由 FUTO 支持。",
+  "オフライン画像ギャラリーにおいて、人気があり、動作も良好で、FUTOがバックアップしています。",
+  "오프라인 이미지 갤러리에서 인기 있으며, 잘 작동하며, FUTO가 지원합니다.",
+  "En las Galerías de Imágenes Offline, es popular, funciona bien y cuenta con el respaldo de FUTO.",
+  "Dans les galeries d'images hors ligne, populaire, fonctionne bien, soutenu par FUTO.",
+  "In Offline Image Galleries, beliebt, funktioniert gut, unterstützt von FUTO."
+ ],
+ "in Coding Harnesses, popular terminal coding agent, customizable via extensions, skills, prompts & themes.": [
+  "在编程辅助工具中，受欢迎的终端编程代理，可通过扩展、技能、提示词和主题进行自定义。",
+  "コーディングハーネスにおいて、人気の高いターミナルコーディングエージェントで、拡張機能、スキル、プロンプト、テーマを通じてカスタマイズ可能です。",
+  "코딩 하네스에서 인기 있는 터미널 코딩 에이전트로, 확장 기능, 기술, 프롬프트 및 테마를 통해 사용자 정의가 가능합니다.",
+  "En Coding Harnesses, un popular agente de codificación de terminal, personalizable mediante extensiones, habilidades, prompts y temas.",
+  "Dans les Coding Harnesses, agent de codage terminal populaire, personnalisable via des extensions, des compétences, des prompts et des thèmes.",
+  "In Coding Harnesses, beliebter Terminal-Coding-Agent, anpassbar über Erweiterungen, Skills, Prompts & Themes."
+ ],
+ "Removed SpotiFLAC (desktop) as Spotify is": [
+  "由于 Spotify 是，已移除 SpotiFLAC (桌面版)。",
+  "Spotifyが〜であるため、SpotiFLAC (デスクトップ版) を削除しました。",
+  "Spotify 是，已移除 SpotiFLAC (桌面版)。",
+  "Se eliminó SpotiFLAC (escritorio) ya que Spotify es",
+  "Suppression de SpotiFLAC (desktop) car Spotify est",
+  "SpotiFLAC (Desktop) wurde entfernt, da Spotify"
+ ],
+ "on them.": [
+  "在他们身上。",
+  "彼らについて。",
+  "그들 위에.",
+  "en ellos.",
+  "sur eux.",
+  "auf ihnen."
+ ],
+ "Removed Streamed as its": [
+  "由于 Streamed 是，已移除 Streamed。",
+  "Streamedが〜であるため、Streamedを削除しました。",
+  "Streamed 是，已移除 Streamed。",
+  "Se eliminó Streamed ya que es",
+  "Suppression de Streamed car c'est",
+  "Streamed wurde entfernt, da es"
+ ],
+ "Removed Dreamina from both Image + Video Gen, seems to be fully paid now, daily credits aren't regenerating even with account.": [
+  "由于 Dreamina 已从图像 + 视频生成中移除，似乎现在已完全付费，即使有账号，每日积分也不会再生。",
+  "Image + Video GenからDreaminaを削除しました。現在は完全に有料のようで、アカウントがあっても毎日のクレジットが補充されません。",
+  "Image + Video Gen에서 Dreamina를 제거했습니다. 현재 완전히 유료인 것으로 보이며, 계정이 있어도 일일 크레딧이 재생성되지 않습니다.",
+  "Se eliminó Dreamina tanto de Image + Video Gen, parece que ahora es totalmente de pago, los créditos diarios no se regeneran incluso con cuenta.",
+  "Suppression de Dreamina de Image + Video Gen, semble être désormais entièrement payant, les crédits quotidiens ne se régénèrent pas même avec un compte.",
+  "Dreamina wurde sowohl aus Image + Video Gen entfernt, scheint jetzt vollständig kostenpflichtig zu sein, tägliche Credits werden selbst mit Account nicht regeneriert."
+ ],
+ "Removed APKCombo as its been down for 3 weeks now, if it ever makes a comeback we'll re add it.": [
+  "已移除 APKCombo，因为它已经宕机 3 周了，如果它能重新上线，我们会重新添加它。",
+  "APKComboは3週間ダウンしているため削除しました。もし復活すれば、再度追加します。",
+  "APKCombo를 제거했습니다. 3주 동안 다운되었으며, 다시 복구되면 다시 추가하겠습니다.",
+  "Se eliminó APKCombo ya que lleva 3 semanas caído; si vuelve, lo volveremos a añadir.",
+  "Suppression d'APKCombo car il est hors service depuis 3 semaines, s'il revient, nous le rajouterons.",
+  "APKCombo wurde entfernt, da es seit 3 Wochen down ist; falls es zurückkehrt, werden wir es wieder hinzufügen."
+ ],
+ "Unstarred Gemini as Flash + Pro were": [
+  "未加星标的 Gemini 作为 Flash + Pro 出现于",
+  "未加星标的 Gemini 作为 Flash + Pro 出现于",
+  "별표 표시되지 않은 Gemini가 Flash + Pro로",
+  "Gemini sin estrellas como Flash + Pro estaban",
+  "Gemini non étoilé en tant que Flash + Pro étaient",
+  "Unstarred Gemini als Flash + Pro waren"
+ ],
+ "on Oct 9th.": [
+  "在 10 月 9 日。",
+  "10 月 9 日に。",
+  "10월 9일에.",
+  "el 9 de octubre.",
+  "le 9 octobre.",
+  "am 9. Okt."
+ ],
+ "October 2023 updates. • Oct 1": [
+  "2023 年 10 月更新。 • 10 月 1 日",
+  "2023年10月のアップデート。 • 10月1日",
+  "2023년 10월 업데이트. • 10월 1일",
+  "Actualizaciones de octubre de 2023. • 1 de oct.",
+  "Mises à jour d'octobre 2023. • 1 oct.",
+  "Updates vom Oktober 2023. • 1. Okt."
+ ],
+ "on Rentry. This page is automated and updates itself anytime a new Rentry is added or removed from FMHY. You can also download the guides yourself by using this": [
+  "在 Rentry 上。此页面是自动化的，每当 FMHY 中添加或删除新的 Rentry 时，它都会自动更新。您也可以通过使用以下",
+  "Rentry上にあります。このページは自動化されており、FMHYに新しいRentryが追加または削除されるたびに自動的に更新されます。また、以下の",
+  "Rentry에 있습니다. 이 페이지는 자동화되어 있으며 FMHY에 새로운 Rentry가 추가되거나 제거될 때마다 자동으로 업데이트됩니다. 또한 다음을 사용하여 가이드를 직접 다운로드할 수 있습니다.",
+  "en Rentry. Esta página es automatizada y se actualiza cada vez que se añade o elimina un nuevo Rentry de FMHY. También puede descargar las guías usted mismo utilizando esta",
+  "sur Rentry. Cette page est automatisée et se met à jour dès qu'un nouveau Rentry est ajouté ou supprimé de FMHY. Vous pouvez également télécharger les guides vous-même en utilisant cette",
+  "auf Rentry. Diese Seite ist automatisiert und aktualisiert sich selbst, wann immer ein neues Rentry zu FMHY hinzugefügt oder daraus entfernt wird. Sie können die Anleitungen auch selbst herunterladen, indem Sie diesen"
+ ],
+ "section in Gaming Tools and an": [
+  "Gaming Tools 中的部分以及 Internet Tools 中的",
+  "Gaming Tools セクションと Internet Tools の",
+  "Gaming Tools 섹션 및 Internet Tools의",
+  "sección en Gaming Tools y una",
+  "section dans Gaming Tools et une",
+  "Abschnitt in Gaming Tools und einen"
+ ],
+ "section in Internet Tools.": [
+  "部分。",
+  "セクション。",
+  "섹션.",
+  "sección en Internet Tools.",
+  "section dans Internet Tools.",
+  "Abschnitt in Internet Tools."
+ ],
+ "to indicate when we're linking 3rd party indexes or our storage page:": [
+  "用以指示我们何时链接第三方索引或我们的存储页面：",
+  "サードパーティのインデックスや当社のストレージページへのリンクを示す場合：",
+  "제3자 인덱스 또는 당사의 저장 페이지를 링크할 때를 나타내기 위해:",
+  "para indicar cuándo estamos enlazando índices de terceros o nuestra página de almacenamiento:",
+  "pour indiquer quand nous lions des index tiers ou notre page de stockage :",
+  "um anzuzeigen, wann wir auf Indexe von Drittanbietern oder unsere Speicherseite verlinken:"
+ ],
+ "3rd Party Indexes (i.e., /r/PiratedGames Mega, Awesome Lists, etc.)": [
+  "第三方索引（例如：/r/PiratedGames Mega、Awesome Lists 等）",
+  "サードパーティインデックス（例：/r/PiratedGames Mega、Awesome Lists など）",
+  "제3자 인덱스(예: /r/PiratedGames Mega, Awesome Lists 등)",
+  "Índices de terceros (ej. /r/PiratedGames Mega, Awesome Lists, etc.)",
+  "Index tiers (ex. /r/PiratedGames Mega, Awesome Lists, etc.)",
+  "Indexe von Drittanbietern (z. B. /r/PiratedGames Mega, Awesome Lists usw.)"
+ ],
+ "Storage Links": [
+  "存储链接",
+  "ストレージリンク",
+  "스토리지 링크",
+  "Enlaces de almacenamiento",
+  "Liens de stockage",
+  "Speicherlinks"
+ ],
+ "in AI Chatbots. Provides free GPT-4 tokens.": [
+  "在 AI Chatbots 中。提供免费的 GPT-4 token。",
+  "AIチャットボット内。無料のGPT-4トークンを提供。",
+  "AI 챗봇 내. 무료 GPT-4 토큰을 제공합니다.",
+  "en Chatbots de IA. Proporciona tokens gratuitos de GPT-4.",
+  "dans les chatbots d'IA. Fournit des jetons GPT-4 gratuits.",
+  "in KI-Chatbots. Bietet kostenlose GPT-4-Token an."
+ ],
+ "in ROM Sites. A simple DDL site with lots of systems.": [
+  "在 ROM Sites 中。一个拥有大量系统的简单 DDL 网站。",
+  "ROMサイト内。多くのシステムを備えたシンプルなDDLサイト。",
+  "ROM 사이트 내. 많은 시스템을 보유한 간단한 DDL 사이트.",
+  "en sitios de ROM. Un sitio DDL sencillo con muchos sistemas.",
+  "dans les sites de ROM. Un site DDL simple avec de nombreux systèmes.",
+  "in ROM-Seiten. Eine einfache DDL-Seite mit vielen Systemen."
+ ],
+ "in File Hosts. A fast host that is becoming popular in piracy circles.": [
+  "在 File Hosts 中。一个在盗版圈子中日益流行的快速托管站。",
+  "ファイルホスト内。海賊版界隈で人気が高まっている高速ホスト。",
+  "파일 호스트 내. 해적판 커뮤니티에서 인기를 얻고 있는 빠른 호스트.",
+  "en File Hosts. Un host rápido que se está volviendo popular en los círculos de piratería.",
+  "dans les hébergeurs de fichiers. Un hébergeur rapide qui devient populaire dans les milieux du piratage.",
+  "in File-Hosts. Ein schneller Host, der in Pirateriekreisen immer beliebter wird."
+ ],
+ "Starred Moo and Media in": [
+  "在 Starred Moo and Media 中",
+  "Starred Moo and Media 内",
+  "Starred Moo and Media 내",
+  "en Starred Moo and Media",
+  "dans Starred Moo and Media",
+  "in Starred Moo and Media"
+ ],
+ "Fast drives with lots of content.": [
+  "内容丰富的快速驱动器。",
+  "コンテンツが豊富な高速ドライブ。",
+  "콘텐츠가 많은 빠른 드라이브.",
+  "Unidades rápidas con mucho contenido.",
+  "Lecteurs rapides avec beaucoup de contenu.",
+  "Schnelle Laufwerke mit viel Inhalt."
+ ],
+ "in ROM Sites. Updated more frequently than WiiUSBHelper.": [
+  "在 ROM Sites 中。更新频率比 WiiUSBHelper 更高。",
+  "ROMサイト内。WiiUSBHelperよりも頻繁に更新されています。",
+  "ROM 사이트 내. WiiUSBHelper보다 더 자주 업데이트됩니다.",
+  "en sitios de ROM. Se actualiza con más frecuencia que WiiUSBHelper.",
+  "dans les sites de ROM. Mis à jour plus fréquemment que WiiUSBHelper.",
+  "in ROM-Seiten. Wird häufiger aktualisiert als WiiUSBHelper."
+ ],
+ "in Live TV. Fast streams and a wide variety of channels.": [
+  "在 Live TV 中。流媒体速度快，频道种类繁多。",
+  "ライブTV内。高速ストリームと幅広いチャンネル。",
+  "Live TV 내. 빠른 스트림과 다양한 채널.",
+  "en Live TV. Transmisiones rápidas y una gran variedad de canales.",
+  "dans la Live TV. Des flux rapides et une grande variété de chaînes.",
+  "in Live TV. Schnelle Streams und eine große Vielfalt an Kanälen."
+ ],
+ "in Userscript Managers. Updated more frequently than Greasemonkey.": [
+  "在用户脚本管理器中。比 Greasemonkey 更新更频繁。",
+  "ユーザースクリプトマネージャー内。Greasemonkeyよりも頻繁に更新されます。",
+  "유저스크립트 매니저에서. Greasemonkey보다 더 자주 업데이트됩니다.",
+  "en Gestores de scripts de usuario. Se actualiza con más frecuencia que Greasemonkey.",
+  "dans les gestionnaires de scripts utilisateur. Mis à jour plus fréquemment que Greasemonkey.",
+  "in Userscript-Managern. Wird häufiger aktualisiert als Greasemonkey."
+ ],
+ "in File Archivers. Open-source and supports many formats.": [
+  "在文件归档工具中。开源并支持多种格式。",
+  "ファイルアーカイブ内。オープンソースで多くのフォーマットをサポートしています。",
+  "파일 압축 프로그램에서. 오픈 소스이며 많은 형식을 지원합니다.",
+  "en Archivadores de archivos. Código abierto y admite muchos formatos.",
+  "dans les archiveurs de fichiers. Open-source et prend en charge de nombreux formats.",
+  "in Dateiarchivern. Open Source und unterstützt viele Formate."
+ ],
+ "in Android Streaming. An open-source, multi-format media app.": [
+  "在 Android 流媒体中。一款开源、多格式的媒体应用。",
+  "Android ストリーミング内。オープンソースのマルチフォーマットメディアアプリ。",
+  "Android 스트리밍에서. 오픈 소스, 멀티 포맷 미디어 앱.",
+  "en Streaming de Android. Una aplicación multimedia de código abierto y de múltiples formatos.",
+  "dans le streaming Android. Une application multimédia open-source et multi-format.",
+  "in Android Streaming. Eine Open-Source-App für Medien in mehreren Formaten."
+ ],
+ "in Mac Tools. Easily download macOS versions.": [
+  "在 Mac 工具中。轻松下载 macOS 版本。",
+  "Mac ツール内。macOS バージョンを簡単にダウンロードできます。",
+  "Mac 도구에서. macOS 버전을 쉽게 다운로드할 수 있습니다.",
+  "en Herramientas de Mac. Descarga fácilmente versiones de macOS.",
+  "dans les outils Mac. Téléchargez facilement les versions macOS.",
+  "in Mac-Tools. Laden Sie macOS-Versionen ganz einfach herunter."
+ ],
+ "in Mac Software. A popular Mac software site with many apps.": [
+  "在 Mac 软件中。一个拥有许多应用的流行 Mac 软件网站。",
+  "Mac ソフトウェア内。多くのアプリがある人気の Mac ソフトウェアサイト。",
+  "Mac 소프트웨어에서. 많은 앱이 있는 인기 있는 Mac 소프트웨어 사이트.",
+  "en Software de Mac. Un sitio popular de software para Mac con muchas aplicaciones.",
+  "dans les logiciels Mac. Un site de logiciels Mac populaire avec de nombreuses applications.",
+  "in Mac-Software. Eine beliebte Mac-Softwareseite mit vielen Apps."
+ ],
+ "in Video Tools. Search the entire internet for specific video clips.": [
+  "在视频工具中。在整个互联网上搜索特定的视频片段。",
+  "ビデオツール内。インターネット全体から特定のビデオクリップを検索します。",
+  "비디오 도구에서. 인터넷 전체에서 특정 비디오 클립을 검색합니다.",
+  "en Herramientas de video. Busca clips de video específicos en todo internet.",
+  "dans les outils vidéo. Recherchez des clips vidéo spécifiques sur tout Internet.",
+  "in Video-Tools. Durchsucht das gesamte Internet nach bestimmten Videoclips."
+ ],
+ "in To-Do Apps. An AI-powered automatic task breakdown tool.": [
+  "在待办事项应用中。一款由 AI 驱动的自动任务分解工具。",
+  "To-Do アプリ内。AI 搭載の自動タスク分解ツール。",
+  "To-Do 앱에서. AI 기반의 자동 작업 분해 도구.",
+  "en Aplicaciones de tareas. Una herramienta de desglose de tareas automático impulsada por IA.",
+  "dans les applications de tâches. Un outil de décomposition automatique des tâches alimenté par l'IA.",
+  "in To-Do-Apps. Ein KI-gestütztes Tool zur automatischen Aufgabenaufteilung."
+ ],
+ "in Health. Provides drug information and side effects.": [
+  "在健康领域。提供药物信息和副作用。",
+  "ヘルスケア内。薬の情報と副作用を提供します。",
+  "건강 분야에서. 약물 정보와 부작용을 제공합니다.",
+  "en Salud. Proporciona información sobre medicamentos y efectos secundarios.",
+  "dans la santé. Fournit des informations sur les médicaments et les effets secondaires.",
+  "in Gesundheit. Bietet Informationen zu Medikamenten und Nebenwirkungen."
+ ],
+ "in General Tools. A kitten rescue and donation website.": [
+  "在通用工具中。一个小猫救援和捐赠网站。",
+  "「一般ツール」に。子猫の救助と寄付のためのウェブサイト。",
+  "일반 도구에 있습니다. 새끼 고양이 구조 및 기부 웹사이트입니다.",
+  "en Herramientas Generales. Un sitio web de rescate y donación de gatitos.",
+  "dans Outils généraux. Un site web de sauvetage et de don de chatons.",
+  "in Allgemeiner Werkzeuge. Eine Website für die Rettung und Spende von Kätzchen."
+ ],
+ "Removed RSLOAD, as they have uploaded a version of Malwarebytes bundled with the same malware that caused the recent FileCR controversy. We have emailed them; hopefully, they remove it soon so we can re-evaluate.": [
+  "已移除 RSLOAD，因为他们上传了一个捆绑了与近期 FileCR 争议相同的恶意软件版本的 Malwarebytes。我们已给他们发送了电子邮件；希望他们能尽快删除，以便我们重新评估。",
+  "RSLOADを削除しました。彼らは最近のFileCRの論争と同じマルウェアを含むバージョンのMalwarebytesをアップロードしたためです。彼らにメールを送信しました。早急に削除され、再評価できることを願っています。",
+  "RSLOAD를 제거했습니다. 그들이 최근 FileCR 논란을 일으킨 것과 동일한 멀웨어가 포함된 Malwarebytes 버전을 업로드했기 때문입니다. 그들에게 이메일을 보냈으며, 조만간 삭제되어 재평가할 수 있기를 바랍니다.",
+  "Se eliminó RSLOAD, ya que han subido una versión de Malwarebytes empaquetada con el mismo malware que causó la reciente controversia de FileCR. Les hemos enviado un correo electrónico; esperamos que lo eliminen pronto para que podamos reevaluar.",
+  "Suppression de RSLOAD, car ils ont mis en ligne une version de Malwarebytes incluant le même malware que celui à l'origine de la récente controverse FileCR. Nous leur avons envoyé un e-mail ; espérons qu'ils le supprimeront bientôt afin que nous puissions réévaluer.",
+  "RSLOAD wurde entfernt, da sie eine Version von Malwarebytes hochgeladen haben, die mit derselben Malware gebündelt ist, die den jüngsten FileCR-Kontroversen zugrunde lag. Wir haben ihnen eine E-Mail geschrieben; hoffentlich entfernen sie es bald, damit wir es neu bewerten können."
+ ],
+ "Removed marin.moe from Anime Streaming as it is redirecting to an unrelated domain now.": [
+  "已从动漫流媒体中移除 marin.moe，因为它现在正在重定向到无关的域名。",
+  "marin.moeは、現在無関係なドメインにリダイレクトされているため、アニメストリーミングから削除しました。",
+  "Anime Streaming에서 marin.moe를 제거했습니다. 현재 관련 없는 도메인으로 리다이렉트되고 있기 때문입니다.",
+  "Se eliminó marin.moe de Anime Streaming ya que ahora está redirigiendo a un dominio no relacionado.",
+  "Suppression de marin.moe de Anime Streaming car il redirige désormais vers un domaine sans rapport.",
+  "marin.moe wurde aus Anime Streaming entfernt, da es nun auf eine nicht verwandte Domain weiterleitet."
+ ],
+ "Removed AdGuard Extra and other adblock defenders as they are": [
+  "已移除 AdGuard Extra 和其他广告拦截防御工具，因为在使用 uBlock Origin 时它们会",
+  "AdGuard Extraおよびその他の広告ブロック防御ツールを削除しました。これらはuBlock Originを使用している際に",
+  "uBlock Origin을 사용할 때 AdGuard Extra 및 기타 광고 차단 방어 도구가",
+  "Se eliminaron AdGuard Extra y otros defensores de bloqueo de anuncios ya que",
+  "Suppression d'AdGuard Extra et d'autres bloqueurs de publicités car ils sont",
+  "AdGuard Extra und andere Werbeblocker-Verteidiger wurden entfernt, da sie"
+ ],
+ "when using uBlock Origin.": [
+  "在使用 uBlock Origin 时。",
+  "uBlock Originを使用しているときに。",
+  "uBlock Origin을 사용할 때.",
+  "al usar uBlock Origin.",
+  "lors de l'utilisation de uBlock Origin.",
+  "bei der Verwendung von uBlock Origin."
+ ],
+ "Removed SteamSkins as Steam dropped support for them in the latest update.": [
+  "已移除 SteamSkins，因为 Steam 在最新更新中停止了对它们的支持。",
+  "Steamが最新のアップデートでサポートを終了したため、SteamSkinsを削除しました。",
+  "Steam이 최신 업데이트에서 지원을 중단함에 따라 SteamSkins를 제거했습니다.",
+  "Se eliminó SteamSkins ya que Steam dejó de darles soporte en la última actualización.",
+  "Suppression de SteamSkins car Steam a arrêté de les prendre en charge dans la dernière mise à jour.",
+  "SteamSkins wurde entfernt, da Steam die Unterstützung in der neuesten Aktualisierung eingestellt hat."
+ ],
+ "Removed Saikou from Android Anime as their GitHub repository has been DMCA'd.": [
+  "已从 Android Anime 中移除 Saikou，因为他们的 GitHub 仓库已被 DMCA 投诉。",
+  "GitHubリポジトリがDMCAによって削除されたため、Android AnimeからSaikouを削除しました。",
+  "GitHub 저장소가 DMCA를 당했기 때문에 Android Anime에서 Saikou를 제거했습니다.",
+  "Se eliminó Saikou de Android Anime ya que su repositorio de GitHub ha sido objeto de una notificación DMCA.",
+  "Suppression de Saikou d'Android Anime car leur dépôt GitHub a fait l'objet d'une plainte DMCA.",
+  "Saikou wurde aus Android Anime entfernt, da ihr GitHub-Repository per DMCA entfernt wurde."
+ ],
+ "Removed Uptobox from File Hosts as their data center was": [
+  "已从文件托管中移除 Uptobox，因为他们的数据中心已",
+  "データセンターが使用されたため、ファイルホストからUptoboxを削除しました。",
+  "데이터 센터가 사용되었기 때문에 File Hosts에서 Uptobox를 제거했습니다.",
+  "Se eliminó Uptobox de File Hosts ya que su centro de datos fue",
+  "Suppression d'Uptobox de File Hosts car leur centre de données a été",
+  "Uptobox wurde von File Hosts entfernt, da ihr Rechenzentrum"
+ ],
+ "October 2024 updates • Oct 1": [
+  "2024年10月更新 • 10月1日",
+  "2024年10月更新 • 10月1日",
+  "2024년 10월 업데이트 • 10월 1일",
+  "Actualizaciones de octubre de 2024 • 1 de oct",
+  "Mises à jour d'octobre 2024 • 1 oct",
+  "Updates Oktober 2024 • 1. Okt"
+ ],
+ "Did a complete overhaul of the": [
+  "对...进行了彻底重构",
+  "～を完全に刷新しました",
+  "～을(를) 완전히 개편했습니다",
+  "Realizó una revisión completa de la",
+  "A effectué une refonte complète de la",
+  "Hat einen kompletten Überarbeitung der"
+ ],
+ "Removed outdated links, added new sites, and rewrote all the tips.": [
+  "删除了过时的链接，添加了新站点，并重写了所有技巧。",
+  "古いリンクを削除し、新しいサイトを追加し、すべてのヒントを書き換えました。",
+  "오래된 링크를 제거하고, 새로운 사이트를 추가했으며, 모든 팁을 다시 작성했습니다.",
+  "Se eliminaron los enlaces obsoletos, se agregaron nuevos sitios y se reescribieron todos los consejos.",
+  "Suppression des liens obsolètes, ajout de nouveaux sites et réécriture de tous les conseils.",
+  "Veraltete Links wurden entfernt, neue Seiten hinzugefügt und alle Tipps neu geschrieben."
+ ],
+ "Reorganized the": [
+  "根据...重新整理了",
+  "～に基づいて～セクションを再編成しました",
+  "～에 따라 ～ 섹션을 재구성했습니다",
+  "Se reorganizó la sección de",
+  "Réorganisation de la section",
+  "Der Bereich wurde basierend auf neu organisiert"
+ ],
+ "section based on": [
+  "基于",
+  "～に基づいて",
+  "～에 기반하여",
+  "basado en",
+  "basé sur",
+  "basierend auf"
+ ],
+ "Reorganized both": [
+  "重新整理了...和...",
+  "～と～の両方を再編成しました",
+  "...와 ...를 모두 재구성했습니다",
+  "Se reorganizaron tanto",
+  "Réorganisation de",
+  "Sowohl ... als auch ... wurden neu organisiert"
+ ],
+ "in the": [
+  "在...中",
+  "～内の",
+  "～ 내의",
+  "en el/la",
+  "dans le/la",
+  "in der/dem"
+ ],
+ "as people felt they were somewhat outdated.": [
+  "因为人们觉得它们有些过时了。",
+  "人々が少し古いと感じていたためです。",
+  "사람들이 다소 오래되었다고 느꼈기 때문입니다.",
+  "ya que la gente sentía que estaban algo desactualizados.",
+  "car les gens les trouvaient quelque peu obsolètes.",
+  "da die Leute das Gefühl hatten, dass sie etwas veraltet seien."
  ]
 }
