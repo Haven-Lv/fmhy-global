@@ -28,6 +28,8 @@ if (missing.length && !process.env.PREVIEW)
 const dict = Object.fromEntries(
   words.map((k) => [k, [...base[k], ...(eu[k] || [k, k, k])]]),
 );
+for (const [k, zh] of Object.entries(JSON.parse(read("zh.json", "utf8"))))
+  if (dict[k]) dict[k][0] = zh;
 write("release/translations.json", JSON.stringify(dict));
 if (!missing.length) {
   mkdirSync("../memory", { recursive: true });

@@ -93,7 +93,10 @@ test(
     assert.match(home, /class="VPHero /);
     assert.equal((home.match(/\bVPFeature\b/g) || []).length, 13);
     assert(home.includes('href="https://github.com/fmhy/edit"'));
-    assert(home.includes('href="https://github.com/Haven-Lv/fmhy-global"'));
+    const githubIcons = home.match(/<a [^>]*aria-label="github"[^>]*>/gi) || [];
+    assert(githubIcons.length > 0);
+    for (const icon of githubIcons)
+      assert(icon.includes('href="https://github.com/Haven-Lv/fmhy-global"'));
     for (const page of ["index", "beginners-guide", ...Object.keys(cats)]) {
       const source = html(page);
       assert(

@@ -11,6 +11,10 @@ function patch(path, edits) {
   writeFileSync(root + path, src);
 }
 patch(".vitepress/shared.ts", [
+  [
+    "{ icon: 'github', link: 'https://github.com/fmhy/edit' }",
+    "{ icon: 'github', link: 'https://github.com/Haven-Lv/fmhy-global' }",
+  ],
   ["name: 'freemediaheckyeah'", "name: 'FMHY Global'"],
   ["hostname: 'https://fmhy.net'", "hostname: 'https://fmhy-global.pages.dev'"],
   [
