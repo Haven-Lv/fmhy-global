@@ -132334,5 +132334,389 @@
   "sección a Herramientas.",
   "section aux Outils.",
   "Abschnitt zu Tools."
+ ],
+ "Split Git Tools into two sections:": [
+  "将 Git Tools 分为两个部分：",
+  "Split Git Tools into two sections:",
+  "Git Toolsを2つのセクションに分割：",
+  "Dividir Git Tools en dos secciones:",
+  "Diviser Git Tools en deux sections :",
+  "Git Tools in zwei Abschnitte aufteilen:"
+ ],
+ "Added subsections to all the main": [
+  "为所有需要的主要部分添加了子部分",
+  "Added subsections to all the main",
+  "すべての主要な項目にサブセクションを追加しました",
+  "Se agregaron subsecciones a todos los principales",
+  "Ajout de sous-sections à tous les principaux",
+  "Unterabschnitte zu allen Hauptbereichen hinzugefügt,"
+ ],
+ "that needed them.": [
+  "需要的地方。",
+  "that needed them.",
+  "必要だった場所に。",
+  "que lo necesitaban.",
+  "qui en avaient besoin.",
+  "die es erforderten."
+ ],
+ "Made our Discord": [
+  "制作了我们的 Discord",
+  "Made our Discord",
+  "私たちのDiscordを作成しました",
+  "Creamos nuestro Discord",
+  "Création de notre Discord",
+  "Unseren Discord erstellt"
+ ],
+ "in Streaming Sites. Solid UI, fast 1080p.": [
+  "在流媒体网站中。UI 扎实，快速 1080p。",
+  "in Streaming Sites. Solid UI, fast 1080p.",
+  "ストリーミングサイトにて。堅実なUI、高速1080p。",
+  "en Sitios de Streaming. UI sólida, 1080p rápido.",
+  "dans les sites de streaming. Interface solide, 1080p rapide.",
+  "in Streaming-Seiten. Solide UI, schnelles 1080p."
+ ],
+ "in Streaming Sites. This used to be known as Sockshare, but they've updated their site and rebranded. Not always the best quality, but it really is one of the best sites to find obscure stuff, especially shows.": [
+  "在流媒体网站中。这以前被称为 Sockshare，但他们更新了网站并重新进行了品牌塑造。质量并不总是最好的，但它确实是寻找冷门内容（尤其是剧集）最好的网站之一。",
+  "in Streaming Sites. This used to be known as Sockshare, but they've updated their site and rebranded. Not always the best quality, but it really is one of the best sites to find obscure stuff, especially shows.",
+  "ストリーミングサイトにて。以前はSockshareとして知られていましたが、サイトを更新しリブランドされました。品質は常に最高とは限りませんが、珍しいもの、特に番組を見つけるには本当に最高のサイトの一つです。",
+  "en Sitios de Streaming. Esto solía conocerse como Sockshare, pero han actualizado su sitio y cambiado su marca. No siempre es la mejor calidad, pero realmente es uno de los mejores sitios para encontrar cosas oscuras, especialmente programas.",
+  "dans les sites de streaming. Cela était connu sous le nom de Sockshare, mais ils ont mis à jour leur site et changé de marque. La qualité n'est pas toujours la meilleure, mais c'est vraiment l'un des meilleurs sites pour trouver des contenus obscurs, surtout des séries.",
+  "in Streaming-Seiten. Dies war früher als Sockshare bekannt, aber sie haben ihre Website aktualisiert und ihr Branding geändert. Nicht immer die beste Qualität, aber es ist wirklich eine der besten Seiten, um obskure Dinge zu finden, besonders Serien."
+ ],
+ "in Live TV sites.": [
+  "在电视直播网站中。",
+  "in Live TV sites.",
+  "ライブTVサイトにて。",
+  "en sitios de TV en vivo.",
+  "dans les sites de TV en direct.",
+  "in Live-TV-Seiten."
+ ],
+ "in Audio Streaming. Popular anime / gaming audio streaming site.": [
+  "在音频流媒体中。热门动漫/游戏音频流媒体网站。",
+  "in Audio Streaming. Popular anime / gaming audio streaming site.",
+  "オーディオストリーミングにて。人気の高いアニメ/ゲーム用オーディオストリーミングサイト。",
+  "en Streaming de Audio. Sitio popular de streaming de audio de anime / gaming.",
+  "dans le streaming audio. Site de streaming audio populaire pour l'anime / le gaming.",
+  "im Audio-Streaming. Beliebte Anime-/Gaming-Audio-Streaming-Seite."
+ ],
+ "in Game Tracking / Discovery. Game collection tracker with a really nice UI.": [
+  "在游戏追踪/发现中。具有非常漂亮 UI 的游戏收藏追踪器。",
+  "ゲームの追跡/発見にて。非常に優れたUIを持つゲームコレクショントラッカー。",
+  "게임 트래킹/발견에서. 매우 멋진 UI를 갖춘 게임 컬렉션 트래커.",
+  "en Game Tracking / Discovery. Rastreador de colecciones de juegos con una interfaz de usuario muy agradable.",
+  "dans le suivi/découverte de jeux. Un suivi de collection de jeux avec une interface utilisateur très agréable.",
+  "in Game Tracking / Discovery. Ein Spielesammlungs-Tracker mit einer wirklich schönen Benutzeroberfläche."
+ ],
+ "in AI Image Gen. Free, high-quality image generator.": [
+  "在 AI 图像生成中。免费、高质量的图像生成器。",
+  "AI画像生成にて。無料、高品質な画像生成器。",
+  "AI 이미지 생성에서. 무료, 고품질 이미지 생성기.",
+  "en Generación de imágenes con IA. Generador de imágenes gratuito y de alta calidad.",
+  "dans la génération d'images par IA. Générateur d'images gratuit et de haute qualité.",
+  "in AI Image Gen. Kostenloser, hochwertiger Bildgenerator."
+ ],
+ "in Android Privacy. Privacy-based operating system popular within privacy circles.": [
+  "在 Android 隐私中。在隐私圈内广受欢迎的基于隐私的操作系统。",
+  "Androidプライバシーにて。プライバシー愛好家の間で人気のあるプライバシー重視のオペレーティングシステム。",
+  "Android 개인정보 보호에서. 개인정보 보호 커뮤니티에서 인기 있는 개인정보 보호 기반 운영 체제.",
+  "en Privacidad de Android. Sistema operativo basado en la privacidad, popular en los círculos de privacidad.",
+  "dans la confidentialité Android. Système d'exploitation axé sur la confidentialité, populaire dans les cercles de la vie privée.",
+  "in Android Privacy. Ein auf Datenschutz basierendes Betriebssystem, das in Datenschutzkreisen beliebt ist."
+ ],
+ "in Encrypted Android Messengers. Privacy-based Android messenger popular within privacy circles.": [
+  "在加密 Android 通讯软件中。在隐私圈内广受欢迎的基于隐私的 Android 通讯软件。",
+  "暗号化Androidメッセンジャーにて。プライバシー愛好家の間で人気のあるプライバシー重視のAndroidメッセンジャー。",
+  "암호화된 Android 메신저에서. 개인정보 보호 커뮤니티에서 인기 있는 개인정보 보호 기반 Android 메신저.",
+  "en Mensajeros de Android cifrados. Mensajero de Android basado en la privacidad, popular en los círculos de privacidad.",
+  "dans les messageries Android chiffrées. Messagerie Android axée sur la confidentialité, populaire dans les cercles de la vie privée.",
+  "in Encrypted Android Messengers. Ein auf Datenschutz basierender Android-Messenger, der in Datenschutzkreisen beliebt ist."
+ ],
+ "in Android Tools. Active Android discussion forum.": [
+  "在 Android 工具中。活跃的 Android 讨论论坛。",
+  "Androidツールにて。活発なAndroidディスカッションフォーラム。",
+  "Android 도구에서. 활발한 Android 토론 포럼.",
+  "en Herramientas de Android. Foro de discusión de Android activo.",
+  "dans les outils Android. Forum de discussion Android actif.",
+  "in Android Tools. Aktives Android-Diskussionsforum."
+ ],
+ "in Extensions. Seems to work better than others like Buster now.": [
+  "在扩展程序中。现在似乎比 Buster 等其他扩展程序效果更好。",
+  "拡張機能にて。現在はBusterなどの他の拡張機能よりもうまく動作するようです。",
+  "확장 프로그램에서. 현재 Buster와 같은 다른 확장 프로그램보다 더 잘 작동하는 것 같습니다.",
+  "en Extensiones. Parece funcionar mejor que otros como Buster ahora.",
+  "dans les extensions. Semble mieux fonctionner que d'autres comme Buster maintenant.",
+  "in Extensions. Scheint jetzt besser zu funktionieren als andere wie Buster."
+ ],
+ "in Drive Formatting / File Deletion. Microsoft's official file deletion tool.": [
+  "在驱动器格式化/文件删除中。微软官方的文件删除工具。",
+  "ドライブのフォーマット/ファイル削除にて。Microsoft公式のファイル削除ツール。",
+  "드라이브 포맷/파일 삭제에서. Microsoft의 공식 파일 삭제 도구.",
+  "en Formateo de unidad / Eliminación de archivos. Herramienta oficial de eliminación de archivos de Microsoft.",
+  "dans le formatage de lecteur / la suppression de fichiers. Outil officiel de suppression de fichiers de Microsoft.",
+  "in Drive Formatting / File Deletion. Microsofts offizielles Tool zum Löschen von Dateien."
+ ],
+ "in Speed Tests. Gives more info than a lot of the other sites do.": [
+  "在速度测试中。提供的信息比许多其他网站都要多。",
+  "スピードテストにて。他の多くのサイトよりも多くの情報を提供します。",
+  "속도 테스트에서. 다른 많은 사이트보다 더 많은 정보를 제공합니다.",
+  "en Pruebas de velocidad. Ofrece más información que muchos de los otros sitios.",
+  "dans les tests de vitesse. Donne plus d'informations que beaucoup d'autres sites.",
+  "in Speed Tests. Liefert mehr Informationen als viele andere Websites."
+ ],
+ "Starred SSD and The Hitchhiker’s Guide in": [
+  "在《Starred SSD and The Hitchhiker’s Guide in》中收藏了",
+  "「Starred SSD and The Hitchhiker’s in」にスター付きを付けました",
+  "\"Starred SSD and The Hitchhiker’s Guide in\"에서 즐겨찾기함",
+  "Favoritou \"Starred SSD and The Hitchhiker’s Guide in\"",
+  "Ajouté \"Starred SSD and The Hitchhiker’s Guide in\" aux favoris",
+  "\"Starred SSD and The Hitchhiker’s Guide in\" zu Favoriten hinzugefügt"
+ ],
+ "Some of the most in-depth privacy guide sites out there.": [
+  "目前为止最深入的一些隐私指南网站。",
+  "最も詳細なプライバシーガイドサイトのいくつか。",
+  "가장 심도 있는 프라이버시 가이드 사이트 중 일부입니다.",
+  "Algunos de los sitios de guías de privacidad más detallados que existen.",
+  "Certains des sites de guides de confidentialité les plus approfondis.",
+  "Einige der fundiertesten Datenschutz-Guide-Seiten da draußen."
+ ],
+ "Starred Unreal Engine and Godot in": [
+  "在《Starred Unreal Engine and Godot in》中收藏了",
+  "「Starred Unreal Engine and Godot in」にスター付きを付けました",
+  "\"Starred Unreal Engine and Godot in\"에서 즐겨찾기함",
+  "Favoritou \"Starred Unreal Engine and Godot in\"",
+  "Ajouté \"Starred Unreal Engine and Godot in\" aux favoris",
+  "\"Starred Unreal Engine and Godot in\" zu Favoriten hinzugefügt"
+ ],
+ "Popular free engines used to create games.": [
+  "用于创建游戏的流行免费引擎。",
+  "ゲーム制作に使用される人気の無料エンジン。",
+  "게임을 제작하는 데 사용되는 인기 있는 무료 엔진들입니다.",
+  "Motores gratuitos populares utilizados para crear juegos.",
+  "Moteurs gratuits populaires utilisés pour créer des jeux.",
+  "Beliebte kostenlose Engines, die zur Erstellung von Spielen verwendet werden."
+ ],
+ "Removed CrackHub as they've sadly decided to": [
+  "移除了 CrackHub，因为他们遗憾地决定要",
+  "CrackHubを削除しました。残念ながら彼らは〜することに決めたためです。",
+  "CrackHub을(를) 삭제했습니다. 안타깝게도 그들이 ~하기로 결정했기 때문입니다.",
+  "Se eliminó CrackHub ya que lamentablemente han decidido",
+  "Supprimé CrackHub car ils ont malheureusement décidé de",
+  "CrackHub wurde entfernt, da sie sich leider dazu entschieden haben,"
+ ],
+ "Huge thank you to them for providing such a solid site and so many games to people for as long as they did. They will be missed.": [
+  "非常感谢他们长期以来为人们提供如此可靠的网站和这么多游戏。我们会想念他们的。",
+  "長年にわたり、これほど堅実なサイトと多くのゲームを人々へ提供してくれた彼らに、心から感謝します。彼らが恋しくなるでしょう。",
+  "오랫동안 사람들에게 이토록 탄탄한 사이트와 많은 게임을 제공해 준 그들에게 큰 감사를 표합니다. 그들이 그리울 것입니다.",
+  "Muchas gracias por proporcionar un sitio tan sólido y tantos juegos a la gente durante tanto tiempo. Se les echará de menos.",
+  "Un immense merci à eux pour avoir fourni un site aussi solide et tant de jeux aux gens pendant si longtemps. Ils nous manqueront.",
+  "Ein riesiges Dankeschön an sie, dass sie den Menschen so lange eine so solide Seite und so viele Spiele zur Verfügung gestellt haben. Sie werden uns fehlen."
+ ],
+ "Unstarred PromptJungle in Online Image Generators as their bot is broken and Discord channels have been locked. Apparently, they're going to make a comeback, but it's been over a month now.": [
+  "取消了 Online Image Generators 中的 PromptJungle 的收藏，因为他们的机器人坏了，Discord 频道也被锁定了。显然他们打算回归，但现在已经过去一个多月了。",
+  "Online Image GeneratorsのPromptJungleのスターを外しました。ボットが壊れており、Discordチャンネルもロックされているためです。どうやら再開する予定のようですが、もう1ヶ月以上が経過しています。",
+  "Online Image Generators의 PromptJungle을(를) 즐겨찾기 해제했습니다. 봇이 고장 났고 Discord 채널이 잠겼기 때문입니다. 분명히 복귀할 예정이라고는 하지만, 벌써 한 달이 넘었습니다.",
+  "Se eliminó PromptJungle de los favoritos en Online Image Generators ya que su bot no funciona y los canales de Discord han sido bloqueados. Al parecer, van a volver, pero ya ha pasado más de un mes.",
+  "Retiré PromptJungle des favoris dans Online Image Generators car leur bot est cassé et les canaux Discord ont été verrouillés. Apparemment, ils vont faire un retour, mais cela fait plus d'un mois maintenant.",
+  "PromptJungle in Online Image Generators wurde aus den Favoriten entfernt, da ihr Bot defekt ist und die Discord-Kanäle gesperrt wurden. Anscheinend wollen sie zurückkehren, aber es ist nun schon über einen Monat her."
+ ],
+ "Unstarred C1NE in Streaming Sites. It used to be good, but for whatever reason it's extremely slow now.": [
+  "取消了 Streaming Sites 中的 C1NE 的收藏。它以前很好，但出于某种原因，现在变得极其缓慢。",
+  "Streaming SitesのC1NEのスターを外しました。以前は良かったのですが、何らかの理由で現在は非常に低速です。",
+  "Streaming Sites의 C1NE을(를) 즐겨찾기 해제했습니다. 예전에는 좋았지만, 어떤 이유에서인지 지금은 매우 느립니다.",
+  "Se eliminó C1NE de los favoritos en Streaming Sites. Solía ser bueno, pero por alguna razón ahora es extremadamente lento.",
+  "Retiré C1NE des favoris dans Streaming Sites. C'était bien auparavant, mais pour une raison quelconque, c'est extrêmement lent maintenant.",
+  "C1NE in Streaming Sites wurde aus den Favoriten entfernt. Es war früher gut, aber aus irgendeinem Grund ist es jetzt extrem langsam."
+ ],
+ "Unstarred Photopea as they caused a bunch of drama in the privacy community by": [
+  "未给 Photopea 打星，因为他们在隐私社区引起了一连串的争议，原因是",
+  "Photopeaに星を付けませんでした。プライバシーコミュニティで騒動を引き起こしたためです。理由は",
+  "Photopea에 별점을 주지 않았습니다. 개인정보 보호 커뮤니티에서 논란을 일으켰기 때문입니다. 이유는",
+  "No le dimos estrellas a Photopea porque causaron un montón de drama en la comunidad de privacidad al",
+  "Nous n'avons pas mis d'étoile à Photopea car ils ont causé tout un drame dans la communauté de la vie privée en",
+  "Wir haben Photopea keine Sterne gegeben, da sie in der Datenschutz-Community für viel Drama gesorgt haben, indem sie"
+ ],
+ "and adding an anti-adblock detector to their site. I believe they've removed it, but a lot of people have lost trust in them now.": [
+  "他们在网站上添加了反广告拦截检测器。我相信他们已经删除了它，但现在很多人已经不再信任他们了。",
+  "サイトに広告ブロック検知機能を追加したことです。現在は削除されたと思いますが、多くの人が彼らへの信頼を失っています。",
+  "사이트에 광고 차단 탐지기를 추가했기 때문입니다. 현재는 삭제된 것으로 알고 있지만, 많은 사람들이 그들에 대한 신뢰를 잃었습니다.",
+  "y añadir un detector de anti-adblock a su sitio. Creo que ya lo han eliminado, pero mucha gente ha perdido la confianza en ellos.",
+  "et en ajoutant un détecteur d'anti-adblock sur leur site. Je pense qu'ils l'ont supprimé, mais beaucoup de gens ont perdu confiance en eux.",
+  "und einen Anti-Adblock-Detektor auf ihrer Website hinzugefügt haben. Ich glaube, sie haben ihn wieder entfernt, aber viele Menschen haben das Vertrauen in sie verloren."
+ ],
+ "Removed Privacy Pass from extensions as it no longer works.": [
+  "从扩展程序中移除了 Privacy Pass，因为它不再起作用了。",
+  "Privacy Pass が機能しなくなったため、拡張機能から削除しました。",
+  "더 이상 작동하지 않는 Privacy Pass를 확장 프로그램에서 제거했습니다.",
+  "Se eliminó Privacy Pass de las extensiones ya que ya no funciona.",
+  "Suppression de Privacy Pass des extensions car il ne fonctionne plus.",
+  "Privacy Pass wurde aus den Erweiterungen entfernt, da es nicht mehr funktioniert."
+ ],
+ "Nov 2024 updates • Nov 1": [
+  "2024年11月更新 • 11月1日",
+  "2024年11月アップデート • 11月1日",
+  "2024년 11월 업데이트 • 11월 1일",
+  "Actualizaciones de nov. de 2024 • 1 de nov.",
+  "Mises à jour de nov. 2024 • 1 nov.",
+  "Nov. 2024 Updates • 1. Nov."
+ ],
+ "Added a new FMHY backup domain:": [
+  "添加了新的 FMHY 备份域名：",
+  "新しい FMHY バックアップドメインを追加しました：",
+  "새로운 FMHY 백업 도메인을 추가했습니다:",
+  "Se añadió un nuevo dominio de respaldo de FMHY:",
+  "Ajout d'un nouveau domaine de sauvegarde FMHY :",
+  "Neue FMHY-Backup-Domain hinzugefügt:"
+ ],
+ "The": [
+  "“",
+  "「",
+  "“",
+  "“",
+  "“",
+  "“"
+ ],
+ "extension is ready to be tested. Let us know how it works for you guys, and TY to everyone who made it happen.": [
+  "扩展程序已准备好进行测试。请告诉我们它的使用体验，并感谢所有促成此事的人。",
+  "拡張機能のテスト準備ができました。使い心地を教えてください。実現させてくれた皆さんに感謝します。",
+  "확장 프로그램 테스트 준비가 완료되었습니다. 사용 후기를 알려주세요. 도움을 주신 모든 분들께 감사드립니다.",
+  "la extensión está lista para ser probada. Cuéntennos cómo les funciona y gracias a todos los que lo hicieron posible.",
+  "l'extension est prête à être testée. Dites-nous ce que vous en pensez, et merci à tous ceux qui ont permis cela.",
+  "die Erweiterung ist bereit zum Testen. Lasst uns wissen, wie sie bei euch funktioniert, und DANKE an alle, die es möglich gemacht haben."
+ ],
+ "into separate sections and cleaned up formatting:": [
+  "分为不同的章节并清理了格式：",
+  "セクションを分け、フォーマットを整理しました：",
+  "섹션을 나누고 형식을 정리했습니다:",
+  "dividido en secciones separadas y se limpió el formato:",
+  "divisé en sections distinctes et mise au propre du formatage :",
+  "in separate Abschnitte unterteilt und das Format bereinigt:"
+ ],
+ "into separate sections, added labels, and removed any that were low quality or abandoned.": [
+  "分成不同的部分，添加了标签，并移除了任何低质量或被废弃的部分。",
+  "別々のセクションに分け、ラベルを追加し、低品質または放棄されたものを削除しました。",
+  "별도의 섹션으로 나누고, 라벨을 추가했으며, 저품질이거나 방치된 항목은 삭제했습니다.",
+  "dividido en secciones separadas, se agregaron etiquetas y se eliminaron las que eran de baja calidad o estaban abandonadas.",
+  "divisé en sections séparées, ajouté des étiquettes et supprimé celles qui étaient de faible qualité ou abandonnées.",
+  "in separate Abschnitte unterteilt, Labels hinzugefügt und alle entfernt, die von geringer Qualität oder verlassen waren."
+ ],
+ "Added tags to bookmark managers and removed ones that looked low quality:": [
+  "为书签管理器添加了标签，并移除了看起来质量较低的标签：",
+  "ブックマークマネージャーにタグを追加し、低品質と思われるものを削除しました：",
+  "북마크 관리자에 태그를 추가하고 품질이 낮아 보이는 태그를 제거했습니다:",
+  "Se agregaron etiquetas a los gestores de marcadores y se eliminaron las que parecían de baja calidad:",
+  "Ajout de balises aux gestionnaires de favoris et suppression de celles qui semblaient de faible qualité :",
+  "Tags zu Bookmark-Managern hinzugefügt und solche entfernt, die nach geringer Qualität aussah:"
+ ],
+ "Added tags to Remote Desktop and removed any that looked low quality:": [
+  "为远程桌面添加了标签，并移除了任何看起来质量较低的标签：",
+  "リモートデスクトップにタグを追加し、低品質と思われるものを削除しました：",
+  "원격 데스크톱에 태그를 추가하고 품질이 낮아 보이는 태그를 제거했습니다:",
+  "Se agregaron etiquetas a Remote Desktop y se eliminaron las que parecían de baja calidad:",
+  "Ajout de balises à Remote Desktop et suppression de celles qui semblaient de faible qualité :",
+  "Tags zu Remote Desktop hinzugefügt und alle entfernt, die nach geringer Qualität aussah:"
+ ],
+ "Added tags to Online Image Editors and removed any that didn't stand out:": [
+  "为在线图像编辑器添加了标签，并移除了任何不突出的标签：",
+  "オンライン画像エディターにタグを追加し、目立たないものを削除しました：",
+  "온라인 이미지 편집기에 태그를 추가하고 눈에 띄지 않는 태그를 제거했습니다:",
+  "Se agregaron etiquetas a los Editores de Imágenes en Línea y se eliminaron las que no destacaban:",
+  "Ajout de balises aux éditeurs d'images en ligne et suppression de celles qui ne ressortaient pas :",
+  "Tags zu Online Image Editors hinzugefügt und alle entfernt, die nicht auffielen:"
+ ],
+ "Added tags to Link in Bio and removed any that seemed low quality:": [
+  "为个人简介链接添加了标签，并移除了任何看起来质量较低的标签：",
+  "Link in Bioにタグを追加し、低品質と思われるものを削除しました：",
+  "Link in Bio에 태그를 추가하고 품질이 낮아 보이는 태그를 제거했습니다:",
+  "Se agregaron etiquetas a Link in Bio y se eliminaron las que parecían de baja calidad:",
+  "Ajout de balises à Link in Bio et suppression de celles qui semblaient de faible qualité :",
+  "Tags zu Link in Bio hinzugefügt und alle entfernt, die nach geringer Qualität aussah:"
+ ],
+ "section to Gaming to help debloat the main DDL section a bit.": [
+  "在 Gaming 部分添加了一个章节，以稍微精简主要的 DDL 部分。",
+  "メインのDDLセクションを少しスリム化するために、Gamingにセクションを追加しました。",
+  "Gaming 섹션에 섹션을 추가하여 주요 DDL 섹션을 약간 정리했습니다.",
+  "se agregó una sección a Gaming para ayudar a reducir un poco la sección principal de DDL.",
+  "ajout d'une section à Gaming pour aider à alléger un peu la section principale DDL.",
+  "Abschnitt zu Gaming hinzugefügt, um den Haupt-DDL-Abschnitt etwas auszumisten."
+ ],
+ "in Fediverse Tools as many are leaving Twitter for it now.": [
+  "在 Fediverse Tools 中，因为现在有很多人正从 Twitter 转到那里。",
+  "TwitterからFediverseへ移行する人が増えているため、Fediverse Toolsに追加しました。",
+  "Fediverse Tools에 추가되었습니다. 현재 많은 사람들이 Twitter에서 이곳으로 이동하고 있기 때문입니다.",
+  "en Fediverse Tools, ya que muchos se están pasando de Twitter a ello ahora.",
+  "dans Fediverse Tools, car beaucoup quittent Twitter pour cela maintenant.",
+  "in Fediverse Tools, da viele derzeit von Twitter dorthin wechseln."
+ ],
+ "in Video Editors. Open-source, feature-rich, multi-platform editor.": [
+  "在视频编辑器中。开源、功能丰富、多平台编辑器。",
+  "ビデオエディターにて。オープンソース、多機能、マルチプラットフォームのエディター。",
+  "비디오 편집기에서. 오픈 소스, 풍부한 기능, 멀티 플랫폼 편집기.",
+  "en Editores de Video. Editor de código abierto, rico en funciones y multiplataforma.",
+  "dans les éditeurs vidéo. Éditeur open-source, riche en fonctionnalités et multiplateforme.",
+  "in Video-Editoren. Open-Source, funktionsreicher Multiplattform-Editor."
+ ],
+ "in Game Soundtracks. Popular soundtrack site with a big library.": [
+  "在游戏原声带中。拥有庞大曲库的热门原声带网站。",
+  "ゲームサウンドトラックにて。膨大なライブラリを持つ人気のサウンドトラックサイト。",
+  "게임 사운드트랙에서. 방대한 라이브러리를 보유한 인기 사운드트랙 사이트.",
+  "en Bandas sonoras de juegos. Sitio de bandas sonoras popular con una gran biblioteca.",
+  "dans les bandes originales de jeux. Site de bandes originales populaire avec une grande bibliothèque.",
+  "in Game Soundtracks. Beliebte Soundtrack-Seite mit einer großen Bibliothek."
+ ],
+ "in Video Tools. Allows you to use any device as a webcam.": [
+  "在视频工具中。允许你将任何设备用作网络摄像头。",
+  "ビデオツールにて。あらゆるデバイスをウェブカメラとして使用できます。",
+  "비디오 도구에서. 어떤 장치든 웹캠으로 사용할 수 있게 해줍니다.",
+  "en Herramientas de vídeo. Permite utilizar cualquier dispositivo como cámara web.",
+  "dans les outils vidéo. Vous permet d'utiliser n'importe quel appareil comme webcam.",
+  "in Video Tools. Ermöglicht es Ihnen, jedes Gerät als Webcam zu verwenden."
+ ],
+ "in Radio Streaming. The largest online radio directory on the internet.": [
+  "在广播流媒体中。互联网上最大的在线广播目录。",
+  "ラジオストリーミングにて。インターネット上で最大のオンラインラジオディレクトリ。",
+  "라디오 스트리밍에서. 인터넷에서 가장 큰 온라인 라디오 디렉토리.",
+  "en Streaming de radio. El directorio de radio en línea más grande de internet.",
+  "dans le streaming radio. Le plus grand annuaire de radio en ligne sur Internet.",
+  "in Radio Streaming. Das größte Online-Radioverzeichnis im Internet."
+ ],
+ "in Android Internet as it's just a better version of K-9 Mail.": [
+  "在 Android 互联网中，因为它只是 K-9 Mail 的更好版本。",
+  "Androidインターネットにて。K-9 Mailのより優れたバージョンであるため。",
+  "Android 인터넷에서. K-9 Mail의 더 나은 버전이기 때문입니다.",
+  "en Internet para Android, ya que es simplemente una mejor versión de K-9 Mail.",
+  "sur Internet pour Android, car c'est simplement une meilleure version de K-9 Mail.",
+  "in Android Internet, da es einfach eine bessere Version von K-9 Mail ist."
+ ],
+ "in Online Image Editors. Feature-rich editor with a nice UI. Has a daily limit, but it can be bypassed with the script linked.": [
+  "在在线图像编辑器中。功能丰富的编辑器，界面友好。有每日限制，但可以通过链接的脚本绕过。",
+  "オンライン画像エディタにて。UIが優れた多機能エディタ。1日の制限がありますが、リンクされたスクリプトで回避可能です。",
+  "온라인 이미지 편집기에서. UI가 깔끔하고 기능이 풍부한 편집기. 일일 제한이 있지만, 링크된 스크립트로 우회할 수 있습니다.",
+  "en Editores de imágenes en línea. Editor rico en funciones con una interfaz agradable. Tiene un límite diario, pero se puede omitir con el script enlazado.",
+  "dans les éditeurs d'images en ligne. Éditeur riche en fonctionnalités avec une belle interface utilisateur. Il y a une limite quotidienne, mais elle peut être contournée avec le script lié.",
+  "in Online Image Editors. Funktionsreicher Editor mit einer schönen Benutzeroberfläche. Hat ein tägliches Limit, das jedoch mit dem verlinkten Skript umgangen werden kann."
+ ],
+ "in Discord Tools. Allows you to embed large videos on Discord.": [
+  "在 Discord 工具中。允许你在 Discord 上嵌入大型视频。",
+  "Discordツールにて。Discordに大きな動画を埋め込むことができます。",
+  "Discord 도구에서. Discord에 대용량 비디오를 임베드할 수 있습니다.",
+  "en Herramientas de Discord. Permite incrustar videos grandes en Discord.",
+  "dans les outils Discord. Permet d'intégrer de grandes vidéos sur Discord.",
+  "in Discord Tools. Ermöglicht es Ihnen, große Videos in Discord einzubetten."
+ ],
+ "in Spotify Tools. Unlimited playlist transfer between Spotify / Apple Music.": [
+  "在 Spotify 工具中。在 Spotify / Apple Music 之间进行无限播放列表传输。",
+  "Spotifyツールにて。Spotify / Apple Music間での無制限のプレイリスト転送。",
+  "Spotify 도구에서. Spotify / Apple Music 간의 무제한 플레이리스트 전송.",
+  "en Herramientas de Spotify. Transferencia ilimitada de listas de reproducción entre Spotify / Apple Music.",
+  "dans les outils Spotify. Transfert illimité de playlists entre Spotify / Apple Music.",
+  "in Spotify Tools. Unbegrenzter Playlist-Transfer zwischen Spotify / Apple Music."
+ ],
+ "in Course DDL. Big library with courses tough to find elsewhere.": [
+  "在课程下载中。拥有其他地方难以找到的课程的大型库。",
+  "コースDDLにて。他では見つけにくいコースを多数含む大規模ライブラリ。",
+  "Course DDL에서. 다른 곳에서는 찾기 힘든 강의가 포함된 대규모 라이브러리.",
+  "en DDL de cursos. Gran biblioteca con cursos difíciles de encontrar en otros lugares.",
+  "dans le DDL de cours. Grande bibliothèque avec des cours difficiles à trouver ailleurs.",
+  "in Course DDL. Große Bibliothek mit Kursen, die anderweitig schwer zu finden sind."
  ]
 }
