@@ -130518,5 +130518,389 @@
   "Moví todas las secciones de APK fuera de almacenamiento y de vuelta a la principal",
   "Déplacé toutes les sections APK hors du stockage et de retour dans la principale",
   "Alle APK-Abschnitte aus dem Speicher heraus und zurück in den Haupt..."
+ ],
+ "Combined all": [
+  "合并所有",
+  "すべてを一つに統合",
+  "모든 항목을 하나로 통합",
+  "Combinar todo",
+  "Tout combiner",
+  "Alles zusammenführen"
+ ],
+ "into one section in Non-Eng, as most host content for more than one language.": [
+  "在非英语部分合并为一个章节，因为大多数内容支持多种语言。",
+  "非英語セクションに一つにまとめました。多くのコンテンツが複数の言語に対応しているためです。",
+  "비영어권 섹션의 하나의 섹션으로 통합했습니다. 대부분의 호스트 콘텐츠가 두 개 이상의 언어를 지원하기 때문입니다.",
+  "En una sola sección en Non-Eng, ya que la mayoría del contenido de los hosts es para más de un idioma.",
+  "En une seule section dans Non-Eng, car la plupart des contenus d'hôtes sont pour plus d'une langue.",
+  "In einer Sektion in Non-Eng zusammengefasst, da die meisten Host-Inhalte für mehr als eine Sprache verfügbar sind."
+ ],
+ "in Game Download. Big library, fast hosts.": [
+  "在游戏下载中。庞大的库，快速的节点。",
+  "ゲームダウンロードにて。大規模なライブラリ、高速なホスト。",
+  "게임 다운로드에서. 방대한 라이브러리, 빠른 호스트.",
+  "en Descargas de Juegos. Gran biblioteca, hosts rápidos.",
+  "dans Téléchargements de Jeux. Grande bibliothèque, hôtes rapides.",
+  "im Spiele-Download. Große Bibliothek, schnelle Hosts."
+ ],
+ "in Game Launchers. New game launcher and downloader, made by our friends.": [
+  "在游戏启动器中。由我们的朋友制作的新游戏启动器和下载器。",
+  "ゲームランチャーにて。友人たちが制作した新しいゲームランチャーとダウンローダー。",
+  "게임 런처에서. 우리 친구들이 만든 새로운 게임 런처와 다운로더.",
+  "en Lanzadores de Juegos. Nuevo lanzador y descargador de juegos, hecho por nuestros amigos.",
+  "dans les Lanceurs de Jeux. Nouveau lanceur et téléchargeur de jeux, réalisé par nos amis.",
+  "in Spiele-Launchern. Neuer Spiele-Launcher und Downloader, erstellt von unseren Freunden."
+ ],
+ "zinklog": [
+  "zinklog",
+  "zinklog",
+  "zinklog",
+  "zinklog",
+  "zinklog",
+  "zinklog"
+ ],
+ "Hi everyone, happy new year! As we bid farewell to '23, let's take a moment to reflect on the remarkable journey FMHY has had this year:": [
+  "大家好，新年快乐！随着我们告别“23年，让我们花点时间回顾一下 FMHY 今年走过的非凡历程：",
+  "皆さん、こんにちは、あけましておめでとうございます！2023年とお別れするにあたり、FMHYが今年歩んできた素晴らしい道のりを振り返ってみましょう。",
+  "안녕하세요 여러분, 새해 복 많이 받으세요! '23년을 작별하며, FMHY가 올해 걸어온 놀라운 여정을 잠시 되돌아보고자 합니다:",
+  "¡Hola a todos, feliz año nuevo! Al despedir el '23, tomémonos un momento para reflexionar sobre el extraordinario viaje que FMHY ha tenido este año:",
+  "Bonjour à tous, bonne année ! Alors que nous disons adieu à l'année '23, prenons un moment pour réfléchir au voyage remarquable qu'a connu FMHY cette année :",
+  "Hallo zusammen, ein frohes neues Jahr! Während wir uns von '23 verabschieden, lassen Sie uns einen Moment innehalten, um über die bemerkenswerte Reise nachzudenken, die FMHY dieses Jahr erlebt hat:"
+ ],
+ "We made a new website, enriched with an array of handcrafted features (by me, of course) to enhance your experience and make browsing the wiki pleasant on all devices (mobile included!).": [
+  "我们制作了一个新网站，并丰富了一系列手工打造的功能（当然是我做的），以增强您的体验，并让在所有设备（包括移动端！）上浏览维基变得愉快。",
+  "新しいウェブサイトを作成しました。あらゆるデバイス（モバイルを含む！）でウィキの閲覧を快適にし、体験を向上させるために、一連の手作り機能（もちろん私が作成しました）を充実させています。",
+  "새 웹사이트를 제작했으며, 사용자 경험을 향상시키고 모든 기기(모바일 포함!)에서 위키를 즐겁게 탐색할 수 있도록 다양한 수제 기능(물론 제가 만들었습니다)을 추가했습니다.",
+  "Hemos creado un nuevo sitio web, enriquecido con una serie de funciones artesanales (hechas por mí, por supuesto) para mejorar tu experiencia y hacer que la navegación por la wiki sea agradable en todos los dispositivos (¡incluidos los móviles!).",
+  "Nous avons créé un nouveau site web, enrichi d'une série de fonctionnalités artisanales (par moi, bien sûr) pour améliorer votre expérience et rendre la navigation sur le wiki agréable sur tous les appareils (mobile inclus !).",
+  "Wir haben eine neue Website erstellt, die mit einer Reihe handgefertigter Funktionen (natürlich von mir) angereichert wurde, um Ihr Erlebnis zu verbessern und das Durchsuchen des Wikis auf allen Geräten (einschließlich Mobilgeräten!) angenehm zu gestalten."
+ ],
+ "We opened our Discord server and reached 10k members, which introduced many great new people to this community and made contribution easy.": [
+  "我们开设了 Discord 服务器并达到了 1 万名成员，这为社区引入了许多优秀的新人，并使贡献变得更加容易。",
+  "Discordサーバーを開設し、メンバー数が1万人に達しました。これにより、多くの素晴らしい新しい人々がこのコミュニティに加わり、貢献が容易になりました。",
+  "Discord 서버를 열고 멤버 1만 명을 달성했으며, 이를 통해 많은 훌륭한 새로운 사람들이 이 커뮤니티에 유입되었고 기여가 쉬워졌습니다.",
+  "Abrimos nuestro servidor de Discord y alcanzamos los 10k miembros, lo que introdujo a muchas personas nuevas y fantásticas a esta comunidad y facilitó las contribuciones.",
+  "Nous avons ouvert notre serveur Discord et atteint les 10 000 membres, ce qui a permis de faire découvrir cette communauté à de nombreuses personnes formidables et a facilité les contributions.",
+  "Wir haben unseren Discord-Server eröffnet und 10.000 Mitglieder erreicht, was viele großartige neue Leute in diese Community gebracht und Beiträge einfacher gemacht hat."
+ ],
+ "We've reached 250k+ members and 31 million views on Reddit!": [
+  "我们在 Reddit 上已达到 25 万+成员和 3100 万次浏览量！",
+  "Redditでメンバー数25万人以上、閲覧数3100万回を突破しました！",
+  "Reddit에서 멤버 25만 명 이상, 조회수 3,100만 회를 달성했습니다!",
+  "¡Hemos alcanzado más de 250k miembros y 31 millones de vistas en Reddit!",
+  "Nous avons atteint plus de 250k membres et 31 millions de vues sur Reddit !",
+  "Wir haben 250k+ Mitglieder und 31 Millionen Aufrufe auf Reddit erreicht!"
+ ],
+ "Our FMHYedit repository oversaw an impressive 1k+ pull requests made by the community and merged over 8k commits!": [
+  "我们的 FMHYedit 仓库监督了社区发起的 1k+ 个令人印象深刻的 pull request，并合并了超过 8k 个 commit！",
+  "私たちの FMHYedit リポジトリは、コミュニティによる1k+もの素晴らしいプルリクエストを管理し、8k以上のコミットをマージしました！",
+  "우리의 FMHYedit 저장소는 커뮤니티에서 생성한 1k+개의 인상적인 pull request를 관리하고 8k개 이상의 commit을 병합했습니다!",
+  "¡Nuestro repositorio FMHYedit supervisó más de 1k pull requests realizados por la comunidad y fusionó más de 8k commits!",
+  "Notre dépôt FMHYedit a supervisé plus de 1k pull requests effectués par la communauté et a fusionné plus de 8k commits !",
+  "Unser FMHYedit-Repository hat beeindruckende über 1k Pull Requests der Community überwacht und über 8k Commits zusammengeführt!"
+ ],
+ "Removed Foxified as it's suddenly": [
+  "移除了 Foxified，因为它突然",
+  "Foxifiedを削除しました。突然",
+  "Foxified를 제거했습니다. 갑자기",
+  "Se eliminó Foxified ya que de repente",
+  "Suppression de Foxified car soudainement",
+  "Foxified wurde entfernt, da es plötzlich"
+ ],
+ "Unstarred OnTheSpot as it will be losing Spotify support soon.": [
+  "取消关注了 OnTheSpot，因为它很快就会失去对 Spotify 的支持。",
+  "OnTheSpotのスターを外しました。間もなくSpotifyのサポートが終了するためです。",
+  "OnTheSpot의 별을 해제했습니다. 곧 Spotify 지원이 중단될 예정이기 때문입니다.",
+  "Se quitó la estrella a OnTheSpot ya que pronto perderá el soporte de Spotify.",
+  "Retrait de l'étoile de OnTheSpot car il perdra bientôt le support de Spotify.",
+  "OnTheSpot wurde von den Favoriten entfernt, da der Spotify-Support bald eingestellt wird."
+ ],
+ "Unstarred Windsurf in Coding AIs as its limits and free models aren't as good anymore.": [
+  "在 Coding AIs 中取消关注了 Windsurf，因为其限制和免费模型不再那么出色了。",
+  "Coding AIsのWindsurfのスターを外しました。制限や無料モデルの質が以前ほど良くなくなったためです。",
+  "Coding AIs에서 Windsurf의 별을 해제했습니다. 제한 사항과 무료 모델의 성능이 더 이상 좋지 않기 때문입니다.",
+  "Se quitó la estrella a Windsurf en Coding AIs ya que sus límites y modelos gratuitos ya no son tan buenos.",
+  "Retrait de l'étoile de Windsurf dans Coding AIs car ses limites et ses modèles gratuits ne sont plus aussi performants.",
+  "Windsurf in Coding AIs wurde aus den Favoriten entfernt, da die Limits und kostenlosen Modelle nicht mehr so gut sind."
+ ],
+ "July 2023 updates. • Jul 1": [
+  "2023年7月更新。• 7月1日",
+  "2023年7月のアップデート。• 7月1日",
+  "2023년 7월 업데이트. • 7월 1일",
+  "Actualizaciones de julio de 2023. • 1 de julio",
+  "Mises à jour de juillet 2023. • 1 juil.",
+  "Updates für Juli 2023. • 1. Juli"
+ ],
+ "section to System Tools.": [
+  "将 section 移至 System Tools。",
+  "sectionをSystem Toolsに移動。",
+  "section을 System Tools로 이동.",
+  "Se movió section a System Tools.",
+  "Déplacement de section vers System Tools.",
+  "section wurde zu System Tools verschoben."
+ ],
+ "Added qualities (720p, 1080p) to": [
+  "向 ... 添加了画质 (720p, 1080p)",
+  "...に画質 (720p, 1080p) を追加",
+  "...에 화질 (720p, 1080p) 추가",
+  "Se agregaron calidades (720p, 1080p) a",
+  "Ajout de qualités (720p, 1080p) à",
+  "Qualitäten (720p, 1080p) zu ... hinzugefügt"
+ ],
+ "sites.": [
+  "站点。",
+  "サイト。",
+  "사이트.",
+  "sitios.",
+  "sites.",
+  "Seiten."
+ ],
+ "Combined": [
+  "组合",
+  "結合",
+  "결합",
+  "Combinado",
+  "Combiné",
+  "Kombiniert"
+ ],
+ "are working again, they've been re-added & re-starred in the software section.": [
+  "已恢复工作，已在软件板块重新添加并重新收藏。",
+  "再び動作するようになりました。ソフトウェアセクションに再追加・再スター付けされました。",
+  "다시 작동합니다. 소프트웨어 섹션에 다시 추가되었으며 다시 즐겨찾기에 추가되었습니다.",
+  "Vuelven a funcionar, se han vuelto a añadir y a marcar como favoritos en la sección de software.",
+  "Ils fonctionnent à nouveau, ils ont été réajoutés et re-marqués comme favoris dans la section logiciels.",
+  "Sie funktionieren wieder, sie wurden im Software-Bereich wieder hinzugefügt und erneut markiert."
+ ],
+ "Unstarred GOG-Games as they're": [
+  "取消收藏 GOG-Games，因为它们",
+  "GOG-Games のスターを外しました。これらは",
+  "GOG-Games의 즐겨찾기를 해제했습니다. 왜냐하면 이것들은",
+  "Se quitó la estrella de GOG-Games ya que están",
+  "Désétoilé GOG-Games car ils sont",
+  "GOG-Games wurde entsternen, da sie"
+ ],
+ "in 90 days.": [
+  "在 90 天内。",
+  "90日以内に。",
+  "90일 이내에.",
+  "en 90 días.",
+  "dans 90 jours.",
+  "in 90 Tagen."
+ ],
+ "June 2023 updates. • Jun 1": [
+  "2023 年 6 月更新。 • 6 月 1 日",
+  "2023年6月のアップデート。 • 6月1日",
+  "2023년 6월 업데이트. • 6월 1일",
+  "Actualizaciones de junio de 2023. • 1 de jun",
+  "Mises à jour de juin 2023. • 1 juin",
+  "Juni 2023 Updates. • 1. Jun"
+ ],
+ "section to Browser Games.": [
+  "板块移至浏览器游戏。",
+  "セクションをブラウザゲームに移動。",
+  "섹션을 브라우저 게임으로 이동.",
+  "sección a Juegos de navegador.",
+  "section aux Jeux de navigateur.",
+  "Abschnitt zu Browser-Spielen."
+ ],
+ "section to Artificial Intelligence.": [
+  "板块移至人工智能。",
+  "セクションを人工知能に移動。",
+  "섹션을 인공지능으로 이동.",
+  "sección a Inteligencia Artificial.",
+  "section à l'Intelligence Artificielle.",
+  "Abschnitt zu Künstliche Intelligenz."
+ ],
+ "Added qualities (720p, 1080p, 4k) to": [
+  "向...添加了画质 (720p, 1080p, 4k)",
+  "「画質 (720p, 1080p, 4k)」を...に追加しました",
+  "...에 화질 (720p, 1080p, 4k)을 추가함",
+  "Se agregaron calidades (720p, 1080p, 4k) a",
+  "Ajout de qualités (720p, 1080p, 4k) à",
+  "Qualitäten (720p, 1080p, 4k) zu ... hinzugefügt"
+ ],
+ "Created a": [
+  "创建了一个",
+  "「」を作成しました",
+  "「」를 생성함",
+  "Creó un",
+  "A créé un",
+  "Erstellte ein"
+ ],
+ "Removed and unstarred RARBG as they have decided to": [
+  "移除了 RARBG 并取消了其收藏，因为他们决定",
+  "RARBGを削除し、スターを外しました。理由は、彼らが...することに決めたためです",
+  "RARBG를 제거하고 즐겨찾기에서 해제했습니다. 그들이 ...하기로 결정했기 때문입니다",
+  "Se eliminó y desmarcó RARBG ya que han decidido",
+  "Supprimé et retiré des favoris RARBG car ils ont décidé de",
+  "RARBG entfernt und von den Favoriten genommen, da sie beschlossen haben zu"
+ ],
+ "Unstarred Mullvad in VPNs as they are": [
+  "在 VPNs 中取消了 Mullvad 的收藏，因为他们",
+  "VPNsのMullvadのスターを外しました。理由は、彼らが...",
+  "VPNs에서 Mullvad의 즐겨찾기를 해제했습니다. 그들이...",
+  "Se desmarcó Mullvad en VPNs ya que están",
+  "Retiré des favoris Mullvad dans les VPN car ils sont",
+  "Mullvad in VPNs von den Favoriten entfernt, da sie"
+ ],
+ "Unstarred Patoghu in Download Sites. They've added": [
+  "在下载站点中取消了 Patoghu 的收藏。他们添加了",
+  "ダウンロードサイトのPatoghuのスターを外しました。彼らは...を追加しました",
+  "다운로드 사이트에서 Patoghu의 즐겨찾기를 해제했습니다. 그들이 ...을 추가했습니다",
+  "Se desmarcó Patoghu en Sitios de Descarga. Han añadido",
+  "Retiré des favoris Patoghu dans les Sites de Téléchargement. Ils ont ajouté",
+  "Patoghu bei Download-Seiten von den Favoriten entfernt. Sie haben ... hinzugefügt"
+ ],
+ "to their downloads, making the site useless to English users.": [
+  "到他们的下载中，使该网站对英语用户来说变得毫无用处。",
+  "ダウンロードに追加したため、英語ユーザーにとってサイトが使い物にならなくなりました。",
+  "다운로드에 추가하여 영어 사용자들에게 사이트가 쓸모없게 되었습니다.",
+  "a sus descargas, haciendo que el sitio sea inútil para los usuarios de inglés.",
+  "à leurs téléchargements, rendant le site inutile pour les utilisateurs anglophones.",
+  "zu ihren Downloads, was die Seite für englischsprachige Nutzer nutzlos macht."
+ ],
+ "Unstarred MagicBrush in AI Image Generators. Not quite as good as other free options now.": [
+  "在 AI 图像生成器中取消了 MagicBrush 的收藏。现在不像其他免费选项那么好用了。",
+  "AI画像生成器でMagicBrushのスターを外しました。他の無料オプションほど良くなくなりました。",
+  "AI 이미지 생성기에서 MagicBrush의 즐겨찾기를 해제했습니다. 이제 다른 무료 옵션만큼 좋지 않습니다.",
+  "Se desmarcó MagicBrush en Generadores de Imágenes de IA. Ya no es tan bueno como otras opciones gratuitas.",
+  "Retiré des favoris MagicBrush dans les Générateurs d'Images IA. Ce n'est plus aussi bon que d'autres options gratuites.",
+  "MagicBrush bei KI-Bildgeneratoren von den Favoriten entfernt. Ist nicht mehr so gut wie andere kostenlose Optionen."
+ ],
+ "Unstarred Authy in Privacy Tools as it's not open-source.": [
+  "在隐私工具中取消了 Authy 的收藏，因为它不是开源的。",
+  "プライバシーツールでAuthyのスターを外しました。オープンソースではないためです。",
+  "개인정보 보호 도구에서 Authy의 즐겨찾기를 해제했습니다. 오픈 소스가 아니기 때문입니다.",
+  "Se desmarcó Authy en Herramientas de Privacidad ya que no es de código abierto.",
+  "Retiré des favoris Authy dans les Outils de Confidentialité car il n'est pas open-source.",
+  "Authy bei Datenschutz-Tools von den Favoriten entfernt, da es nicht Open-Source ist."
+ ],
+ "Unstarred Awesome ChatGPT as it's no longer updated.": [
+  "由于不再更新，已取消对 Awesome ChatGPT 的收藏。",
+  "更新が停止されているため、Awesome ChatGPT のスターを外しました。",
+  "더 이상 업데이트되지 않으므로 Awesome ChatGPT의 별표를 해제했습니다.",
+  "Se dejó de marcar Awesome ChatGPT con estrella ya que no se actualiza más.",
+  "Déjà marqué comme non étoilé Awesome ChatGPT car il n'est plus mis à jour.",
+  "Awesome ChatGPT wurde nicht mehr mit einem Stern markiert, da es nicht mehr aktualisiert wird."
+ ],
+ "Bromite doesn't seem to be maintained anymore, so we've replaced the main repo with an": [
+  "Bromite 似乎不再维护了，因此我们将主仓库替换为",
+  "Bromite はもうメンテナンスされていないようなので、メインリポジトリを以下に置き換えました：",
+  "Bromite은 더 이상 유지 관리되지 않는 것 같아 메인 저장소를 다음으로 교체했습니다:",
+  "Bromite ya no parece recibir mantenimiento, por lo que hemos reemplazado el repositorio principal con un",
+  "Bromite ne semble plus être maintenu, nous avons donc remplacé le dépôt principal par un",
+  "Bromite scheint nicht mehr gepflegt zu werden, daher haben wir das Haupt-Repo durch ein ersetzt:"
+ ],
+ "in Browser Strategy Games, open-source Conquest / War style game with active multiplayer community.": [
+  "在浏览器策略游戏中，一款开源的征服/战争风格游戏，拥有活跃的多人游戏社区。",
+  "ブラウザ戦略ゲームの中で、オープンソースの征服/戦争スタイルのゲームで、活発なマルチプレイヤーコミュニティがあります。",
+  "브라우저 전략 게임에서, 활발한 멀티플레이어 커뮤니티를 보유한 오픈 소스 정복/전쟁 스타일 게임입니다.",
+  "en Juegos de estrategia de navegador, un juego de estilo conquista/guerra de código abierto con una comunidad multijugador activa.",
+  "dans les Jeux de stratégie par navigateur, un jeu de style conquête/guerre open-source avec une communauté multijoueur active.",
+  "in Browser-Strategiespielen, ein Open-Source-Spiel im Eroberungs-/Kriegsstil mit einer aktiven Multiplayer-Community."
+ ],
+ "in Concerts / Live section, in-depth database of setlists for almost every concert and tour in history.": [
+  "在演唱会/现场板块，拥有历史上几乎每场演唱会和巡演的深度曲目列表数据库。",
+  "Concerts / Live セクションにて、歴史上のほぼすべてのコンサートやツアーのセットリストを網羅した詳細なデータベース。",
+  "Concerts / Live 섹션에서, 역사상의 거의 모든 콘서트와 투어에 대한 심층적인 세트리스트 데이터베이스를 제공합니다.",
+  "en la sección de Conciertos / En vivo, una base de datos detallada de setlists de casi todos los conciertos y giras de la historia.",
+  "dans la section Concerts / Live, une base de données approfondie de setlists pour presque chaque concert et tournée de l'histoire.",
+  "im Bereich Konzerte / Live, eine tiefgehende Datenbank mit Setlists für fast jedes Konzert und jede Tournee der Geschichte."
+ ],
+ "in Charity / Donations section, charity research group, publishes their research process online, and charges no fees.": [
+  "在慈善/捐赠板块，慈善研究小组，在线发布其研究过程，且不收取任何费用。",
+  "Charity / Donations セクションにて、研究プロセスをオンラインで公開している慈善研究グループで、手数料は一切かかりません。",
+  "Charity / Donations 섹션에서, 연구 과정을 온라인으로 공개하며 어떠한 비용도 청구하지 않는 자선 연구 그룹입니다.",
+  "en la sección de Caridad / Donaciones, un grupo de investigación benéfica que publica su proceso de investigación en línea y no cobra ninguna tarifa.",
+  "dans la section Charité / Dons, un groupe de recherche caritative qui publie son processus de recherche en ligne et ne facture aucun frais.",
+  "im Bereich Wohltätigkeit / Spenden, eine wohltätige Forschungsgruppe, die ihren Forschungsprozess online veröffentlicht und keine Gebühren erhebt."
+ ],
+ "next to Spicetify. Improved lyrics with very nice UI, not technically a star, but people seem to really like it so it felt worth mentioning.": [
+  "就在 Spicetify 旁边。改进了歌词并拥有非常漂亮的 UI，虽然技术上不是一个“星标”项目，但人们似乎非常喜欢，所以觉得值得一提。",
+  "Spicetify の隣にあります。非常に優れた UI で歌詞が改善されており、厳密には「スター」ではありませんが、非常に人気があるため、言及する価値があると感じました。",
+  "Spicetify 旁边。改进了歌词并拥有非常漂亮的 UI，虽然技术上不是一个“星标”项目，但人们似乎非常喜欢，所以觉得值得一提。",
+  "junto a Spicetify. Letras mejoradas con una interfaz de usuario muy agradable; técnicamente no es una estrella, pero a la gente parece gustarle mucho, así que valía la pena mencionarlo.",
+  "à côté de Spicetify. Paroles améliorées avec une très belle interface utilisateur ; techniquement ce n'est pas une étoile, mais les gens semblent beaucoup l'apprécier, donc cela valait la peine d'être mentionné.",
+  "direkt neben Spicetify. Verbesserte Songtexte mit einer sehr schönen Benutzeroberfläche; technisch gesehen kein „Star“, aber die Leute scheinen es wirklich zu mögen, daher war es erwähnenswert."
+ ],
+ "Removed AnimeKai (and yflix) as their": [
+  "移除了 AnimeKai (以及 yflix)，因为他们的",
+  "AnimeKai (および yflix) を削除しました。その理由は、彼らの",
+  "AnimeKai(및 yflix)를 제거했습니다. 그들의",
+  "Se eliminó AnimeKai (y yflix) ya que su",
+  "Suppression d'AnimeKai (et yflix) car leur",
+  "AnimeKai (und yflix) wurden entfernt, da deren"
+ ],
+ "and they're no longer able to continue the projects.": [
+  "并且他们已无法继续这些项目。",
+  "そして、彼らはもはやプロジェクトを継続することができません。",
+  "그리고 그들은 더 이상 프로젝트를 계속할 수 없습니다.",
+  "y ya no pueden continuar con los proyectos.",
+  "et ils ne sont plus en mesure de poursuivre les projets.",
+  "und sie nicht mehr in der Lage sind, die Projekte fortzuführen."
+ ],
+ "Removed Fluxy Repacks as they're": [
+  "移除了 Fluxy Repacks，因为它们在",
+  "Fluxy Repacksを削除しました。理由は、これらが",
+  "Fluxy Repacks를 제거했습니다. 이유는 이것들이",
+  "Se eliminaron Fluxy Repacks porque están en",
+  "Supprimé Fluxy Repacks car ils sont dans",
+  "Fluxy Repacks wurden entfernt, da sie in"
+ ],
+ "Removed AnimeTosho as they're shutting down.": [
+  "移除了 AnimeTosho，因为它们即将关闭。",
+  "AnimeToshoを削除しました。サービス終了のためです。",
+  "AnimeTosho를 제거했습니다. 서비스 종료 예정이기 때문입니다.",
+  "Se eliminó AnimeTosho porque va a cerrar.",
+  "Supprimé AnimeTosho car ils ferment bientôt.",
+  "AnimeTosho wurde entfernt, da sie den Betrieb einstellen."
+ ],
+ "in File Hosts. 10GB per file, no expiration, unlimited files.": [
+  "文件托管中。每个文件 10GB，永不过期，文件数量无限制。",
+  "ファイルホストに。ファイルごとに10GB、期限なし、ファイル数無制限。",
+  "파일 호스트에 있습니다. 파일당 10GB, 만료 없음, 파일 수 무제한.",
+  "en alojamientos de archivos. 10GB por archivo, sin vencimiento, archivos ilimitados.",
+  "dans les hébergeurs de fichiers. 10 Go par fichier, sans expiration, fichiers illimités.",
+  "in File Hosts. 10 GB pro Datei, keine Ablauffrist, unbegrenzte Dateien."
+ ],
+ "in Download Managers. Manager that is open-source, well-maintained, feature-rich, and nice to look at.": [
+  "下载管理器中。该管理器开源、维护良好、功能丰富且界面美观。",
+  "ダウンロードマネージャーに。オープンソースで、メンテナンスが行き届いており、多機能で見た目も良いマネージャー。",
+  "다운로드 매니저에 있습니다. 오픈 소스이며, 관리가 잘 되고, 기능이 풍부하며, 디자인이 보기 좋은 매니저입니다.",
+  "en gestores de descargas. Un gestor de código abierto, bien mantenido, rico en funciones y con un buen diseño.",
+  "dans les gestionnaires de téléchargement. Un gestionnaire open-source, bien entretenu, riche en fonctionnalités et esthétique.",
+  "in Download-Managern. Ein Open-Source-Manager, der gut gepflegt, funktionsreich und optisch ansprechend ist."
+ ],
+ "in Video Editors. Feature-rich editor that preserves quality/metadata for FFmpeg.": [
+  "视频编辑器中。功能丰富的编辑器，可为 FFmpeg 保留质量/元数据。",
+  "ビデオエディターに。FFmpegの品質/メタデータを保持する多機能エディター。",
+  "비디오 편집기에 있습니다. FFmpeg의 품질/메타데이터를 보존하는 기능이 풍부한 편집기입니다.",
+  "en editores de vídeo. Editor rico en funciones que preserva la calidad/metadatos para FFmpeg.",
+  "dans les éditeurs vidéo. Un éditeur riche en fonctionnalités qui préserve la qualité/métadonnées pour FFmpeg.",
+  "in Videobearbeitern. Ein funktionsreicher Editor, der Qualität/Metadaten für FFmpeg beibehält."
+ ],
+ "in Online Video Editors. Feature-rich and stands out a lot compared to similar options.": [
+  "在线视频编辑器中。功能丰富，与同类选项相比非常出众。",
+  "オンラインビデオエディターに。多機能で、類似のオプションと比較して非常に際立っています。",
+  "온라인 비디오 편집기에 있습니다. 기능이 풍부하며 유사한 옵션들과 비교했을 때 매우 돋보입니다.",
+  "en editores de vídeo online. Rico en funciones y destaca mucho en comparación con opciones similares.",
+  "dans les éditeurs vidéo en ligne. Riche en fonctionnalités et se démarque nettement des options similaires.",
+  "in Online-Videobearbeitungsprogrammen. Funktionsreich und hebt sich deutlich von ähnlichen Optionen ab."
+ ],
+ "in Sports Replays. Full classic football matches.": [
+  "体育赛事重播中。完整的经典足球比赛。",
+  "スポーツリプレイに。完全なクラシックサッカーの試合。",
+  "스포츠 리플레이에 있습니다. 전체 클래식 축구 경기.",
+  "en repeticiones deportivas. Partidos de fútbol clásicos completos.",
+  "dans les rediffusions sportives. Matchs de football classiques complets.",
+  "in Sport-Wiederholungen. Komplette klassische Fußballspiele."
+ ],
+ "in GeoGuessr Games. Seems to stand out compared to similar options.": [
+  "GeoGuessr 游戏中。与同类选项相比似乎非常出众。",
+  "GeoGuessrゲームに。類似のオプションと比較して際立っているようです。",
+  "GeoGuessr 게임에 있습니다. 유사한 옵션들과 비교했을 때 매우 돋보이는 것 같습니다.",
+  "en juegos de GeoGuessr. Parece destacar en comparación con opciones similares.",
+  "dans les jeux GeoGuessr. Semble se démarquer par rapport aux options similaires.",
+  "in GeoGuessr-Spielen. Scheint sich von ähnlichen Optionen abzuheben."
  ]
 }
