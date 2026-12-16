@@ -135206,5 +135206,325 @@
   "Se eliminó PDF Drive en Sitios de PDF ya que las descargas ya no funcionan.",
   "Suppression de PDF Drive dans les sites PDF car les téléchargements ne fonctionnent plus.",
   "PDF Drive wurde in PDF-Seiten entfernt, da Downloads nicht mehr funktionieren."
+ ],
+ "Removed TronScript in Debloaters. Some people consider it": [
+  "在 Debloaters 中移除了 TronScript。有些人认为",
+  "Debloaters から TronScript を削除しました。一部の人々は",
+  "Debloaters 中的 TronScript 已移除。有些人认为",
+  "Se eliminó TronScript en Debloaters. Algunas personas consideran que",
+  "Suppression de TronScript dans Debloaters. Certaines personnes considèrent que",
+  "In Debloaters wurde TronScript entfernt. Einige Leute finden, dass"
+ ],
+ "Removed Poe in AI Chatbots as it's now limited to 10 daily messages (or 100 in some countries).": [
+  "在 AI Chatbots 中移除了 Poe，因为它现在每天限制 10 条消息（某些国家为 100 条）。",
+  "AI Chatbots から Poe を削除しました。現在は1日10メッセージ（一部の国では100メッセージ）に制限されているためです。",
+  "AI Chatbots 中的 Poe 已移除，因为它现在每天限制 10 条消息（某些国家为 100 条）。",
+  "Se eliminó Poe en AI Chatbots ya que ahora está limitado a 10 mensajes diarios (o 100 en algunos países).",
+  "Suppression de Poe dans AI Chatbots car il est désormais limité à 10 messages par jour (ou 100 dans certains pays).",
+  "Poe wurde in AI Chatbots entfernt, da es nun auf 10 Nachrichten täglich begrenzt ist (oder 100 in einigen Ländern)."
+ ],
+ "Removed the \"Everything I Know\" wiki from Indexes as they've gone": [
+  "从 Indexes 中移除了 \"Everything I Know\" wiki，因为它们已经失效了",
+  "Indexes から \"Everything I Know\" wiki を削除しました。サイトが閉鎖されたためです。",
+  "从 Indexes 中移除了 \"Everything I Know\" wiki，因为它们已失效",
+  "Se eliminó la wiki \"Everything I Know\" de Indexes ya que han desaparecido",
+  "Suppression du wiki \"Everything I Know\" des Indexes car ils ont disparu",
+  "Die „Everything I Know“-Wiki wurde aus den Indexes entfernt, da sie nicht mehr existieren"
+ ],
+ "You can get around it by blocking the overlay, but we're not interested in sending traffic their way anymore.": [
+  "你可以通过阻止叠加层来绕过它，但我们不再有兴趣为他们引流了。",
+  "オーバーレイをブロックすることで回避できますが、これ以上彼らにトラフィックを送るつもりはありません。",
+  "你可以通过阻止叠加层来绕过它，但我们不再有兴趣为他们引流了。",
+  "Puedes evitarlo bloqueando la superposición, pero ya no nos interesa enviarles tráfico.",
+  "Vous pouvez contourner cela en bloquant la superposition, mais nous ne souhaitons plus leur envoyer de trafic.",
+  "Man kann dies umgehen, indem man das Overlay blockiert, aber wir sind nicht länger daran interessiert, Traffic zu ihnen zu senden."
+ ],
+ "Unstarred 1337x and added a": [
+  "取消了 1337x 的收藏，并添加了一个",
+  "1337x のスターを外し、新たに〜を追加しました",
+  "取消了 1337x 的收藏，并添加了一个",
+  "Se quitó la estrella a 1337x y se añadió un",
+  "Retrait de l'étoile de 1337x et ajout d'un",
+  "1337x wurde von den Favoriten entfernt und ein wurde hinzugefügt"
+ ],
+ "to avoid software / games, as they've had issues with malware, including a torrent that was up for days after being reported. They did remove it eventually and": [
+  "以避免软件/游戏，因为它们曾出现过恶意软件问题，包括一个在被举报后仍挂载了数天的种子。他们最终还是删除了它，并且",
+  "ソフトウェア/ゲームを避けるためです。マルウェアの問題が発生しており、報告後も数日間公開され続けた torrent もありました。最終的に削除されましたが、",
+  "以避免软件/游戏，因为它们曾出现过恶意软件问题，包括一个在被举报后仍挂载了数天的种子。他们最终还是删除了它，并且",
+  "para evitar software / juegos, ya que han tenido problemas con malware, incluyendo un torrent que estuvo activo durante días después de ser reportado. Finalmente lo eliminaron y",
+  "pour éviter les logiciels / jeux, car ils ont eu des problèmes de malwares, notamment un torrent qui est resté en ligne plusieurs jours après avoir été signalé. Ils l'ont finalement supprimé et",
+  "um Software / Spiele zu vermeiden, da es Probleme mit Malware gab, einschließlich eines Torrents, der nach der Meldung noch tagelang online war. Sie haben ihn schließlich entfernt und"
+ ],
+ "to the situation, so we feel it would be unfair to remove their site entirely. Our hope is that 1337x acts quicker in the future, avoids situations like this, and begins to earn trust back from people over time.": [
+  "对这种情况的处理，所以我们觉得完全移除他们的网站是不公平的。我们希望 1337x 未来能行动更快，避免此类情况，并随着时间的推移重新赢得人们的信任。",
+  "状況に対処しており、サイトを完全に削除するのは不公平だと感じています。1337x が将来より迅速に対応し、このような事態を避け、時間をかけて信頼を取り戻すことを願っています。",
+  "对这种情况的处理，所以我们觉得完全移除他们的网站是不公平的。我们希望 1337x 未来能行动更快，避免此类情况，并随着时间的推移重新赢得人们的信任。",
+  "ante la situación, por lo que consideramos que sería injusto eliminar su sitio por completo. Nuestra esperanza es que 1337x actúe más rápido en el futuro, evite situaciones como esta y comience a ganarse de nuevo la confianza de la gente con el tiempo.",
+  "face à la situation, nous pensons qu'il serait injuste de supprimer entièrement leur site. Nous espérons que 1337x agira plus rapidement à l'avenir, évitera de telles situations et commencera à regagner la confiance des gens au fil du temps.",
+  "in Bezug auf die Situation, daher fühlen wir, dass es unfair wäre, ihre Seite vollständig zu entfernen. Wir hoffen, dass 1337x in Zukunft schneller handelt, Situationen wie diese vermeidet und mit der Zeit wieder das Vertrauen der Menschen gewinnt."
+ ],
+ "September 2024 updates • Sep 1": [
+  "2024年9月更新 • 9月1日",
+  "2024年9月アップデート • 9月1日",
+  "2024年9月更新 • 9月1日",
+  "Actualizaciones de septiembre de 2024 • 1 de sep",
+  "Mises à jour de septembre 2024 • 1 sept.",
+  "September 2024 Updates • 1. Sep"
+ ],
+ "Made": [
+  "已制作",
+  "已制作",
+  "作成済み",
+  "Hecho",
+  "Fait",
+  "Erstellt"
+ ],
+ "to our site and feedback system. All pages are now": [
+  "至我们的网站和反馈系统。所有页面现在都",
+  "私たちのサイトとフィードバックシステムに。すべてのページは現在",
+  "저희 사이트와 피드백 시스템에. 모든 페이지는 이제",
+  "a nuestro sitio y sistema de comentarios. Todas las páginas ahora están",
+  "à notre site et système de commentaires. Toutes les pages sont maintenant",
+  "zu unserer Website und unserem Feedback-System. Alle Seiten sind jetzt"
+ ],
+ "on the front page, feedback can now be": [
+  "在首页，反馈现在可以",
+  "フロントページで、フィードバックは現在",
+  "메인 페이지에서, 피드백은 이제",
+  "en la página principal, los comentarios ahora pueden",
+  "sur la page d'accueil, les commentaires peuvent désormais",
+  "auf der Startseite können Feedback nun"
+ ],
+ "have been added for Discord, Telegram, Reddit, Git, etc.": [
+  "已为 Discord, Telegram, Reddit, Git 等添加",
+  "Discord, Telegram, Reddit, Git などに追加されました",
+  "Discord, Telegram, Reddit, Git 등에 추가되었습니다",
+  "se han añadido para Discord, Telegram, Reddit, Git, etc.",
+  "ont été ajoutés pour Discord, Telegram, Reddit, Git, etc.",
+  "für Discord, Telegram, Reddit, Git usw. hinzugefügt worden"
+ ],
+ "to add all of FMHY to your bookmarks.": [
+  "将所有 FMHY 添加到您的书签中。",
+  "すべての FMHY をブックマークに追加してください。",
+  "모든 FMHY를 북마크에 추가하세요.",
+  "para añadir todo FMHY a sus marcadores.",
+  "pour ajouter tout FMHY à vos favoris.",
+  "um alles von FMHY zu Ihren Lesezeichen hinzuzufügen."
+ ],
+ "Added subsections to Minecraft Tools:": [
+  "为 Minecraft Tools 添加了子章节：",
+  "Minecraft Tools にサブセクションを追加しました：",
+  "Minecraft Tools에 하위 섹션을 추가했습니다:",
+  "Se agregaron subsecciones a Minecraft Tools:",
+  "Ajout de sous-sections à Minecraft Tools :",
+  "Unterabschnitte zu Minecraft Tools hinzugefügt:"
+ ],
+ "sections to AI.": [
+  "为 AI 添加了章节。",
+  "AI にセクションを追加しました。",
+  "AI에 섹션을 추가했습니다.",
+  "se agregaron secciones a AI.",
+  "ajout de sections à AI.",
+  "Abschnitte zu AI hinzugefügt."
+ ],
+ "iOS) sections to Mobile.": [
+  "为 Mobile (iOS) 添加了章节。",
+  "Mobile (iOS) にセクションを追加しました。",
+  "Mobile (iOS)에 섹션을 추가했습니다.",
+  "se agregaron secciones a Mobile (iOS).",
+  "ajout de sections à Mobile (iOS).",
+  "Abschnitte zu Mobile (iOS) hinzugefügt."
+ ],
+ "sections to Code Editors.": [
+  "将部分内容移至 Code Editors。",
+  "部分内容移至 Code Editors。",
+  "부분을 Code Editors로 이동.",
+  "secciones a Code Editors.",
+  "sections vers Code Editors.",
+  "Abschnitte zu Code Editors."
+ ],
+ "section to File Tools.": [
+  "部分内容移至 File Tools。",
+  "部分内容移至 File Tools。",
+  "부분을 File Tools로 이동.",
+  "sección a File Tools.",
+  "section vers File Tools.",
+  "Abschnitt zu File Tools."
+ ],
+ "section in Edu Tools.": [
+  "部分内容位于 Edu Tools。",
+  "部分内容位于 Edu Tools。",
+  "Edu Tools의 부분.",
+  "sección en Edu Tools.",
+  "section dans Edu Tools.",
+  "Abschnitt in Edu Tools."
+ ],
+ "Split Audiobooks into": [
+  "将有声读物拆分为",
+  "オーディオブックを分割して",
+  "오디오북을 다음으로 분할:",
+  "Dividir audiolibros en",
+  "Diviser les livres audio en",
+  "Hörbücher aufteilen in"
+ ],
+ "Made the FMHY site logo easier to switch (click it 5 times).": [
+  "使 FMHY 网站 Logo 更容易切换（点击 5 次）。",
+  "FMHYサイトのロゴを切り替えやすくしました（5回クリック）。",
+  "FMHY 사이트 로고를 더 쉽게 전환할 수 있게 했습니다 (5번 클릭).",
+  "Se hizo más fácil cambiar el logo del sitio FMHY (haz clic 5 veces).",
+  "Rendu le logo du site FMHY plus facile à changer (cliquez 5 fois).",
+  "Das FMHY-Website-Logo lässt sich nun leichter wechseln (5-mal klicken)."
+ ],
+ "Our filterlist has been moved to": [
+  "我们的过滤列表已移至",
+  "私たちのフィルターリストは以下に移動しました",
+  "저희 필터 리스트가 다음으로 이동되었습니다",
+  "Nuestra lista de filtros se ha movido a",
+  "Notre liste de filtres a été déplacée vers",
+  "Unsere Filterliste wurde verschoben nach"
+ ],
+ "and our markdown page to": [
+  "我们的 Markdown 页面也移至",
+  "私たちのmarkdownページも以下に移動しました",
+  "저희 마크다운 페이지도 다음으로 이동되었습니다",
+  "y nuestra página de markdown a",
+  "et notre page markdown vers",
+  "und unsere Markdown-Seite nach"
+ ],
+ "in Ebook Sites. Promising book site with a solid UI and community.": [
+  "在 Ebook Sites 中。拥有出色 UI 和社区的潜力巨大的图书网站。",
+  "Ebook Sites 内。UIがしっかりしており、コミュニティもある有望なブックサイト。",
+  "Ebook Sites 내. 탄탄한 UI와 커뮤니티를 갖춘 유망한 도서 사이트.",
+  "en Ebook Sites. Un sitio de libros prometedor con una interfaz sólida y comunidad.",
+  "dans Ebook Sites. Un site de livres prometteur avec une interface solide et une communauté.",
+  "in Ebook Sites. Vielversprechende Buchseite mit solider UI und Community."
+ ],
+ "in FOSS APKs. Open-source F-Droid client some like more than the official.": [
+  "在 FOSS APK 中。有些人更喜欢开源的 F-Droid 客户端而非官方客户端。",
+  "FOSS APK 内。一部开源的 F-Droid 客户端，有些人比官方的更喜欢它。",
+  "FOSS APK 内。一部开源の F-Droid クライアント、公式よりも好む人もいる。",
+  "en APKs de FOSS. Algunos prefieren el cliente de código abierto F-Droid al oficial.",
+  "dans les APK FOSS. Certains préfèrent le client open-source F-Droid au client officiel.",
+  "in FOSS APKs. Einige bevorzugen den Open-Source F-Droid Client gegenüber dem offiziellen."
+ ],
+ "in Adblocking. Removes Nitro / Boost ads from Discord.": [
+  "在广告拦截方面。移除 Discord 中的 Nitro / Boost 广告。",
+  "在广告拦截方面。移除 Discord 中的 Nitro / Boost 广告。",
+  "広告ブロックにおいて。Discord から Nitro / Boost 広告を削除します。",
+  "en el bloqueo de anuncios. Elimina los anuncios de Nitro / Boost de Discord.",
+  "dans le blocage de publicités. Supprime les publicités Nitro / Boost de Discord.",
+  "im Adblocking. Entfernt Nitro / Boost-Anzeigen von Discord."
+ ],
+ "in Tab Managers. Useful open-source tab manager / bookmark manager.": [
+  "在标签页管理器方面。实用的开源标签页管理器 / 书签管理器。",
+  "在标签页管理器方面。实用的开源标签页管理器 / 书签管理器。",
+  "タブマネージャーにおいて。便利なオープンソースのタブマネージャー / ブックマークマネージャー。",
+  "en Gestores de pestañas. Útil gestor de pestañas / gestor de marcadores de código abierto.",
+  "dans les gestionnaires d'onglets. Pratique gestionnaire d'onglets / gestionnaire de favoris open-source.",
+  "in Tab-Managern. Nützlicher Open-Source-Tab-Manager / Lesezeichen-Manager."
+ ],
+ "in AI Image Gen. Good quality and currently unlimited.": [
+  "在 AI 图像生成方面。质量良好且目前无限制。",
+  "在 AI 图像生成方面。质量良好且目前无限制。",
+  "AI 画像生成において。高品質で、現在は無制限です。",
+  "en Generación de imágenes por IA. Buena calidad y actualmente ilimitado.",
+  "dans la génération d'images par IA. Bonne qualité et actuellement illimité.",
+  "in KI-Bildgenerierung. Gute Qualität und derzeit unbegrenzt."
+ ],
+ "in AI Search Engines. Fast, free, unlimited AI search.": [
+  "在 AI 搜索引擎方面。快速、免费、无限制的 AI 搜索。",
+  "在 AI 搜索引擎方面。快速、免费、无限制的 AI 搜索。",
+  "AI 検索エンジンにおいて。高速、無料、無制限の AI 検索。",
+  "en Motores de búsqueda de IA. Búsqueda de IA rápida, gratuita e ilimitada.",
+  "dans les moteurs de recherche IA. Recherche IA rapide, gratuite et illimitée.",
+  "in KI-Suchmaschinen. Schnelle, kostenlose, unbegrenzte KI-Suche."
+ ],
+ "in Fanfiction Sites. Popular and extensive archive of fanfiction.": [
+  "在同人小说网站方面。受欢迎且内容丰富的同人小说存档。",
+  "在同人小说网站方面。受欢迎且内容丰富的同人小说存档。",
+  "二次創作サイトにおいて。人気があり、広範な二次創作アーカイブ。",
+  "en sitios de Fanfiction. Archivo de fanfiction popular y extenso.",
+  "dans les sites de Fanfiction. Archives de fanfiction populaires et étendues.",
+  "in Fanfiction-Seiten. Beliebtes und umfangreiches Fanfiction-Archiv."
+ ],
+ "Android) in Telegram Clients. Simple, ad-free, feature-rich clients.": [
+  "Android) 在 Telegram 客户端中。简单、无广告、功能丰富的客户端。",
+  "Android) 在 Telegram 客户端中。简单、无广告、功能丰富的客户端。",
+  "Android) Telegram クライアントにおいて。シンプルで広告がなく、機能豊富なクライアント。",
+  "Android) en clientes de Telegram. Clientes sencillos, sin anuncios y con muchas funciones.",
+  "Android) dans les clients Telegram. Clients simples, sans publicité et riches en fonctionnalités.",
+  "Android) in Telegram-Clients. Einfache, werbefreie und funktionsreiche Clients."
+ ],
+ "in Royalty Free Music. Popular library for free music.": [
+  "在免版税音乐方面。受欢迎的免费音乐库。",
+  "在免版税音乐方面。受欢迎的免费音乐库。",
+  "ロイヤリティフリー音楽において。無料音楽の人気のライブラリ。",
+  "en música libre de regalías. Biblioteca popular de música gratuita.",
+  "dans la musique libre de droits. Bibliothèque populaire de musique gratuite.",
+  "in lizenzfreier Musik. Beliebte Bibliothek für kostenlose Musik."
+ ],
+ "in Android Internet. Open-source mobile mail client.": [
+  "在 Android 网络。开源移动邮件客户端。",
+  "Android インターネット。オープンソースのモバイルメールクライアント。",
+  "Android 인터넷. 오픈 소스 모바일 메일 클라이언트.",
+  "en Android Internet. Cliente de correo móvil de código abierto.",
+  "en Android Internet. Client de messagerie mobile open source.",
+  "in Android Internet. Open-Source-Mobile-Mail-Client."
+ ],
+ "in Game Optimization. Powerful upscaling with frame generation for all GPUs.": [
+  "在 游戏优化。强大的带帧生成的全 GPU 缩放技术。",
+  "ゲーム最適化。フレーム生成による強力なアップスケーリングをすべてのGPUで提供。",
+  "게임 최적화. 모든 GPU를 위한 프레임 생성을 포함한 강력한 업스케일링.",
+  "en Optimización de juegos. Escalado potente con generación de fotogramas para todas las GPU.",
+  "en Optimisation de jeux. Mise à l'échelle puissante avec génération de trames pour tous les GPU.",
+  "in Spieleoptimierung. Leistungsstarkes Upscaling mit Frame-Generation für alle GPUs."
+ ],
+ "in Keyboard Tools. Keyboard hotkeys for lots of different apps.": [
+  "在 键盘工具。适用于多种不同应用的键盘热键。",
+  "キーボードツール。多くの異なるアプリで使用できるキーボードホットキー。",
+  "키보드 도구. 다양한 앱을 위한 키보드 단축키.",
+  "en Herramientas de teclado. Teclas de acceso rápido para muchas aplicaciones diferentes.",
+  "en Outils de clavier. Raccourcis clavier pour de nombreuses applications différentes.",
+  "in Tastatur-Tools. Tastatur-Hotkeys für viele verschiedene Apps."
+ ],
+ "in Stremio Tools. Helpful guides to use Stremio.": [
+  "在 Stremio 工具。使用 Stremio 的实用指南。",
+  "Stremio ツール。Stremioを使用するための役立つガイド。",
+  "Stremio 도구. Stremio 사용을 위한 유용한 가이드.",
+  "en Herramientas de Stremio. Guías útiles para usar Stremio.",
+  "en Outils Stremio. Guides utiles pour utiliser Stremio.",
+  "in Stremio-Tools. Hilfreiche Anleitungen zur Nutzung von Stremio."
+ ],
+ "Said goodbye to both Fmovies and Aniwave.": [
+  "告别 Fmovies 和 Aniwave。",
+  "Fmovies と Aniwave の両方にさよなら。",
+  "Fmovies와 Aniwave 모두 작별을 고했습니다.",
+  "Dile adiós tanto a Fmovies como a Aniwave.",
+  "Adieu à Fmovies et Aniwave.",
+  "Verabschiedet euch von Fmovies und Aniwave."
+ ],
+ "Removed SusFlix as it's been down for over a week.": [
+  "移除了 SusFlix，因为它已经宕机超过一周了。",
+  "SusFlix は1週間以上ダウンしているため削除されました。",
+  "SusFlix가 일주일 이상 다운되어 제거되었습니다.",
+  "Se eliminó SusFlix ya que ha estado caído por más de una semana.",
+  "Suppression de SusFlix car il est hors service depuis plus d'une semaine.",
+  "SusFlix wurde entfernt, da es seit über einer Woche offline ist."
+ ],
+ "Removed Lantern as its limit is low (250mb daily) and it's closed-source.": [
+  "移除了 Lantern，因为其限制较低（每天 250mb）且是闭源的。",
+  "Lantern は制限が低く（1日250MB）、クローズドソースであるため削除されました。",
+  "Lantern은 제한이 낮고(일일 250mb) 폐쇄 소스이기 때문에 제거되었습니다.",
+  "Se eliminó Lantern ya que su límite es bajo (250 MB diarios) y es de código cerrado.",
+  "Suppression de Lantern car sa limite est faible (250 Mo par jour) et il est propriétaire.",
+  "Lantern wurde entfernt, da das Limit niedrig ist (250 MB täglich) und es Closed-Source ist."
+ ],
+ "Removed Lexica as they're removing the free tier.": [
+  "移除了 Lexica，因为他们正在取消免费层级。",
+  "Lexica は無料プランを廃止するため削除されました。",
+  "Lexica가 무료 티어를 제거하고 있어 제거되었습니다.",
+  "Se eliminó Lexica ya que están eliminando el nivel gratuito.",
+  "Suppression de Lexica car ils suppriment l'offre gratuite.",
+  "Lexica wurde entfernt, da sie den kostenlosen Tarif einstellen."
  ]
 }
