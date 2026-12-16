@@ -134822,5 +134822,389 @@
   "Actualizaciones de la Wiki",
   "Mises à jour du Wiki",
   "Wiki-Updates"
+ ],
+ "Added the": [
+  "添加了",
+  "追加了",
+  "추가됨",
+  "Se agregó",
+  "Ajout de",
+  "Hinzugefügt wurde"
+ ],
+ "in Educational Skills, 3D interactive guides to learn how to tie any knot.": [
+  "在教育技能中，增加了3D互动指南，用于学习如何打任何结。",
+  "教育スキルに、あらゆる結び方を学ぶための3Dインタラクティブガイドを追加。",
+  "교육 기술 섹션에 어떤 매듭이든 묶는 법을 배우는 3D 인터랙티브 가이드를 추가했습니다.",
+  "En Habilidades Educativas, guías interactivas en 3D para aprender a hacer cualquier nudo.",
+  "Dans Compétences Éducatives, des guides interactifs en 3D pour apprendre à faire n'importe quel nœud.",
+  "In den Bereich Bildungsfähigkeiten wurden 3D-interaktive Anleitungen hinzugefügt, um zu lernen, wie man jeden Knoten bindet."
+ ],
+ "in Specialized Chatbots, AI Search Engine, that gives unlimited Gemini 3.": [
+  "在专业聊天机器人中，增加了AI搜索引擎，可提供无限次的Gemini 3。",
+  "専門チャットボットに、無制限のGemini 3を利用できるAI検索エンジンを追加。",
+  "전문 챗봇 섹션에 무제한 Gemini 3를 제공하는 AI 검색 엔진을 추가했습니다.",
+  "En Chatbots Especializados, un motor de búsqueda de IA que ofrece Gemini 3 ilimitado.",
+  "Dans Chatbots Spécialisés, un moteur de recherche IA qui offre Gemini 3 illimité.",
+  "Im Bereich Spezialisierte Chatbots wurde eine KI-Suchmaschine hinzugefügt, die unbegrenztes Gemini 3 bietet."
+ ],
+ "in Censorship Bypass section, worldwide censorship circumvention discussion, chats take place within the GitHub issue section.": [
+  "在绕过审查部分，增加了全球范围内的审查规避讨论，聊天在GitHub issue部分进行。",
+  "検閲回避セクションに、世界的な検閲回避に関する議論を追加。チャットはGitHubのissueセクション内で行われます。",
+  "검열 우회 섹션에 전 세계적인 검열 우회 토론을 추가했으며, 채팅은 GitHub issue 섹션 내에서 이루어집니다.",
+  "En la sección de Evasión de Censura, discusiones sobre la elusión de la censura mundial; los chats se llevan a cabo dentro de la sección de issues de GitHub.",
+  "Dans la section Contournement de la Censure, discussions mondiales sur le contournement de la censure ; les discussions ont lieu dans la section des issues de GitHub.",
+  "Im Bereich Umgehung der Zensur wurden weltweite Diskussionen zur Umgehung der Zensur hinzugefügt; die Chats finden im GitHub-Issue-Bereich statt."
+ ],
+ "in VPN Servers, WireGuard Mesh similar to Tailscale, except its open-source, self-hostable, and has a web UI.": [
+  "在VPN服务器中，增加了类似于Tailscale的WireGuard Mesh，不同之处在于它是开源的、可自托管的，并且拥有Web UI。",
+  "VPNサーバーに、Tailscaleに似たWireGuard Meshを追加。ただし、オープンソースでセルフホスト可能、かつWeb UIを備えています。",
+  "VPN 서버에 Tailscale과 유사한 WireGuard Mesh를 추가했습니다. 오픈 소스이며, 자체 호스팅이 가능하고, 웹 UI를 제공합니다.",
+  "En Servidores VPN, WireGuard Mesh similar a Tailscale, excepto que es de código abierto, se puede auto-alojar y tiene una interfaz web.",
+  "Dans les Serveurs VPN, WireGuard Mesh similaire à Tailscale, à l'exception qu'il est open-source, auto-hébergeable et possède une interface Web.",
+  "Bei den VPN-Servern wurde WireGuard Mesh hinzugefügt, ähnlich wie Tailscale, jedoch Open-Source, selbst hostbar und mit Web-UI."
+ ],
+ "Starred two": [
+  "星标了两个",
+  "2つをスター登録",
+  "2개를 즐겨찾기함",
+  "Marcados con estrella dos",
+  "Ajouté en favori deux",
+  "Zwei wurden markiert"
+ ],
+ "instances in RSS Readers (rss.fmhy + Prodottoinrete), its customizable, web-based, and allows unlimited feeds.": [
+  "RSS阅读器中的实例 (rss.fmhy + Prodottoinrete)，它是可定制的、基于Web的，并允许无限的订阅源。",
+  "RSSリーダーのインスタンス (rss.fmhy + Prodottoinrete)。カスタマイズ可能でWebベース、無制限のフィードが利用可能です。",
+  "RSS 리더 인스턴스 (rss.fmhy + Prodottoinrete)로, 커스터마이징이 가능하고 웹 기반이며 무제한 피드를 허용합니다.",
+  "instancias en RSS Readers (rss.fmhy + Prodottoinrete), es personalizable, basado en la web y permite feeds ilimitados.",
+  "instances dans les lecteurs RSS (rss.fmhy + Prodottoinrete), elles sont personnalisables, basées sur le Web et permettent des flux illimités.",
+  "Instanzen in RSS-Readern (rss.fmhy + Prodottoinrete), sie sind anpassbar, webbasiert und erlauben unbegrenzte Feeds."
+ ],
+ "Removed Duolingo as it has bad privacy, and has gained a rep for being a poor way to learn a language.": [
+  "移除了Duolingo，因为它隐私保护较差，并且因其学习语言的方式效果不佳而声誉不佳。",
+  "プライバシー保護に問題があり、言語学習方法として不十分であるという評判があるため、Duolingoを削除。",
+  "Duolingo를 제거했습니다. 개인정보 보호가 취약하고 언어를 배우는 방법으로서 좋지 않다는 평판을 얻었기 때문입니다.",
+  "Se eliminó Duolingo ya que tiene una mala privacidad y ha ganado reputación por ser una forma deficiente de aprender un idioma.",
+  "Suppression de Duolingo car il présente de mauvaises pratiques de confidentialité et a acquis la réputation d'être un mauvais moyen d'apprendre une langue.",
+  "Duolingo wurde entfernt, da es eine schlechte Privatsphäre hat und einen Ruf als schlechte Methode zum Sprachenlernen erworben hat."
+ ],
+ "Removed Pollinations from AI sections as they're restricting their best models to paid users only now.": [
+  "从 AI 部分移除了 Pollinations，因为他们现在正将最好的模型仅限制给付费用户。",
+  "AI セクションから Pollinations を削除しました。現在、最高のモデルが有料ユーザーのみに制限されているためです。",
+  "AI 섹션에서 Pollinations를 제거했습니다. 현재 최고의 모델을 유료 사용자에게만 제한하고 있기 때문입니다.",
+  "Se eliminó Pollinations de las secciones de IA, ya que ahora están restringiendo sus mejores modelos solo a usuarios de pago.",
+  "Retrait de Pollinations des sections IA car ils limitent désormais leurs meilleurs modèles aux seuls utilisateurs payants.",
+  "Pollinations wurde aus den KI-Bereichen entfernt, da sie ihre besten Modelle nun nur noch zahlenden Nutzern vorbehalten."
+ ],
+ "Split Finance / Market into": [
+  "将 Finance / Market 拆分为",
+  "Finance / Market を以下に分割しました：",
+  "Finance / Market을 다음으로 분할했습니다:",
+  "Dividió Finance / Market en",
+  "Division de Finance / Market en",
+  "Finance / Market wurde aufgeteilt in"
+ ],
+ "TY to @Dan + @ForestBlade for doing this.": [
+  "感谢 @Dan + @ForestBlade 的协助。",
+  "@Dan + @ForestBlade さん、ありがとうございます。",
+  "@Dan + @ForestBlade 님, 감사합니다.",
+  "Gracias a @Dan + @ForestBlade por hacer esto.",
+  "Merci à @Dan + @ForestBlade pour cela.",
+  "Danke an @Dan + @ForestBlade für die Umsetzung."
+ ],
+ "and moved out of Storage into Educational. TY to @Dan + @Draven for doing this.": [
+  "并从 Storage 移至 Educational。感谢 @Dan + @Draven 的协助。",
+  "Storage から Educational に移動しました。@Dan + @Draven さん、ありがとうございます。",
+  "Storage에서 Educational으로 이동했습니다. @Dan + @Draven 님, 감사합니다.",
+  "y se movió de Storage a Educational. Gracias a @Dan + @Draven por hacer esto.",
+  "et déplacé de Storage vers Educational. Merci à @Dan + @Draven pour cela.",
+  "und von Storage nach Educational verschoben. Danke an @Dan + @Draven für die Umsetzung."
+ ],
+ "Moved theme picker to": [
+  "将主题选择器移至",
+  "テーマピッカーを以下に移動しました：",
+  "테마 선택기를 다음으로 이동했습니다:",
+  "Movió el selector de temas a",
+  "Déplacement du sélecteur de thème vers",
+  "Theme-Picker wurde verschoben nach"
+ ],
+ "made Halloween preset a permanent option, and made": [
+  "将 Halloween 预设设为永久选项，并使",
+  "Halloween プリセットを常設オプションにし、",
+  "Halloween 프리셋을 영구 옵션으로 만들고,",
+  "hizo que el ajuste preestablecido de Halloween fuera una opción permanente, y convirtió",
+  "a fait du préréglage Halloween une option permanente, et a rendu",
+  "Halloween-Preset als permanente Option hinzugefügt und"
+ ],
+ "to the sites UI. TY to @bread + @Saber for these changes.": [
+  "移至网站 UI。感谢 @bread + @Saber 的这些更改。",
+  "サイトの UI に移動しました。@bread + @Saber さん、これらの変更をありがとうございます。",
+  "사이트 UI로 이동했습니다. @bread + @Saber 님의 이러한 변경에 감사드립니다.",
+  "a la interfaz de usuario del sitio. Gracias a @bread + @Saber por estos cambios.",
+  "à l'interface utilisateur du site. Merci à @bread + @Saber pour ces changements.",
+  "in das Website-UI verschoben. Danke an @bread + @Saber für diese Änderungen."
+ ],
+ "in iOS iPAs, lots of apps, custom sources and clean UI.": [
+  "iOS iPAs 中，包含大量应用、自定义源和简洁的 UI。",
+  "iOS iPAs に搭載。多くのアプリ、カスタムソース、クリーンな UI。",
+  "iOS iPAs 中，包含大量应用、自定义源和简洁的 UI。",
+  "en iPAs de iOS, muchas aplicaciones, fuentes personalizadas y una interfaz limpia.",
+  "dans les IPA iOS, de nombreuses applications, des sources personnalisées et une interface épurée.",
+  "in iOS-IPAs, viele Apps, benutzerdefinierte Quellen und ein sauberes UI."
+ ],
+ "in E-Reader Tools, customizable ebook management app with converter, editor, reader, & more.": [
+  "在电子阅读器工具中，一款带有转换器、编辑器、阅读器等功能的自定义电子书管理应用。",
+  "E-Reader Toolsにて、コンバーター、エディター、リーダーなどを備えたカスタマイズ可能な電子書籍管理アプリ。",
+  "E-Reader Tools에서, 컨버터, 편집기, 리더 등을 갖춘 맞춤형 eBook 관리 앱.",
+  "en E-Reader Tools, una aplicación de gestión de libros electrónicos personalizable con convertidor, editor, lector y más.",
+  "dans E-Reader Tools, une application de gestion d'ebooks personnalisable avec convertisseur, éditeur, lecteur, et plus encore.",
+  "in E-Reader Tools, eine anpassbare E-Book-Management-App mit Konverter, Editor, Reader & mehr."
+ ],
+ "in Roblox Tools as its similar to Bloxstrap but seems to be better maintained.": [
+  "在 Roblox 工具中，因为它类似于 Bloxstrap 但似乎维护得更好。",
+  "Roblox Toolsにて、Bloxstrapに似ているが、より適切にメンテナンスされているようだ。",
+  "Roblox Tools에서, Bloxstrap와 유사하지만 더 잘 관리되는 것으로 보임.",
+  "en Roblox Tools, ya que es similar a Bloxstrap pero parece estar mejor mantenido.",
+  "dans Roblox Tools, car elle est similaire à Bloxstrap mais semble mieux maintenue.",
+  "in Roblox Tools, da sie Bloxstrap ähnlich ist, aber scheinbar besser gepflegt wird."
+ ],
+ "in Concerts / Live Shows, popular intimate live performance series launched by NPR in 2008, has over 1000+ shows.": [
+  "在音乐会 / 现场演出中，由 NPR 于 2008 年推出的热门亲密现场表演系列，拥有超过 1000 场演出。",
+  "Concerts / Live Showsにて、2008年にNPRによって開始された人気の親密なライブパフォーマンスシリーズで、1000以上の公演がある。",
+  "Concerts / Live Shows에서, 2008년 NPR이 시작한 인기 있는 친밀한 라이브 공연 시리즈로, 1000개 이상의 공연을 보유하고 있음.",
+  "en Concerts / Live Shows, una popular serie de actuaciones en vivo íntimas lanzada por NPR en 2008, con más de 1000 espectáculos.",
+  "dans Concerts / Live Shows, une populaire série de performances en direct intimistes lancée par NPR en 2008, avec plus de 1000 spectacles.",
+  "in Concerts / Live Shows, eine beliebte, intime Live-Performance-Reihe, die 2008 von NPR ins Leben gerufen wurde, mit über 1000 Shows."
+ ],
+ "in Concerts / Live Shows, huge, well maintained database of DJ sets, radio shows and mixes.": [
+  "在音乐会 / 现场演出中，庞大且维护良好的 DJ set、广播节目和混音数据库。",
+  "Concerts / Live Showsにて、DJセット、ラジオ番組、ミックスの巨大でよく整備されたデータベース。",
+  "Concerts / Live Shows에서, DJ 세트, 라디오 프로그램 및 믹스의 거대하고 잘 관리되는 데이터베이스.",
+  "en Concerts / Live Shows, una enorme y bien mantenida base de datos de sets de DJ, programas de radio y mixes.",
+  "dans Concerts / Live Shows, une immense base de données de sets de DJ, d'émissions de radio et de mix, bien entretenue.",
+  "in Concerts / Live Shows, eine riesige, gut gepflegte Datenbank für DJ-Sets, Radioshows und Mixes."
+ ],
+ "in Movie Rec Tools, poll conducted": [
+  "在电影推荐工具中，进行的民意调查",
+  "Movie Rec Toolsにて、実施された投票",
+  "Movie Rec Tools에서, 실시된 투표",
+  "en Movie Rec Tools, encuesta realizada",
+  "dans Movie Rec Tools, sondage réalisé",
+  "in Movie Rec Tools, durchgeführte Umfrage"
+ ],
+ "since 1952, takes votes from 1,600+ critics, archivists, etc.": [
+  "自 1952 年以来，收集来自 1,600 多名评论家、档案保管员等的投票。",
+  "1952年以来、1,600人以上の批評家やアーカイブ担当者などから投票を受けている。",
+  "1952년부터 1,600명 이상의 비평가, 기록 보관가 등의 투표를 받음.",
+  "desde 1952, recoge votos de más de 1,600 críticos, archivistas, etc.",
+  "depuis 1952, recueille les votes de plus de 1 600 critiques, archivistes, etc.",
+  "seit 1952, nimmt Stimmen von über 1.600 Kritikern, Archivaren usw. entgegen."
+ ],
+ "in Drama Streaming, has nice player, big library and lots of sources.": [
+  "在剧集流媒体中，拥有出色的播放器、庞大的库和众多的资源。",
+  "Drama Streamingにて、優れたプレーヤー、巨大なライブラリ、多くのソースを備えている。",
+  "Drama Streaming에서, 멋진 플레이어, 방대한 라이브러리 및 많은 소스를 보유하고 있음.",
+  "en Drama Streaming, tiene un buen reproductor, una gran biblioteca y muchas fuentes.",
+  "dans Drama Streaming, dispose d'un bon lecteur, d'une grande bibliothèque et de nombreuses sources.",
+  "in Drama Streaming, verfügt über einen schönen Player, eine große Bibliothek und viele Quellen."
+ ],
+ "in Physical Health, comprehensive and well-maintained wiki ran by the r/Fitness community.": [
+  "在身体健康中，由 r/Fitness 社区运营的全面且维护良好的维基。",
+  "Physical Healthにて、r/Fitnessコミュニティによって運営されている、包括的でよく整備されたWiki。",
+  "Physical Health에서, r/Fitness 커뮤니티가 운영하는 포괄적이고 잘 관리되는 위키.",
+  "en Physical Health, una wiki completa y bien mantenida gestionada por la comunidad r/Fitness.",
+  "dans Physical Health, un wiki complet et bien entretenu géré par la communauté r/Fitness.",
+  "in Physical Health, ein umfassendes und gut gepflegtes Wiki, das von der r/Fitness-Community betrieben wird."
+ ],
+ "in Drinks Section, coffee brewing app with guided timers, recipes, calculators &": [
+  "在饮品板块，带有引导式计时器、食谱、计算器等的咖啡冲煮应用 &",
+  "飲料セクションにて、ガイド付きタイマー、レシピ、計算機を備えたコーヒー抽出アプリ &",
+  "음료 섹션에서 가이드 타이머, 레시피, 계산기 등이 포함된 커피 브루잉 앱 &",
+  "En la sección de bebidas, aplicación de preparación de café con temporizadores guiados, recetas, calculadoras y",
+  "Dans la section Boissons, application de préparation de café avec minuteurs guidés, recettes, calculateurs et",
+  "Im Bereich Getränke, Kaffee-Brüh-App mit geführten Timern, Rezepten, Rechnern &"
+ ],
+ "Reworked all our VPN + Proxy sections. There was too much to fit into a \"before vs after\" image, but you can see all of the changes in the": [
+  "重构了我们所有的 VPN + Proxy 部分。由于内容过多，无法放入一张“前后对比”图中，但您可以在以下内容中查看所有更改：",
+  "すべてのVPN + プロキシセクションを刷新しました。「ビフォーアフター」画像に収まりきらないほどの変更点がありますが、詳細は以下でご確認いただけます：",
+  "VPN + 프록시 섹션을 모두 재작성했습니다. \"전후 비교\" 이미지에 담기에는 내용이 너무 많았지만, 다음에서 모든 변경 사항을 확인하실 수 있습니다:",
+  "Hemos rediseñado todas nuestras secciones de VPN + Proxy. Había demasiado contenido para caber en una imagen de \"antes vs después\", pero puedes ver todos los cambios en",
+  "Refonte de toutes nos sections VPN + Proxy. Il y avait trop de contenu pour tenir dans une image \"avant/après\", mais vous pouvez voir tous les changements dans",
+  "Wir haben alle unsere VPN- + Proxy-Bereiche überarbeitet. Es gab zu viel, um in ein „Vorher-Nachher“-Bild zu passen, aber Sie können alle Änderungen in sehen"
+ ],
+ "by Wispy.": [
+  "由 Wispy 开发。",
+  "Wispy による。",
+  "Wispy 제작.",
+  "por Wispy.",
+  "par Wispy.",
+  "von Wispy."
+ ],
+ "Fixed formatting in": [
+  "修复了...中的格式问题",
+  "...のフォーマットを修正",
+  "...의 형식을 수정함",
+  "Corregido el formato en",
+  "Correction du formatage dans",
+  "Formatierung in ... korrigiert"
+ ],
+ "turned it into its own head section, and added new subsections for": [
+  "将其转变为独立的标题部分，并为...添加了新的子部分",
+  "独自のヘッダーセクションに変更し、...用に新しいサブセクションを追加しました",
+  "이를 별도의 헤드 섹션으로 전환하고, ...를 위한 새로운 하위 섹션을 추가했습니다",
+  "lo convirtió en su propia sección de encabezado y agregó nuevas subsecciones para",
+  "l'a transformé en sa propre section d'en-tête et a ajouté de nouvelles sous-sections pour",
+  "es in einen eigenen Kopfbereich umgewandelt und neue Unterabschnitte für hinzugefügt"
+ ],
+ "to make it easier to navigate.": [
+  "以便于导航。",
+  "ナビゲートしやすくするため。",
+  "탐색을 더 쉽게 하기 위해.",
+  "para que sea más fácil de navegar.",
+  "pour faciliter la navigation.",
+  "um die Navigation zu erleichtern."
+ ],
+ "Added PWA (Progressive Web App) support to our website. This means our site can be added to your home screen or desktop like an app. It can (in theory) allow a smoother experience when browsing the site. For mobile, it may prompt you, or you can add it by selecting": [
+  "为我们的网站添加了 PWA (Progressive Web App) 支持。这意味着我们的网站可以像应用一样添加到您的主屏幕或桌面。理论上，这可以使浏览网站时的体验更加流畅。对于移动端，系统可能会提示您，或者您可以通过选择...来添加",
+  "ウェブサイトにPWA (Progressive Web App) サポートを追加しました。これにより、サイトをアプリのようにホーム画面やデスクトップに追加できるようになります。（理論上）サイト閲覧時の体験がよりスムーズになります。モバイルでは、プロンプトが表示されるか、...を選択して追加できます。",
+  "저희 웹사이트에 PWA(Progressive Web App) 지원을 추가했습니다. 이제 저희 사이트를 앱처럼 홈 화면이나 데스크톱에 추가할 수 있습니다. 이론적으로는 사이트 탐색 시 더 원활한 경험을 제공할 수 있습니다. 모바일의 경우 안내 메시지가 표시되거나 ...를 선택하여 추가할 수 있습니다.",
+  "Agregamos soporte para PWA (Progressive Web App) a nuestro sitio web. Esto significa que nuestro sitio se puede agregar a tu pantalla de inicio o escritorio como una aplicación. Puede (en teoría) permitir una experiencia más fluida al navegar por el sitio. Para móviles, es posible que aparezca un aviso, o puedes agregarlo seleccionando",
+  "Ajout du support PWA (Progressive Web App) à notre site web. Cela signifie que notre site peut être ajouté à votre écran d'accueil ou à votre bureau comme une application. Cela peut (en théorie) permettre une expérience de navigation plus fluide. Pour le mobile, une invite peut apparaître, ou vous pouvez l'ajouter en sélectionnant",
+  "Wir haben PWA-Unterstützung (Progressive Web App) für unsere Website hinzugefügt. Das bedeutet, dass unsere Website wie eine App zu Ihrem Startbildschirm oder Desktop hinzugefügt werden kann. Dies kann (theoretisch) ein reibungsloseres Surferlebnis ermöglichen. Auf Mobilgeräten werden Sie möglicherweise dazu aufgefordert, oder Sie können sie hinzufügen, indem Sie ... auswählen"
+ ],
+ "For desktop, simply hit the": [
+  "对于桌面端，只需点击",
+  "デスクトップの場合は、単に...を押してください",
+  "데스크톱의 경우, 간단히 ...를 누르세요",
+  "Para escritorio, simplemente presiona",
+  "Pour ordinateur, appuyez simplement sur",
+  "Für den Desktop drücken Sie einfach"
+ ],
+ "in the address bar.": [
+  "在地址栏中。",
+  "アドレスバーに。",
+  "주소창에.",
+  "en la barra de direcciones.",
+  "dans la barre d'adresse.",
+  "in der Adressleiste."
+ ],
+ "in Comics. Big library, no captcha.": [
+  "Comicsにて。大規模なライブラリ、キャプチャなし。",
+  "Comicsにて。大規模なライブラリ、キャプチャなし。",
+  "Comics에서. 방대한 라이브러리, 캡차 없음.",
+  "en Comics. Gran biblioteca, sin captcha.",
+  "dans Comics. Grande bibliothèque, pas de captcha.",
+  "in Comics. Große Bibliothek, kein Captcha."
+ ],
+ "in Sports Streaming. Good video hosts, quick uploads.": [
+  "Sports Streamingにて。優れたビデオホスト、迅速なアップロード。",
+  "Sports Streamingにて。優れたビデオホスト、迅速なアップロード。",
+  "Sports Streaming에서. 좋은 비디오 호스트, 빠른 업로드.",
+  "en Sports Streaming. Buenos hosts de video, subidas rápidas.",
+  "dans Sports Streaming. Bons hébergeurs vidéo, téléchargements rapides.",
+  "in Sports Streaming. Gute Video-Hosts, schnelle Uploads."
+ ],
+ "in Antivirus. User-friendly software sandbox": [
+  "Antivirusにて。ユーザーフレンドリーなソフトウェアサンドボックス。",
+  "Antivirusにて。ユーザーフレンドリーなソフトウェアサンドボックス。",
+  "Antivirus에서. 사용자 친화적인 소프트웨어 샌드박스.",
+  "en Antivirus. Sandbox de software fácil de usar.",
+  "dans Antivirus. Sandbox logicielle conviviale.",
+  "in Antivirus. Benutzerfreundliche Software-Sandbox."
+ ],
+ "in Shopping. Deceptive Service Design Tipline.": [
+  "Shoppingにて。欺瞞的なサービスデザインの通報窓口。",
+  "Shoppingにて。欺瞞的なサービスデザインの通報窓口。",
+  "Shopping에서. 기만적인 서비스 디자인 제보 라인.",
+  "en Shopping. Línea directa de diseño de servicio engañoso.",
+  "dans Shopping. Ligne d'alerte sur la conception de services trompeuse.",
+  "in Shopping. Hotline für irreführendes Service-Design."
+ ],
+ "in Package Managers. Command-line installer for Windows.": [
+  "Package Managersにて。Windows用コマンドラインインストーラー。",
+  "Package Managersにて。Windows用コマンドラインインストーラー。",
+  "Package Managers에서. Windows용 명령줄 설치 프로그램.",
+  "en Package Managers. Instalador de línea de comandos para Windows.",
+  "dans Package Managers. Installateur en ligne de commande pour Windows.",
+  "in Package Managers. Befehlszeilen-Installer für Windows."
+ ],
+ "in File Tools. Google Service Account Drive Manager.": [
+  "File Toolsにて。Google Service Account Drive Manager。",
+  "File Toolsにて。Google Service Account Drive Manager。",
+  "File Tools에서. Google Service Account Drive Manager.",
+  "en File Tools. Google Service Account Drive Manager.",
+  "dans File Tools. Google Service Account Drive Manager.",
+  "in File Tools. Google Service Account Drive Manager."
+ ],
+ "in Image Upscaling. Upscaling Model Database.": [
+  "Image Upscalingにて。アップスケーリングモデルデータベース。",
+  "Image Upscalingにて。アップスケーリングモデルデータベース。",
+  "Image Upscaling에서. 업스케일링 모델 데이터베이스.",
+  "en Image Upscaling. Base de datos de modelos de escalado.",
+  "dans Image Upscaling. Base de données de modèles d'upscaling.",
+  "in Image Upscaling. Upscaling-Modell-Datenbank."
+ ],
+ "in Video Tools. Camera technique library.": [
+  "在视频工具中。摄像技巧库。",
+  "ビデオツール内に。カメラテクニックライブラリ。",
+  "비디오 도구에. 카메라 기법 라이브러리.",
+  "en Video Tools. Biblioteca de técnicas de cámara.",
+  "dans les outils vidéo. Bibliothèque de techniques de caméra.",
+  "in Video Tools. Kamera-Technik-Bibliothek."
+ ],
+ "We've stopped accepting and started removing all AI tools that require paid API keys to function.": [
+  "我们已停止接受并开始移除所有需要付费 API 密钥才能运行的 AI 工具。",
+  "有料のAPIキーが必要なすべてのAIツールは、受け入れを停止し、削除を開始しました。",
+  "유료 API 키가 있어야 작동하는 모든 AI 도구의 수락을 중단하고 삭제를 시작했습니다.",
+  "Hemos dejado de aceptar y hemos comenzado a eliminar todas las herramientas de IA que requieren claves de API de pago para funcionar.",
+  "Nous avons cessé d'accepter et avons commencé à supprimer tous les outils d'IA qui nécessitent des clés API payantes pour fonctionner.",
+  "Wir haben die Annahme eingestellt und mit der Entfernung aller KI-Tools begonnen, die für den Betrieb kostenpflichtige API-Keys erfordern."
+ ],
+ "Removed FileCR as they've been": [
+  "已移除 FileCR，因为他们已经",
+  "FileCRを削除しました。理由は、彼らが",
+  "FileCR을 제거했습니다. 그들이",
+  "Se eliminó FileCR ya que han sido",
+  "Suppression de RVX de la section ReVanced car il a été",
+  "FileCR wurde entfernt, da sie"
+ ],
+ "and still haven't removed it.": [
+  "并且仍未将其移除。",
+  "そしてまだ削除されていません。",
+  "그리고 아직도 제거되지 않았습니다.",
+  "y todavía no lo han eliminado.",
+  "et ne l'ont toujours pas supprimé.",
+  "und es immer noch nicht entfernt wurde."
+ ],
+ "Removed AnonFiles as they've decided to quit due to people": [
+  "已移除 AnonFiles，因为他们决定由于人们而退出",
+  "AnonFilesを削除しました。人々が原因で辞めることを決めたため",
+  "AnonFiles를 제거했습니다. 사람들이 인해 그들이 그만두기로 결정했기 때문입니다",
+  "Se eliminó AnonFiles ya que decidieron retirarse debido a que la gente",
+  "Suppression d'AnonFiles car ils ont décidé d'arrêter en raison des gens",
+  "AnonFiles wurde entfernt, da sie sich aufgrund von Leuten dazu entschieden haben aufzuhören"
+ ],
+ "Unstarred WinRAR in File Archivers. People feel it's not as useful anymore given open-source options like 7-Zip / NanaZip.": [
+  "在文件归档程序中取消了 WinRAR 的收藏。鉴于 7-Zip / NanaZip 等开源选项，人们觉得它不再那么好用了。",
+  "ファイルアーカイブ内でWinRARのスターを外しました。7-Zip / NanaZipのようなオープンソースの選択肢があるため、以前ほど便利ではないと感じられています。",
+  "파일 압축 프로그램에서 WinRAR의 즐겨찾기를 해제했습니다. 7-Zip / NanaZip와 같은 오픈 소스 옵션이 있어 더 이상 유용하지 않다고 사람들이 느낍니다.",
+  "Se desmarcó WinRAR en Archivadores de archivos. La gente siente que ya no es tan útil dadas las opciones de código abierto como 7-Zip / NanaZip.",
+  "Retrait de la mise en favori de WinRAR dans les archiveurs de fichiers. Les gens trouvent qu'il n'est plus aussi utile compte tenu des options open-source comme 7-Zip / NanaZip.",
+  "WinRAR in Dateiarchiven wurde nicht mehr favorisiert. Die Leute finden, dass es angesichts von Open-Source-Optionen wie 7-Zip / NanaZip nicht mehr so nützlich ist."
+ ],
+ "Removed RVX from the ReVanced section as it's been": [
+  "已从 ReVanced 部分移除了 RVX，因为它已经",
+  "ReVancedセクションからRVXを削除しました。理由は、それが",
+  "ReVanced 섹션에서 RVX를 제거했습니다. 왜냐하면 그것이",
+  "Se eliminó RVX de la sección ReVanced ya que ha sido",
+  "Supprimé RVX de la section ReVanced car il a été",
+  "RVX wurde aus dem ReVanced-Bereich entfernt, da es"
+ ],
+ "Removed PDF Drive in PDF Sites as downloads no longer work.": [
+  "已在 PDF 网站中移除 PDF Drive，因为下载已无法使用。",
+  "PDFサイト内のPDF Driveを削除しました。ダウンロードができなくなったためです。",
+  "PDF 사이트에서 PDF Drive를 제거했습니다. 다운로드가 더 이상 작동하지 않기 때문입니다.",
+  "Se eliminó PDF Drive en Sitios de PDF ya que las descargas ya no funcionan.",
+  "Suppression de PDF Drive dans les sites PDF car les téléchargements ne fonctionnent plus.",
+  "PDF Drive wurde in PDF-Seiten entfernt, da Downloads nicht mehr funktionieren."
  ]
 }
