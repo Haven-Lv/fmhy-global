@@ -136246,5 +136246,125 @@
   "Herramientas de texto múltiples",
   "Multi-outils de texte",
   "Text-Multitools"
+ ],
+ "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus": [
+  "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus",
+  "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus",
+  "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus",
+  "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus",
+  "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus",
+  "Qwen4-Max-Preview / Qwen3.8-Max / Qwen3.7-Plus"
+ ],
+ "1080p / Dual Audio / External Subs / Pop up + Redirect Free": [
+  "1080p / 双语音频 / 外挂字幕 / 无弹窗 + 无重定向",
+  "1080p / デュアルオーディオ / 外部字幕 / ポップアップ + リダイレクトなし",
+  "1080p / 듀얼 오디오 / 외부 자막 / 팝업 + 리다이렉트 없음",
+  "1080p / Audio Dual / Subtítulos Externos / Sin Ventanas Emergentes + Sin Redirecciones",
+  "1080p / Double Audio / Sous-titres Externes / Sans Pop-up + Sans Redirection",
+  "1080p / Dualer Audio / Externe Untertitel / Keine Pop-ups + Keine Weiterleitungen"
+ ],
+ "4K / Dual Audio / External Subs / Pop up + Redirect Free": [
+  "4K / 双语音频 / 外挂字幕 / 无弹窗 + 无重定向",
+  "4K / デュアルオーディオ / 外部字幕 / ポップアップ + リダイレクトなし",
+  "4K / 듀얼 오디오 / 외부 자막 / 팝업 + 리다이렉트 없음",
+  "4K / Audio Dual / Subtítulos Externos / Sin Ventanas Emergentes + Sin Redirecciones",
+  "4K / Double Audio / Sous-titres Externes / Sans Pop-up + Sans Redirection",
+  "4K / Dualer Audio / Externe Untertitel / Keine Pop-ups + Keine Weiterleitungen"
+ ],
+ "4K / Dual Audio": [
+  "4K / 双语音频",
+  "4K / デュアルオーディオ",
+  "4K / 듀얼 오디오",
+  "4K / Audio Dual",
+  "4K / Double Audio",
+  "4K / Dualer Audio"
+ ],
+ "Browser ROM Emulator": [
+  "浏览器 ROM 模拟器",
+  "ブラウザ ROM エミュレータ",
+  "브라우저 ROM 에뮬레이터",
+  "Emulador de ROM de navegador",
+  "Émulateur de ROM de navigateur",
+  "Browser-ROM-Emulator"
+ ],
+ "Userscript Downloader": [
+  "用户脚本下载器",
+  "ユーザースクリプト ダウンローダー",
+  "유저스크립트 다운로더",
+  "Descargador de Userscript",
+  "Téléchargeur de Userscript",
+  "Userscript-Downloader"
+ ],
+ "db6a556e": [
+  "db6a556e",
+  "db6a556e",
+  "db6a556e",
+  "db6a556e",
+  "db6a556e",
+  "db6a556e"
+ ],
+ "Locale Switcher": [
+  "语言区域切换器",
+  "ロケールスイッチャー",
+  "로케일 스위처",
+  "Selector de Localización",
+  "Sélecteur de Localisation",
+  "Locale-Switcher"
+ ],
+ "Change Language Identifier / GitHub": [
+  "更改语言标识符 / GitHub",
+  "言語識別子の変更 / GitHub",
+  "언어 식별자 변경 / GitHub",
+  "Cambiar identificador de idioma / GitHub",
+  "Changer l'identifiant de langue / GitHub",
+  "Sprachkennung ändern / GitHub"
+ ],
+ "Anna's Archive": [
+  "Anna's Archive",
+  "Anna's Archive",
+  "Anna's Archive",
+  "Anna's Archive",
+  "Anna's Archive",
+  "Anna's Archive"
+ ],
+ "KotoPlay": [
+  "KotoPlay",
+  "KotoPlay",
+  "KotoPlay",
+  "KotoPlay",
+  "KotoPlay",
+  "KotoPlay"
+ ],
+ "Sub / Dub / Auto-Next / Backups, 2 / Subreddit / Telegram / Discord": [
+  "字幕 / 配音 / 自动下一集 / 备份, 2 / Subreddit / Telegram / Discord",
+  "字幕 / Dub / Auto-Next / バックアップ, 2 / Subreddit / Telegram / Discord",
+  "자막 / 더빙 / 자동 다음 재생 / 백업, 2 / Subreddit / Telegram / Discord",
+  "Sub / Dub / Auto-Next / Copias de seguridad, 2 / Subreddit / Telegram / Discord",
+  "Sous-titres / Dub / Auto-Next / Sauvegardes, 2 / Subreddit / Telegram / Discord",
+  "Untertitel / Dub / Auto-Next / Backups, 2 / Subreddit / Telegram / Discord"
+ ],
+ "Internet Archival Bot": [
+  "互联网存档机器人",
+  "インターネットアーカイブボット",
+  "인터넷 아카이브 봇",
+  "Bot de archivo de Internet",
+  "Bot d'archivage Internet",
+  "Internet-Archivierungs-Bot"
+ ],
+ "Discord Internet Archival Bot / Discord / GitHub": [
+  "Discord 互联网存档机器人 / Discord / GitHub",
+  "Discord インターネットアーカイブボット / Discord / GitHub",
+  "Discord 인터넷 아카이브 봇 / Discord / GitHub",
+  "Bot de archivo de Internet de Discord / Discord / GitHub",
+  "Bot d'archivage Internet Discord / Discord / GitHub",
+  "Discord Internet-Archivierungs-Bot / Discord / GitHub"
+ ],
+ "IG Download Button": [
+  "IG 下载按钮",
+  "IG ダウンロードボタン",
+  "IG 다운로드 버튼",
+  "Botón de descarga de IG",
+  "Bouton de téléchargement IG",
+  "IG Download-Button"
  ]
 }
