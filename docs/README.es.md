@@ -18,7 +18,7 @@ Los enlaces de arriba cambian el idioma de este README. En el sitio web, la prim
 
 ## Comunicar problemas y proponer correcciones
 
-- **Errores de traducción o visualización**: [Abre una incidencia](https://github.com/Haven-Lv/fmhy-global/issues) con la URL de la página, el idioma, el texto original y tu propuesta de mejora, o envía una Pull Request al glosario de interfaz ([`ui-europe.json`](../ui-europe.json)).
+- **Errores de traducción o visualización**: [Abre una incidencia](https://github.com/Haven-Lv/fmhy-global/issues) con la URL de la página, el idioma, el texto original y tu propuesta de mejora, o envía una Pull Request al [glosario en español (`locales/es.json`)](../locales/es.json).
 - **Enlaces rotos o nuevos recursos**: Sigue la [guía de colaboración de FMHY](https://fmhy.net/other/contributing) para que el cambio se propague a todos los idiomas.
 
 ## Actualizaciones

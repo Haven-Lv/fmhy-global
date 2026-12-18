@@ -8,11 +8,14 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 import { cats, words } from "./catalog.js";
+import { loadLocales } from "../ci/core.mjs";
 const json = (p) => JSON.parse(read(p, "utf8"));
 const source = "../upstream/docs/.vitepress/dist";
 const target = "release";
 const pages = {};
-const texts = new Set(Object.keys(json("ui.json")));
+const texts = new Set(
+  Object.values(loadLocales("locales")).flatMap((table) => Object.keys(table)),
+);
 for (const key in cats) {
   const page = json("dist/data/" + key + ".json");
   if (page.rows.length < 50) throw Error("Missing resources: " + key);

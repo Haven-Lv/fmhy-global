@@ -18,7 +18,7 @@ FMHY Global은 [FMHY(Free Media Heck Yeah)](https://github.com/fmhy/edit)의 비
 
 ## 문제 신고 및 번역 교정
 
-- **오역 또는 화면 표시 오류**: 페이지 주소, 선택한 언어, 원문, 수정 제안을 [이슈](https://github.com/Haven-Lv/fmhy-global/issues)에 남겨 주세요. 인터페이스 용어 수정은 [UI 용어집(`ui.json`)](../ui.json)에 직접 Pull Request로 제출할 수도 있습니다.
+- **오역 또는 화면 표시 오류**: 페이지 주소, 선택한 언어, 원문, 수정 제안을 [이슈](https://github.com/Haven-Lv/fmhy-global/issues)에 남겨 주세요. 번역 수정은 [한국어 용어집(`locales/ko.json`)](../locales/ko.json)에 직접 Pull Request로 제출할 수도 있습니다.
 - **끊어진 링크 신고 또는 새 자료 추천**: 모든 언어판에 함께 반영되도록 [FMHY 기여 안내](https://fmhy.net/other/contributing)를 따라 원본 저장소에 제보해 주세요.
 
 ## 업데이트 방식

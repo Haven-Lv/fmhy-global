@@ -59,17 +59,17 @@ jobs:
           git -C ../upstream checkout --detach FETCH_HEAD
           test "$(git -C ../upstream rev-parse HEAD)" = "$COMMIT_REF"
           npm install -g pnpm@10.12.2
-          node extract.mjs
-          node overlay.mjs
+          node scripts/extract.mjs
+          node scripts/overlay.mjs
           (
             cd ../upstream
             unset GITHUB_ACTIONS
             pnpm install --ignore-scripts --frozen-lockfile
             pnpm docs:build
           )
-          python3 collect.py
-          node build.mjs
-          CHECK_BUILD=1 node --test test.mjs
+          python3 scripts/collect.py
+          node scripts/build.mjs
+          CHECK_BUILD=1 node --test scripts/test.mjs
           mkdir ../bundle
           mv release dist/input.json ../bundle/
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9

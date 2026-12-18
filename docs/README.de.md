@@ -18,7 +18,7 @@ FMHY Global ist eine inoffizielle Ausgabe von [FMHY (Free Media Heck Yeah)](http
 
 ## Fehler melden und Korrekturen beitragen
 
-- **Übersetzungs- oder Darstellungsfehler**: [Erstelle ein Issue](https://github.com/Haven-Lv/fmhy-global/issues) mit Seiten-URL, Sprache, Originaltext und Korrekturvorschlag oder reiche einen Pull Request für das Oberflächen-Glossar ([`ui-europe.json`](../ui-europe.json)) ein.
+- **Übersetzungs- oder Darstellungsfehler**: [Erstelle ein Issue](https://github.com/Haven-Lv/fmhy-global/issues) mit Seiten-URL, Sprache, Originaltext und Korrekturvorschlag oder reiche einen Pull Request für das [deutsche Glossar (`locales/de.json`)](../locales/de.json) ein.
 - **Defekte Links oder neue Ressourcen**: Nutze den [Leitfaden für Beiträge zu FMHY](https://fmhy.net/other/contributing), damit die Änderung in allen Sprachversionen ankommt.
 
 ## Aktualisierungen

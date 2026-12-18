@@ -18,7 +18,7 @@ Les liens ci-dessus changent la langue de ce README. Sur le site, la première v
 
 ## Signaler un problème et proposer des corrections
 
-- **Erreur de traduction ou d’affichage** : [Ouvrez un ticket](https://github.com/Haven-Lv/fmhy-global/issues) avec l’URL de la page, la langue, le texte d’origine et la correction proposée, ou soumettez une Pull Request sur le glossaire d’interface ([`ui-europe.json`](../ui-europe.json)).
+- **Erreur de traduction ou d’affichage** : [Ouvrez un ticket](https://github.com/Haven-Lv/fmhy-global/issues) avec l’URL de la page, la langue, le texte d’origine et la correction proposée, ou soumettez une Pull Request sur le [glossaire français (`locales/fr.json`)](../locales/fr.json).
 - **Lien brisé ou nouvelle ressource** : Suivez le [guide de contribution de FMHY](https://fmhy.net/other/contributing) afin que la mise à jour profite à toutes les langues.
 
 ## Mises à jour

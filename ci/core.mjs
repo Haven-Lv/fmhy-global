@@ -1,6 +1,33 @@
 import { readFileSync, readdirSync, lstatSync } from "node:fs";
 
 export const locales = ["zh", "ja", "ko", "es", "fr", "de"];
+export function loadLocales(dir = "locales") {
+  const out = {};
+  for (const lang of locales) {
+    const data = JSON.parse(readFileSync(dir + "/" + lang + ".json", "utf8"));
+    if (!data || typeof data !== "object" || Array.isArray(data))
+      throw Error("Invalid locale file: " + lang);
+    for (const [k, v] of Object.entries(data)) {
+      if (
+        typeof v !== "string" ||
+        !v.trim() ||
+        v.length > 2000 ||
+        v.includes("://")
+      )
+        throw Error("Invalid locale entry: " + lang + " / " + k);
+    }
+    out[lang] = data;
+  }
+  return out;
+}
+export function applyLocales(dict, overrides) {
+  locales.forEach((lang, index) => {
+    for (const [k, value] of Object.entries(overrides[lang] || {})) {
+      if (dict[k]) dict[k][index] = value;
+    }
+  });
+  return dict;
+}
 export const dayOf = (time) => new Date(time).toISOString().slice(0, 10);
 export const limit = 72;
 export const model = "@cf/google/gemma-4-26b-a4b-it";

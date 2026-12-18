@@ -14,6 +14,8 @@ import {
   translate,
   batches,
   complete,
+  loadLocales,
+  applyLocales,
 } from "./core.mjs";
 const read = (p) => JSON.parse(readFileSync(p, "utf8"));
 const {
@@ -137,13 +139,7 @@ if (JSON.stringify(state.pages) !== JSON.stringify(input.pages)) {
   state.pages = input.pages;
   save("Track resource counts for removal checks");
 }
-const overrides = read("ui.json");
-for (const [k, v] of Object.entries(overrides))
-  if (dict[k]) dict[k] = [...v, ...dict[k].slice(3)];
-for (const [k, zh] of Object.entries(read("zh.json")))
-  if (dict[k]) dict[k][0] = zh;
-for (const [k, v] of Object.entries(read("ui-europe.json")))
-  if (dict[k]) dict[k] = [...dict[k].slice(0, 3), ...v];
+applyLocales(dict, loadLocales("locales"));
 writeFileSync(site + "/translations.json", JSON.stringify(dict));
 writeFileSync(
   site + "/version.json",

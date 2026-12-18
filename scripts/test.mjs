@@ -8,8 +8,11 @@ import {
   translate,
   reserve,
   assertSite,
-} from "./ci/core.mjs";
-import { dispatch } from "./ci/dispatch.mjs";
+  locales,
+  loadLocales,
+  applyLocales,
+} from "../ci/core.mjs";
+import { dispatch } from "../ci/dispatch.mjs";
 test("only linked entries, grouped and starred", () => {
   const rows = parse(
     "# ► Section\n* ⭐ **[Example](https://example.com/)** - Resource / [More](https://example.org/)\n* [Ignore](javascript:alert())",
@@ -73,6 +76,25 @@ test("dispatch skips duplicates and leaves failures retryable", async (t) => {
   await dispatch(env, 0);
   await dispatch(env, 0);
   assert.equal(count, 2);
+});
+test("six per-language locale overrides load and apply cleanly", () => {
+  const loaded = loadLocales("locales");
+  assert.deepEqual(Object.keys(loaded), locales);
+  assert(!Object.hasOwn(loaded.zh, "Abortion Resources"));
+  const dict = {
+    Search: ["a", "b", "c", "d", "e", "f"],
+    Keep: ["1", "2", "3", "4", "5", "6"],
+  };
+  applyLocales(dict, {
+    zh: { Search: "搜索" },
+    ja: {},
+    ko: { Search: "검색" },
+    es: {},
+    fr: { Search: "Rechercher" },
+    de: { Search: "Suche" },
+  });
+  assert.deepEqual(dict.Search, ["搜索", "b", "검색", "d", "Rechercher", "Suche"]);
+  assert.deepEqual(dict.Keep, ["1", "2", "3", "4", "5", "6"]);
 });
 test(
   "build delivers translation inputs and only static assets",

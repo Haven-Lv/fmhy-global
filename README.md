@@ -18,7 +18,7 @@ FMHY Global 是 [FMHY（Free Media Heck Yeah）](https://github.com/fmhy/edit)�
 
 ## 发现问题与参与校订
 
-- **译文不准确或页面显示异常**：请在 [GitHub Issues](https://github.com/Haven-Lv/fmhy-global/issues) 中附上页面链接、所选语言、原文和建议译法；也可以直接向[中文校对词表](zh.json)或[界面词表](ui.json)提交 Pull Request。
+- **译文不准确或页面显示异常**：请在 [GitHub Issues](https://github.com/Haven-Lv/fmhy-global/issues) 中附上页面链接、所选语言、原文和建议译法；也可以直接向[中文校对词表](locales/zh.json)提交 Pull Request。
 - **链接失效或推荐新资源**：请按 [FMHY 贡献指南](https://fmhy.net/other/contributing)向原站反馈，上游更新后会同步到所有语言版本。
 
 ## 网站如何更新

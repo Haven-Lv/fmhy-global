@@ -18,7 +18,7 @@ FMHY Global は [FMHY（Free Media Heck Yeah）](https://github.com/fmhy/edit) �
 
 ## 問題の報告と訳文の修正
 
-- **誤訳や表示の不具合**：ページの URL、言語、原文、修正案を添えて [Issues](https://github.com/Haven-Lv/fmhy-global/issues) からお知らせください。UI 文言の修正は[用語集（`ui.json`）](../ui.json)へのプルリクエストでも受け付けています。
+- **誤訳や表示の不具合**：ページの URL、言語、原文、修正案を添えて [Issues](https://github.com/Haven-Lv/fmhy-global/issues) からお知らせください。訳文の修正は[日本語の用語集（`locales/ja.json`）](../locales/ja.json)へのプルリクエストでも受け付けています。
 - **リンク切れの報告や新規サイトの推薦**：全言語版へ反映されるよう、[FMHY の投稿ガイド](https://fmhy.net/other/contributing)に沿って本家へ報告してください。
 
 ## 更新の仕組み
