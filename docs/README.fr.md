@@ -2,19 +2,19 @@
 
 [简体中文](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md)
 
-[Ouvrir FMHY Global](https://fmhy-global.pages.dev/) · [Site officiel](https://fmhy.net/)
+[Ouvrir l’édition française](https://fmhy-global.pages.dev/fr/) · [Site officiel](https://fmhy.net/)
 
-FMHY Global est une édition non officielle en 7 langues de [FMHY (Free Media Heck Yeah)](https://github.com/fmhy/edit). Elle conserve la mise en page VitePress d’origine, les catégories, le sommaire, les étoiles de recommandation et les liens externes, tout en permettant de changer de langue sur place pour consulter le texte anglais à tout moment.
+FMHY Global est une édition non officielle en 7 langues de [FMHY (Free Media Heck Yeah)](https://github.com/fmhy/edit). Elle conserve la mise en page VitePress d’origine, les catégories, le sommaire, les étoiles de recommandation et les liens externes, avec des routes statiques et des index de recherche propres à chaque langue.
 
 ![Aperçu de l’interface FMHY Global](preview-fr.png)
 
 ## Langues et utilisation
 
-Les liens ci-dessus changent la langue de ce README. Sur le site, la première visite s’adapte automatiquement à la langue du navigateur. Vous pouvez aussi cliquer sur **l’icône de langue** en haut à droite pour basculer sur place entre le chinois simplifié, l’anglais, le japonais, le coréen, l’espagnol, le français et l’allemand sans quitter la section en cours. Le site mémorise votre choix.
+Les liens ci-dessus changent la langue de ce README. Sur le site, chaque langue possède sa propre route statique (`/` pour l’anglais, `/fr/` pour le français, etc.). Cliquez sur **l’icône de langue** en haut à droite pour passer d’une langue à l’autre tout en conservant la page et la section en cours.
 
-- **Consulter l’original** : Sélectionnez **English** pour afficher le texte source.
+- **Consulter l’original** : Sélectionnez **English** pour ouvrir la page anglaise d’origine.
 - **Portée de la traduction** : Les menus, titres et descriptions sont majoritairement traduits automatiquement, avec des corrections manuelles ponctuelles. Les noms de sites et de produits, le code et les URL restent généralement inchangés, et les nouveaux contenus pas encore traduits apparaissent temporairement en anglais.
-- **Recherche sur le site** : L’index de recherche repose sur les pages anglaises d’origine. Une requête dans une autre langue n’est convertie en anglais que si elle correspond exactement à une entrée traduite ; en l’absence de résultat, essayez le nom anglais ou parcourez les catégories latérales.
+- **Recherche sur le site** : Chaque langue dispose de son propre index de recherche local ; vous pouvez rechercher directement en français ou par le nom anglais du site.
 
 ## Signaler un problème et proposer des corrections
 

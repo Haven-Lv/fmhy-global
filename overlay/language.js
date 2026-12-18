@@ -1,16 +1,15 @@
-/* Translation layer only. VitePress owns routing, layout and resource links. */
+/* Route-aware language switcher + dynamic UI fallback layer. */
 const locales = ["zh", "ja", "ko", "es", "fr", "de"];
+const localeRe = /^\/(zh|ja|ko|es|fr|de)(?=\/|$)/;
 const pick = () => document.getElementById("fmhy-language");
-const fallback = navigator.language.split("-")[0];
-let language =
-  localStorage.getItem("fmhy-global-language") ||
-  localStorage.getItem("language") ||
-  fallback;
-if (!locales.includes(language)) language = "en";
+const detectRouteLanguage = (pathname = location.pathname) => {
+  const m = pathname.match(localeRe);
+  return m ? m[1] : "en";
+};
+let language = detectRouteLanguage();
 const originals = new WeakMap();
 const translated = new WeakMap();
 const keys = new Map();
-const reverse = new Map();
 const dict = Object.create(null);
 const fixed = new Set([
   "FMHY",
@@ -31,6 +30,14 @@ const clean = (s) =>
     .replace(/[\u200b\u2060]/g, "")
     .trim()
     .replace(/\s+/g, " ");
+
+function targetPathFor(nextLang, pathname = location.pathname) {
+  const stripped = pathname.replace(localeRe, "") || "/";
+  const normalized = stripped.startsWith("/") ? stripped : "/" + stripped;
+  if (nextLang === "en") return normalized;
+  return normalized === "/" ? "/" + nextLang + "/" : "/" + nextLang + normalized;
+}
+
 function localize(value) {
   if (language === "en" || !value) return value;
   const main = clean(value);
@@ -61,8 +68,9 @@ function localize(value) {
       : prefix + output + main.slice(prefix.length + text.length);
   return value.replace(value.trim(), () => replacement);
 }
+
 function walk(root) {
-  if (!root.isConnected) return;
+  if (!root.isConnected || language === "en") return;
   if (root.nodeType === 3) {
     update(root);
     return;
@@ -77,73 +85,41 @@ function walk(root) {
     if (text !== input.placeholder) input.placeholder = text;
   }
 }
+
 function update(node) {
   if (
+    language === "en" ||
     !node.parentElement ||
-    !/[a-zA-Z\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(node.data) ||
+    !/[a-zA-Z]/.test(node.data) ||
     node.parentElement.closest(ignored)
   )
     return;
   if (!originals.has(node) || node.data !== translated.get(node))
     originals.set(node, node.data);
-  let output = localize(originals.get(node));
-  if (
-    ["zh", "ja", "ko"].includes(language) &&
-    node.parentElement.closest(".custom-block") &&
-    node.parentElement.closest("p")?.querySelector("strong")?.textContent
-  ) {
-    const i = locales.indexOf(language),
-      raw = originals.get(node).trim();
-    if (
-      raw === "It's" &&
-      node.nextSibling?.nodeName === "STRONG" &&
-      (
-        originals.get(node.nextSibling.nextSibling) ||
-        node.nextSibling.nextSibling?.textContent
-      )?.includes("cloud-based AIs")
-    )
-      output = [
-        "请",
-        "個人情報や機密情報は、クラウド AI に",
-        "개인 정보나 기밀 정보는 클라우드 AI에 ",
-      ][i];
-    if (
-      raw === "never" &&
-      (
-        originals.get(node.parentElement.nextSibling) ||
-        node.parentElement.nextSibling?.textContent
-      )?.includes("cloud-based AIs")
-    )
-      output = ["不要", "決して", "절대 "][i];
-    if (
-      raw.startsWith(
-        "a good idea to upload anything personal or confidential to cloud-based AIs",
-      )
-    )
-      output = [
-        "向云端 AI 上传个人信息或机密内容。许多服务会收集你的提示词，或将其用于训练模型。重视隐私时，建议在本地运行大语言模型。未注明必须注册的网站通常可免登录使用，但使用限制更多，可选模型也更少。",
-        "アップロードしないでください。多くのサービスは入力内容を収集したり、モデルの学習に使ったりします。プライバシーを重視する場合は LLM をローカルで実行してください。登録必須と明記されていないサイトはログインなしでも使えますが、利用制限が厳しく、選べるモデルも少なくなります。",
-        "업로드하지 마세요. 많은 서비스가 프롬프트를 수집하거나 모델 학습에 사용합니다. 개인정보 보호가 중요하다면 LLM을 로컬에서 실행하세요. 가입이 필수가 아닌 사이트는 로그인 없이도 이용할 수 있지만 사용 제한이 더 많고 선택할 수 있는 모델도 적습니다.",
-      ][i];
-  }
+  const output = localize(originals.get(node));
   translated.set(node, output);
   if (node.data !== output) node.data = output;
 }
-function refresh() {
-  if (pick()) pick().value = language;
-  document.documentElement.lang = language === "zh" ? "zh-Hans" : language;
-  walk(document.body);
+
+function syncPicker() {
+  language = detectRouteLanguage();
+  if (pick() && pick().value !== language) pick().value = language;
 }
+
+function refresh() {
+  syncPicker();
+  if (language !== "en") walk(document.body);
+}
+
 function extend(newDict) {
   for (const [k, t] of Object.entries(newDict)) {
     dict[k] = t;
     keys.set(k.toLowerCase(), k);
-    for (const label of t) if (!reverse.has(label)) reverse.set(label, k);
   }
 }
-window.fmhyQuery = (q) => (language === "en" ? q : reverse.get(q.trim()) || q);
+
 const observer = new MutationObserver((records) => {
-  if (pick() && pick().value !== language) pick().value = language;
+  syncPicker();
   if (language === "en") return;
   for (const record of records) {
     if (
@@ -154,15 +130,23 @@ const observer = new MutationObserver((records) => {
     for (const n of record.addedNodes) walk(n);
   }
 });
+
 document.addEventListener("change", (e) => {
   if (e.target !== pick()) return;
-  language = e.target.value;
-  localStorage.setItem("fmhy-global-language", language);
-  refresh();
+  const nextLang = e.target.value;
+  try {
+    localStorage.setItem("fmhy-global-language", nextLang);
+  } catch {}
+  if (nextLang === detectRouteLanguage()) return;
+  const nextUrl = targetPathFor(nextLang) + location.search + location.hash;
+  location.assign(nextUrl);
 });
-// A cached dictionary can load faster than the route bundle on reload.
-// Keep the server-rendered English DOM intact until Vue has hydrated it.
+
+window.addEventListener("popstate", syncPicker);
+
 async function init() {
+  syncPicker();
+  if (language === "en") return;
   const labels = await fetch("/translations.json").then((r) => r.json());
   const root = document.getElementById("app");
   const deadline = performance.now() + 20000;
@@ -170,7 +154,6 @@ async function init() {
     await new Promise((resolve) => setTimeout(resolve, 40));
   }
   extend(labels);
-
   refresh();
   observer.observe(document.body, {
     subtree: true,

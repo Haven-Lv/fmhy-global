@@ -9,10 +9,17 @@ import {
   reserve,
   assertSite,
   locales,
+  localeMeta,
   loadLocales,
   applyLocales,
 } from "../ci/core.mjs";
 import { dispatch } from "../ci/dispatch.mjs";
+import {
+  createTranslator,
+  localizeMarkdown,
+  slugifyHeading,
+} from "./localize.mjs";
+
 test("only linked entries, grouped and starred", () => {
   const rows = parse(
     "# ► Section\n* ⭐ **[Example](https://example.com/)** - Resource / [More](https://example.org/)\n* [Ignore](javascript:alert())",
@@ -93,8 +100,33 @@ test("six per-language locale overrides load and apply cleanly", () => {
     fr: { Search: "Rechercher" },
     de: { Search: "Suche" },
   });
-  assert.deepEqual(dict.Search, ["搜索", "b", "검색", "d", "Rechercher", "Suche"]);
+  assert.deepEqual(dict.Search, [
+    "搜索",
+    "b",
+    "검색",
+    "d",
+    "Rechercher",
+    "Suche",
+  ]);
   assert.deepEqual(dict.Keep, ["1", "2", "3", "4", "5", "6"]);
+});
+test("localizeMarkdown preserves links, anchors, icons and platform tags", () => {
+  const tr = createTranslator({
+    "Official Model Sites": ["模型官网", "モデル公式サイト", "모델 공식 사이트", "Sitios oficiales", "Sites officiels", "Offizielle Seiten"],
+    "Sign-Up": ["需注册", "登録必要", "가입 필요", "Registro", "Inscription", "Anmeldung"],
+  });
+  const md = [
+    "## ▷ Official Model Sites",
+    "* ⭐ **[Example](https://example.com/)** - Sign-Up / Windows / [Discord](https://discord.gg/test)",
+  ].join("\n");
+  const zh = localizeMarkdown("zh", 0, "ai.md", md, tr);
+  assert(zh.includes("## ▷ 模型官网 {#official-model-sites}"));
+  assert(
+    zh.includes(
+      "* ⭐ **[Example](https://example.com/)** - 需注册 / Windows / [Discord](https://discord.gg/test)",
+    ),
+  );
+  assert.equal(slugifyHeading("Audio Tools"), "audio-tools");
 });
 test(
   "build delivers translation inputs and only static assets",
@@ -107,7 +139,7 @@ test(
   },
 );
 test(
-  "FMHY layout, credit and translation selector",
+  "FMHY layout, credit, 7-language static routes and hreflang sitemap",
   { skip: !process.env.CHECK_BUILD },
   () => {
     const html = (path) => readFileSync("release/" + path + ".html", "utf8");
@@ -136,6 +168,29 @@ test(
       const hrefs = (t) =>
         [...t.matchAll(/<a [^>]*?href="([^"]+)"/g)].map((m) => m[1]);
       assert.deepEqual(hrefs(source), hrefs(upstream), page);
+    }
+
+    // Verify all 6 localized editions keep external resource links & native SEO tags
+    const extHrefs = (t) =>
+      [...t.matchAll(/<a [^>]*?href="(https?:\/\/[^"]+)"/g)].map((m) => m[1]);
+    const enAiLinks = extHrefs(html("ai"));
+    for (const lang of locales) {
+      const locHome = html(lang + "/index");
+      assert(locHome.includes(`lang="${localeMeta[lang].lang}"`), lang + " lang attr");
+      assert(locHome.includes(localeMeta[lang].homeTitle), lang + " home title");
+      const locAi = html(lang + "/ai");
+      assert(locAi.includes(`hreflang="${localeMeta[lang].hreflang}"`), lang + " hreflang");
+      assert(locAi.includes(`/${lang}/ai`), lang + " canonical");
+      assert.deepEqual(extHrefs(locAi), enAiLinks, lang + " external links preserved");
+    }
+    assert(html("zh/ai").includes("人工智能"), "zh/ai static Chinese heading");
+    const sitemap = readFileSync("release/sitemap.xml", "utf8");
+    for (const lang of locales) {
+      assert(sitemap.includes(`/${lang}/ai</loc>`), "sitemap loc " + lang);
+      assert(
+        sitemap.includes(`hreflang="${localeMeta[lang].hreflang}"`),
+        "sitemap hreflang " + lang,
+      );
     }
   },
 );

@@ -2,19 +2,19 @@
 
 [简体中文](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Français](README.fr.md) · [Deutsch](README.de.md)
 
-[Abrir FMHY Global](https://fmhy-global.pages.dev/) · [Sitio oficial](https://fmhy.net/)
+[Abrir edición en español](https://fmhy-global.pages.dev/es/) · [Sitio oficial](https://fmhy.net/)
 
-FMHY Global es una edición no oficial en 7 idiomas de [FMHY (Free Media Heck Yeah)](https://github.com/fmhy/edit). Conserva el diseño VitePress original, las categorías, el índice de página, las estrellas de recomendación y los enlaces externos, y permite cambiar de idioma en la misma página para consultar el original en inglés en cualquier momento.
+FMHY Global es una edición no oficial en 7 idiomas de [FMHY (Free Media Heck Yeah)](https://github.com/fmhy/edit). Conserva el diseño VitePress original, las categorías, el índice de página, las estrellas de recomendación y los enlaces externos, con rutas estáticas e índices de búsqueda propios para cada idioma.
 
 ![Vista previa de la interfaz de FMHY Global](preview-es.png)
 
 ## Idiomas y uso
 
-Los enlaces de arriba cambian el idioma de este README. En el sitio web, la primera visita detecta automáticamente el idioma del navegador. También puedes pulsar el **icono de idioma** en la esquina superior derecha para cambiar entre chino simplificado, inglés, japonés, coreano, español, francés y alemán sin abandonar la sección actual. El sitio recuerda tu elección.
+Los enlaces de arriba cambian el idioma de este README. En el sitio web, cada idioma cuenta con su propia ruta estática (`/` para inglés, `/es/` para español, etc.). Pulsa el **icono de idioma** en la esquina superior derecha para cambiar de idioma conservando la página y la sección actuales.
 
-- **Consultar el original**: Selecciona **English** para ver el texto original.
+- **Consultar el original**: Selecciona **English** para abrir la página original en inglés.
 - **Alcance de la traducción**: La mayoría de los menús, títulos y descripciones se traducen automáticamente, con revisiones manuales puntuales. Los nombres de sitios y productos, el código y las URL suelen mantenerse intactos, y las entradas nuevas aún sin traducir se muestran temporalmente en inglés.
-- **Buscador del sitio**: El índice de búsqueda se construye a partir de las páginas originales en inglés. Las búsquedas en otros idiomas solo se traducen si coinciden exactamente con una entrada guardada; si no aparecen resultados, busca el nombre en inglés o navega por las categorías laterales.
+- **Buscador del sitio**: Cada idioma dispone de su propio índice de búsqueda local, así que puedes buscar directamente en español o por el nombre original en inglés.
 
 ## Comunicar problemas y proponer correcciones
 

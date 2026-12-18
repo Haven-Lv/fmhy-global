@@ -2,19 +2,19 @@
 
 **简体中文** · [English](docs/README.en.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Español](docs/README.es.md) · [Français](docs/README.fr.md) · [Deutsch](docs/README.de.md)
 
-[打开多语言站](https://fmhy-global.pages.dev/) · [FMHY 官网](https://fmhy.net/)
+[打开中文站](https://fmhy-global.pages.dev/zh/) · [FMHY 官网](https://fmhy.net/)
 
-FMHY Global 是 [FMHY（Free Media Heck Yeah）](https://github.com/fmhy/edit)的非官方七语翻译版，完整保留原站的 VitePress 布局、分类结构、页内目录、推荐星标和外部链接。支持在当前页面原地切换 7 种语言，方便随时切回英文对照原文。
+FMHY Global 是 [FMHY（Free Media Heck Yeah）](https://github.com/fmhy/edit)的非官方七语翻译版，完整保留原站的 VitePress 布局、分类结构、页内目录、推荐星标和外部链接。每种语言均提供独立的静态页面路径与本地搜索索引，随时可切回英文对照原文。
 
 ![FMHY Global 中文界面预览](docs/preview-zh.png)
 
 ## 语言与使用说明
 
-顶部的语言链接用于切换本 README。在网站中，首次访问会自动匹配浏览器语言，也可以点击右上角的**语言图标**，在简体中文、英语、日语、韩语、西班牙语、法语和德语之间原地切换。网站会记住已选语言，切换后当前页面和章节位置保持不变。
+顶部的语言链接用于切换本 README。在网站中，7 种语言分别对应独立路径（如 `/zh/`、`/ja/`、`/ko/` 等，英文位于根路径 `/`），点击右上角的**语言图标**即可在当前页面和章节位置之间切换，切换后保留所在章节锚点。
 
-- **查看原文**：切换到 **English** 即可显示上游英文原文。
+- **查看原文**：切换到 **English** 即可跳转到对应页面的上游英文原文。
 - **翻译范围**：界面、标题和资源简介主要由机器翻译，部分高频词条经过人工校订；网站名、产品名、代码和网址通常保留原文，尚未翻译的新增内容会暂时显示英文。
-- **站内搜索**：搜索索引基于原站英文内容构建，输入非英文关键词时仅匹配已有完整译文词条；若未搜到结果，建议改用英文原名检索，或直接按左侧分类浏览。
+- **站内搜索**：每种语言均配有独立的本地搜索索引，可直接搜索当前语言关键词或网站英文原名。
 
 ## 发现问题与参与校订
 

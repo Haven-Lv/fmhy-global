@@ -42,6 +42,11 @@ jobs:
         with:
           path: app
           persist-credentials: false
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: translations
+          path: memory
+          persist-credentials: false
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
         with:
           node-version: 24
@@ -65,7 +70,14 @@ jobs:
             cd ../upstream
             unset GITHUB_ACTIONS
             pnpm install --ignore-scripts --frozen-lockfile
-            pnpm docs:build
+            node scripts/generate-removed.js
+            node scripts/generate-single-page.js
+          )
+          node scripts/localize.mjs
+          (
+            cd ../upstream
+            unset GITHUB_ACTIONS
+            pnpm exec vitepress build docs/
           )
           python3 scripts/collect.py
           node scripts/build.mjs

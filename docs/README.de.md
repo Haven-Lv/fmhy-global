@@ -2,19 +2,19 @@
 
 [简体中文](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · **Deutsch**
 
-[FMHY Global öffnen](https://fmhy-global.pages.dev/) · [Originalwebsite](https://fmhy.net/)
+[Deutsche Ausgabe öffnen](https://fmhy-global.pages.dev/de/) · [Originalwebsite](https://fmhy.net/)
 
-FMHY Global ist eine inoffizielle Ausgabe von [FMHY (Free Media Heck Yeah)](https://github.com/fmhy/edit) in 7 Sprachen. Das ursprüngliche VitePress-Layout, Kategorien, Inhaltsverzeichnis, Empfehlungssterne und externe Links bleiben erhalten; die Sprache lässt sich direkt auf der aktuellen Seite wechseln, um jederzeit das englische Original gegenzulesen.
+FMHY Global ist eine inoffizielle Ausgabe von [FMHY (Free Media Heck Yeah)](https://github.com/fmhy/edit) in 7 Sprachen. Das ursprüngliche VitePress-Layout, Kategorien, Inhaltsverzeichnis, Empfehlungssterne und externe Links bleiben erhalten – mit eigenen statischen Sprachrouten und lokalen Suchindizes für jede Sprache.
 
 ![Vorschau der Oberfläche von FMHY Global](preview-de.png)
 
 ## Sprachen und Nutzung
 
-Über die Links oben wechselst du die Sprache dieser README. Auf der Website wird beim ersten Besuch automatisch die Browsersprache erkannt. Außerdem kannst du über das **Sprachsymbol** oben rechts direkt zwischen vereinfachtem Chinesisch, Englisch, Japanisch, Koreanisch, Spanisch, Französisch und Deutsch wechseln, ohne Seite oder Abschnitt zu verlassen. Die Website merkt sich deine Auswahl.
+Über die Links oben wechselst du die Sprache dieser README. Auf der Website besitzt jede Sprache eine eigene statische Route (`/` für Englisch, `/de/` für Deutsch usw.). Über das **Sprachsymbol** oben rechts wechselst du direkt zwischen den 7 Sprachversionen und bleibst dabei auf derselben Seite und im selben Abschnitt.
 
-- **Originaltext ansehen**: Wähle **English**, um den englischen Quelltext anzuzeigen.
+- **Originaltext ansehen**: Wähle **English**, um die entsprechende englische Originalseite zu öffnen.
 - **Umfang der Übersetzung**: Menüs, Überschriften und Beschreibungen werden überwiegend maschinell übersetzt und stellenweise manuell korrigiert. Namen von Websites und Produkten, Code und URLs bleiben meist unverändert; noch nicht übersetzte neue Einträge erscheinen vorübergehend auf Englisch.
-- **Website-Suche**: Der Suchindex basiert auf den englischen Originalseiten. Nicht-englische Suchbegriffe werden nur dann ins Englische übertragen, wenn sie exakt einem gespeicherten übersetzten Eintrag entsprechen. Falls nichts gefunden wird, suche nach dem englischen Namen oder nutze die Kategorien in der Seitenleiste.
+- **Website-Suche**: Jede Sprache erhält einen eigenen lokalen Suchindex, sodass du direkt auf Deutsch oder nach dem englischen Namen suchen kannst.
 
 ## Fehler melden und Korrekturen beitragen
 

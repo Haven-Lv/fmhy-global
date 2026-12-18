@@ -1,6 +1,173 @@
-import { readFileSync, readdirSync, lstatSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, lstatSync } from "node:fs";
 
 export const locales = ["zh", "ja", "ko", "es", "fr", "de"];
+export const siteHost = (
+  process.env.SITE_HOST || "https://fmhy-global.pages.dev"
+).replace(/\/+$/, "");
+
+export const localeMeta = {
+  en: {
+    code: "en",
+    label: "English",
+    lang: "en-US",
+    hreflang: "en",
+    ogLocale: "en_US",
+    title: "FMHY Global",
+    titleTemplate: ":title • FMHY Global",
+    homeTitle: "FMHY Global · Free Media Heck Yeah (7 Languages / 中文)",
+    description:
+      "FMHY Global is an unofficial 7-language edition of FMHY (Free Media Heck Yeah) in English, 简体中文, 日本語, 한국어, Español, Français, and Deutsch.",
+    keywords: [
+      "FMHY",
+      "Free Media Heck Yeah",
+      "FMHY 中文",
+      "free resources",
+      "streaming",
+      "AI tools",
+      "privacy",
+    ],
+    outlineLabel: "On this page",
+    returnToTopLabel: "Return to top",
+    sidebarMenuLabel: "Menu",
+    darkModeSwitchLabel: "Appearance",
+    docFooter: { prev: "Previous page", next: "Next page" },
+  },
+  zh: {
+    code: "zh",
+    label: "简体中文",
+    lang: "zh-Hans",
+    hreflang: "zh-Hans",
+    ogLocale: "zh_CN",
+    title: "FMHY Global 中文版",
+    titleTemplate: ":title • FMHY Global 中文版",
+    homeTitle: "FMHY Global · FMHY 中文免费资源导航",
+    description:
+      "FMHY（Free Media Heck Yeah）非官方简体中文与七语翻译版，完整保留原站结构，收录 AI 工具、影视动漫、隐私广告拦截、电子书、软件下载与游戏等免费互联网资源。",
+    keywords: [
+      "FMHY",
+      "FMHY 中文",
+      "FMHY 中文版",
+      "免费资源导航",
+      "AI 工具",
+      "广告拦截",
+      "免费软件",
+    ],
+    outlineLabel: "本页目录",
+    returnToTopLabel: "返回顶部",
+    sidebarMenuLabel: "菜单",
+    darkModeSwitchLabel: "外观",
+    docFooter: { prev: "上一页", next: "下一页" },
+  },
+  ja: {
+    code: "ja",
+    label: "日本語",
+    lang: "ja",
+    hreflang: "ja",
+    ogLocale: "ja_JP",
+    title: "FMHY Global 日本語版",
+    titleTemplate: ":title • FMHY Global 日本語版",
+    homeTitle: "FMHY Global · FMHY 日本語無料リソース集",
+    description:
+      "FMHY（Free Media Heck Yeah）の非公式日本語・7言語版。元のレイアウトを保ちながら、AI ツール、動画、プライバシー保護、電子書籍、ソフトウェアなどの無料リソースを探せます。",
+    keywords: ["FMHY", "FMHY 日本語", "無料リソース", "AI ツール", "広告ブロック"],
+    outlineLabel: "ページ内目次",
+    returnToTopLabel: "トップへ戻る",
+    sidebarMenuLabel: "メニュー",
+    darkModeSwitchLabel: "外観",
+    docFooter: { prev: "前のページ", next: "次のページ" },
+  },
+  ko: {
+    code: "ko",
+    label: "한국어",
+    lang: "ko",
+    hreflang: "ko",
+    ogLocale: "ko_KR",
+    title: "FMHY Global 한국어판",
+    titleTemplate: ":title • FMHY Global 한국어판",
+    homeTitle: "FMHY Global · FMHY 한국어 무료 자료 모음",
+    description:
+      "FMHY(Free Media Heck Yeah)의 비공식 한국어·7개 언어 번역판. 원본 레이아웃을 유지하며 AI 도구, 스트리밍, 광고 차단, 전자책, 소프트웨어 등 무료 인터넷 자료를 제공합니다.",
+    keywords: ["FMHY", "FMHY 한국어", "무료 자료", "AI 도구", "광고 차단"],
+    outlineLabel: "이 페이지의 목차",
+    returnToTopLabel: "맨 위로",
+    sidebarMenuLabel: "메뉴",
+    darkModeSwitchLabel: "화면 설정",
+    docFooter: { prev: "이전 페이지", next: "다음 페이지" },
+  },
+  es: {
+    code: "es",
+    label: "Español",
+    lang: "es",
+    hreflang: "es",
+    ogLocale: "es_ES",
+    title: "FMHY Global en español",
+    titleTemplate: ":title • FMHY Global",
+    homeTitle: "FMHY Global · Directorio FMHY en español",
+    description:
+      "Edición no oficial en español y 7 idiomas de FMHY (Free Media Heck Yeah): herramientas de IA, streaming, privacidad, libros, descargas y software gratuito.",
+    keywords: [
+      "FMHY",
+      "FMHY español",
+      "recursos gratuitos",
+      "herramientas IA",
+      "privacidad",
+    ],
+    outlineLabel: "En esta página",
+    returnToTopLabel: "Volver arriba",
+    sidebarMenuLabel: "Menú",
+    darkModeSwitchLabel: "Apariencia",
+    docFooter: { prev: "Página anterior", next: "Página siguiente" },
+  },
+  fr: {
+    code: "fr",
+    label: "Français",
+    lang: "fr",
+    hreflang: "fr",
+    ogLocale: "fr_FR",
+    title: "FMHY Global en français",
+    titleTemplate: ":title • FMHY Global",
+    homeTitle: "FMHY Global · Annuaire FMHY en français",
+    description:
+      "Édition non officielle en français et 7 langues de FMHY (Free Media Heck Yeah) : outils IA, streaming, confidentialité, lecture, téléchargements et logiciels gratuits.",
+    keywords: [
+      "FMHY",
+      "FMHY français",
+      "ressources gratuites",
+      "outils IA",
+      "confidentialité",
+    ],
+    outlineLabel: "Sur cette page",
+    returnToTopLabel: "Haut de page",
+    sidebarMenuLabel: "Menu",
+    darkModeSwitchLabel: "Apparence",
+    docFooter: { prev: "Page précédente", next: "Page suivante" },
+  },
+  de: {
+    code: "de",
+    label: "Deutsch",
+    lang: "de",
+    hreflang: "de",
+    ogLocale: "de_DE",
+    title: "FMHY Global auf Deutsch",
+    titleTemplate: ":title • FMHY Global",
+    homeTitle: "FMHY Global · FMHY auf Deutsch",
+    description:
+      "Inoffizielle deutsche und 7-sprachige Ausgabe von FMHY (Free Media Heck Yeah): KI-Tools, Streaming, Datenschutz, Bücher, Downloads und kostenlose Software.",
+    keywords: [
+      "FMHY",
+      "FMHY Deutsch",
+      "kostenlose Ressourcen",
+      "KI-Tools",
+      "Datenschutz",
+    ],
+    outlineLabel: "Auf dieser Seite",
+    returnToTopLabel: "Nach oben",
+    sidebarMenuLabel: "Menü",
+    darkModeSwitchLabel: "Darstellung",
+    docFooter: { prev: "Vorherige Seite", next: "Nächste Seite" },
+  },
+};
+
 export function loadLocales(dir = "locales") {
   const out = {};
   for (const lang of locales) {
@@ -140,4 +307,26 @@ export function assertSite(dir) {
       if (!html.includes('value="' + lang + '"'))
         throw Error("Missing " + lang);
   }
+  for (const lang of locales) {
+    for (const page of ["index.html", "ai.html"]) {
+      const p = dir + "/" + lang + "/" + page;
+      if (!existsSync(p)) throw Error("Missing localized page: " + lang + "/" + page);
+      const html = readFileSync(p, "utf8");
+      if (
+        !html.includes(`lang="${localeMeta[lang].lang}"`) ||
+        !html.includes('rel="alternate" hreflang="x-default"') ||
+        !html.includes(`hreflang="${localeMeta[lang].hreflang}"`)
+      )
+        throw Error("Missing SEO metadata in " + lang + "/" + page);
+    }
+  }
+  const sitemap = readFileSync(dir + "/sitemap.xml", "utf8");
+  if (
+    !sitemap.includes("xhtml:link") ||
+    !sitemap.includes('hreflang="zh-Hans"') ||
+    !sitemap.includes("/zh/ai")
+  )
+    throw Error("Invalid multilingual sitemap.xml");
+  const robots = readFileSync(dir + "/robots.txt", "utf8");
+  if (!robots.includes("Sitemap:")) throw Error("Missing Sitemap in robots.txt");
 }

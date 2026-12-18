@@ -60,11 +60,13 @@ class Text(HTMLParser):
 
 
 base = Path("../upstream/docs/.vitepress/dist")
+locale_dirs = {"zh", "ja", "ko", "es", "fr", "de"}
 paths = sorted(
     (
         p.relative_to(base).as_posix()[:-5]
         for p in base.rglob("*.html")
         if p.name not in {"404.html", "sandbox.html"}
+        and p.relative_to(base).parts[0] not in locale_dirs
     ),
     key=lambda name: (name.startswith("posts/"), name),
 )

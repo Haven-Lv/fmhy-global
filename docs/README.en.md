@@ -4,17 +4,17 @@
 
 [Open FMHY Global](https://fmhy-global.pages.dev/) · [Original site](https://fmhy.net/)
 
-FMHY Global is an unofficial 7-language edition of [FMHY (Free Media Heck Yeah)](https://github.com/fmhy/edit). It keeps the original VitePress layout, categories, page outline, recommendation stars, and external links, and lets you switch languages in place to check the English source anytime.
+FMHY Global is an unofficial 7-language edition of [FMHY (Free Media Heck Yeah)](https://github.com/fmhy/edit). It keeps the original VitePress layout, categories, page outline, recommendation stars, and external links, with dedicated static routes and local search indexes for every language.
 
 ![FMHY Global interface preview](preview-en.png)
 
 ## Languages and usage
 
-The links above switch the language of this README. On the website, your first visit automatically matches your browser language. You can also click the **language icon** at the top right to switch between Simplified Chinese, English, Japanese, Korean, Spanish, French, and German in place without losing your current page or section. The site remembers your choice.
+The links above switch the language of this README. On the website, each language has its own static route (`/` for English, `/zh/`, `/ja/`, `/ko/`, `/es/`, `/fr/`, and `/de/`). Click the **language icon** at the top right to jump between language editions while keeping the current page and section anchor.
 
-- **View source text**: Switch to **English** to read the original upstream text.
+- **View source text**: Switch to **English** to open the corresponding upstream English page.
 - **Translation scope**: Most interface labels, headings, and descriptions are machine translated, with manual corrections for selected terms. Site names, product names, code, and URLs usually stay unchanged, and untranslated new entries temporarily appear in English.
-- **Site search**: The search index is built from the upstream English pages. Non-English queries only map back to English when they exactly match a stored translated entry. If a search returns nothing, try the English name or browse by sidebar category.
+- **Site search**: Each language builds its own local search index, so you can search directly in your chosen language or by English site name.
 
 ## Report issues and contribute fixes
 
