@@ -136518,5 +136518,229 @@
   "563c0ab5",
   "563c0ab5",
   "563c0ab5"
+ ],
+ "Gemini 4 Hydrogen / Unlimited / No Sign-Up": [
+  "Gemini 4 Hydrogen / 无限制 / 无需注册",
+  "Gemini 4 Hydrogen / 無制限 / サインアップ不要",
+  "Gemini 4 Hydrogen / 무제한 / 가입 불필요",
+  "Gemini 4 Hydrogen / Ilimitado / Sin registro",
+  "Gemini 4 Hydrogen / Illimité / Sans inscription",
+  "Gemini 4 Hydrogen / Unbegrenzt / Keine Anmeldung"
+ ],
+ "Gemini Helium / Gemini Flash / Google Sign-Up": [
+  "Gemini Helium / Gemini Flash / Google 登录",
+  "Gemini Helium / Gemini Flash / Google サインアップ",
+  "Gemini Helium / Gemini Flash / Google 로그인",
+  "Gemini Helium / Gemini Flash / Inicio de sesión con Google",
+  "Gemini Helium / Gemini Flash / Connexion Google",
+  "Gemini Helium / Gemini Flash / Google-Anmeldung"
+ ],
+ "Muse Spark 1.3 / Muse Glimmer 30B / Meta Sign-Up / Unlimited": [
+  "Muse Spark 1.3 / Muse Glimmer 30B / Meta 登录 / 无限制",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Meta サインアップ / 無制限",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Meta 가입 / 무제한",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Meta Sign-Up / Ilimitado",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Meta Sign-Up / Illimité",
+  "Muse Spark 1.3 / Muse Glimmer 30B / Meta Anmeldung / Unbegrenzt"
+ ],
+ "Brave Ask Ai / DeepResearch / No Sign-Up / Unlimited": [
+  "Brave Ask Ai / DeepResearch / 无需注册 / 无限制",
+  "Brave Ask Ai / DeepResearch / サインアップ不要 / 無制限",
+  "Brave Ask Ai / DeepResearch / 가입 불필요 / 무제한",
+  "Brave Ask Ai / DeepResearch / Sin registro / Ilimitado",
+  "Brave Ask Ai / DeepResearch / Sans inscription / Illimité",
+  "Brave Ask Ai / DeepResearch / Keine Anmeldung / Unbegrenzt"
+ ],
+ "Hy4 / Sign-Up": [
+  "Hy4 / 登录",
+  "Hy4 / サインアップ",
+  "Hy4 / 가입",
+  "Hy4 / Registro",
+  "Hy4 / Inscription",
+  "Hy4 / Anmeldung"
+ ],
+ "Step 5 / Sign-Up": [
+  "Step 5 / 登录",
+  "Step 5 / サインアップ",
+  "Step 5 / 가입",
+  "Step 5 / Registro",
+  "Step 5 / Inscription",
+  "Step 5 / Anmeldung"
+ ],
+ "Mercury 3 / No Sign-Up / Unlimited": [
+  "Mercury 3 / 无需注册 / 无限制",
+  "Mercury 3 / サインアップ不要 / 無制限",
+  "Mercury 3 / 가입 불필요 / 무제한",
+  "Mercury 3 / Sin registro / Ilimitado",
+  "Mercury 3 / Sans inscription / Illimité",
+  "Mercury 3 / Keine Anmeldung / Unbegrenzt"
+ ],
+ "Motif 3 / No Sign-Up / Unlimited": [
+  "Motif 3 / 无需注册 / 无限制",
+  "Motif 3 / サインアップ不要 / 無制限",
+  "Motif 3 / 가입 불필요 / 무제한",
+  "Motif 3 / Sin registro / Ilimitado",
+  "Motif 3 / Sans inscription / Illimité",
+  "Motif 3 / Keine Anmeldung / Unbegrenzt"
+ ],
+ "DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / Sign-Up / Up To 110 Daily": [
+  "DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / 注册 / 每日最多 110 次",
+  "DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / サインアップ / 1日最大110回",
+  "DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / 회원가입 / 일일 최대 110회",
+  "DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / Registrarse / Hasta 110 diarios",
+  "DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / S'inscrire / Jusqu'à 110 par jour",
+  "DeepSeek V4.1 Flash 1214/ Kimi K3.1 Pro / GLM 5.3 / Registrieren / Bis zu 110 täglich"
+ ],
+ "GLM 5.3 / DeepSeek V4.1 Flash 1214 / Sign-Up": [
+  "GLM 5.3 / DeepSeek V4.1 Flash 1214 / 注册",
+  "GLM 5.3 / DeepSeek V4.1 Flash 1214 / サインアップ",
+  "GLM 5.3 / DeepSeek V4.1 Flash 1214 / 회원가입",
+  "GLM 5.3 / DeepSeek V4.1 Flash 1214 / Registrarse",
+  "GLM 5.3 / DeepSeek V4.1 Flash 1214 / S'inscrire",
+  "GLM 5.3 / DeepSeek V4.1 Flash 1214 / Registrieren"
+ ],
+ "Multiple Models /Namazu (No Sign-Up) and Fugu Max 1.0 (Sign-Up)": [
+  "多种模型 / Namazu (无需注册) 和 Fugu Max 1.0 (需注册)",
+  "複数モデル / Namazu (サインアップ不要) および Fugu Max 1.0 (サインアップが必要)",
+  "다중 모델 / Namazu (회원가입 불필요) 및 Fugu Max 1.0 (회원가입 필요)",
+  "Múltiples modelos / Namazu (Sin registro) y Fugu Max 1.0 (Con registro)",
+  "Plusieurs modèles / Namazu (Sans inscription) et Fugu Max 1.0 (Avec inscription)",
+  "Mehrere Modelle / Namazu (Keine Anmeldung) und Fugu Max 1.0 (Anmeldung erforderlich)"
+ ],
+ "Wan 3 / Image to Video / 10 Credits Daily (Fast Credit Based, Slow Unlimited)": [
+  "Wan 3 / 图生视频 / 每日 10 积分 (基于快速积分，慢速无限次)",
+  "Wan 3 / 画像から動画 / 毎日10クレジット (高速クレジット制、低速無制限)",
+  "Wan 3 / Image to Video / 일일 10 크레딧 (빠른 크레딧 기반, 느린 무제한)",
+  "Wan 3 / Imagen a video / 10 créditos diarios (Basado en créditos rápidos, lento ilimitado)",
+  "Wan 3 / Image en vidéo / 10 crédits par jour (Basé sur des crédits rapides, lent illimité)",
+  "Wan 3 / Bild zu Video / 10 Credits täglich (Basierend auf schnellen Credits, langsam unbegrenzt)"
+ ],
+ "Minimax H3 / GIF Only / 4s-5s / 4 Daily / Sign-Up": [
+  "Minimax H3 / 仅限 GIF / 4s-5s / 每日 4 次 / 注册",
+  "Minimax H3 / GIFのみ / 4s-5s / 1日4回 / サインアップ",
+  "Minimax H3 / GIF 전용 / 4s-5s / 일일 4회 / 회원가입",
+  "Minimax H3 / Solo GIF / 4s-5s / 4 diarios / Registrarse",
+  "Minimax H3 / GIF uniquement / 4s-5s / 4 par jour / S'inscrire",
+  "Minimax H3 / Nur GIF / 4s-5s / 4 täglich / Registrieren"
+ ],
+ "Qwen Image 2.1/ Z-Image Turbo / Krea-2-Turbo / 200 Credits Daily / Model Cost Varies": [
+  "Qwen Image 2.1/ Z-Image Turbo / Krea-2-Turbo / 每日 200 积分 / 模型成本各异",
+  "Qwen Image 2.1/ Z-Image Turbo / Krea-2-Turbo / 毎日200クレジット / モデルコストは異なります",
+  "Qwen Image 2.1/ Z-Image Turbo / Krea-2-Turbo / 일일 200 크레딧 / 모델 비용 상이",
+  "Qwen Image 2.1/ Z-Image Turbo / Krea-2-Turbo / 200 créditos diarios / El costo del modelo varía",
+  "Qwen Image 2.1/ Z-Image Turbo / Krea-2-Turbo / 200 crédits par jour / Le coût du modèle varie",
+  "Qwen Image 2.1/ Z-Image Turbo / Krea-2-Turbo / 200 Credits täglich / Modellkosten variieren"
+ ],
+ "Krea-2-Turbo / Z-Image Turbo / Unlimited / No Sign-Up": [
+  "Krea-2-Turbo / Z-Image Turbo / 无限制 / 无需注册",
+  "Krea-2-Turbo / Z-Image Turbo / 無制限 / サインアップ不要",
+  "Krea-2-Turbo / Z-Image Turbo / 무제한 / 회원가입 불필요",
+  "Krea-2-Turbo / Z-Image Turbo / Ilimitado / Sin registro",
+  "Krea-2-Turbo / Z-Image Turbo / Illimité / Sans inscription",
+  "Krea-2-Turbo / Z-Image Turbo / Unbegrenzt / Keine Anmeldung"
+ ],
+ "AI Game Platform Directory": [
+  "AI 游戏平台目录",
+  "AIゲームプラットフォームディレクトリ",
+  "AI 게임 플랫폼 디렉토리",
+  "Directorio de plataformas de juegos de IA",
+  "Répertoire de plateformes de jeux IA",
+  "KI-Spieleplattform-Verzeichnis"
+ ],
+ "Cross-Platform Link Converter": [
+  "跨平台链接转换器",
+  "クロスプラットフォーム・リンク・コンバーター",
+  "크로스 플랫폼 링크 컨버터",
+  "Convertidor de enlaces multiplataforma",
+  "Convertisseur de liens multiplateforme",
+  "Plattformübergreifender Link-Konverter"
+ ],
+ "Data Manager + Cache Cleaner / iOS 15=27": [
+  "数据管理器 + 缓存清理 / iOS 15=27",
+  "データマネージャー + キャッシュクリーナー / iOS 15=27",
+  "데이터 매니저 + 캐시 클리너 / iOS 15=27",
+  "Gestor de datos + Limpiador de caché / iOS 15=27",
+  "Gestionnaire de données + Nettoyeur de cache / iOS 15=27",
+  "Datenmanager + Cache-Cleaner / iOS 15=27"
+ ],
+ "Kick Client": [
+  "Kick Client",
+  "Kick Client",
+  "Kick Client",
+  "Kick Client",
+  "Kick Client",
+  "Kick Client"
+ ],
+ "File Search": [
+  "文件搜索",
+  "ファイル検索",
+  "파일 검색",
+  "Búsqueda de archivos",
+  "Recherche de fichiers",
+  "Dateisuche"
+ ],
+ "Game Language Files": [
+  "游戏语言文件",
+  "ゲーム言語ファイル",
+  "게임 언어 파일",
+  "Archivos de idioma de juegos",
+  "Fichiers de langue de jeu",
+  "Spiel-Sprachdateien"
+ ],
+ "Steam Multi-Tools / Manifest Tools": [
+  "Steam 多功能工具 / Manifest 工具",
+  "Steam マルチツール / Manifest ツール",
+  "Steam 멀티툴 / Manifest 도구",
+  "Herramientas múltiples de Steam / Herramientas de Manifest",
+  "Outils multiples Steam / Outils de Manifest",
+  "Steam Multi-Tools / Manifest Tools"
+ ],
+ "Steam Game Unlocker w/ Multitool": [
+  "Steam 游戏解锁器 w/ Multitool",
+  "Steam ゲームアンロッカー w/ Multitool",
+  "Steam 게임 언락커 w/ Multitool",
+  "Desbloqueador de juegos Steam w/ Multitool",
+  "Débloqueur de jeux Steam w/ Multitool",
+  "Steam Game Unlocker w/ Multitool"
+ ],
+ "Sarvam": [
+  "Sarvam",
+  "Sarvam",
+  "Sarvam",
+  "Sarvam",
+  "Sarvam",
+  "Sarvam"
+ ],
+ "MacroRecorder": [
+  "MacroRecorder",
+  "MacroRecorder",
+  "MacroRecorder",
+  "MacroRecorder",
+  "MacroRecorder",
+  "MacroRecorder"
+ ],
+ "Windows, macOS": [
+  "Windows, macOS",
+  "Windows, macOS",
+  "Windows, macOS",
+  "Windows, macOS",
+  "Windows, macOS",
+  "Windows, macOS"
+ ],
+ "SMS Verification Mobile Apps": [
+  "SMS Verification Mobile Apps",
+  "SMS認証モバイルアプリ",
+  "SMS 인증 모바일 앱",
+  "Aplicaciones móviles de verificación de SMS",
+  "Applications mobiles de vérification SMS",
+  "SMS-Verifizierungs-Apps für Mobilgeräte"
+ ],
+ "Google Voice": [
+  "Google Voice",
+  "Google Voice",
+  "Google Voice",
+  "Google Voice",
+  "Google Voice",
+  "Google Voice"
  ]
 }
