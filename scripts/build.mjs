@@ -10,7 +10,13 @@ import {
 } from "node:fs";
 import { join } from "node:path";
 import { cats, words } from "./catalog.js";
-import { loadLocales, localeMeta, locales, siteHost } from "../ci/core.mjs";
+import {
+  loadLocales,
+  localeMeta,
+  locales,
+  rootLanguageRedirectTag,
+  siteHost,
+} from "../ci/core.mjs";
 
 const json = (p) => JSON.parse(read(p, "utf8"));
 const source = "../upstream/docs/.vitepress/dist";
@@ -45,6 +51,11 @@ for (const name of readdirSync(target, { recursive: true })) {
     /<meta name="(?:msvalidate\.01|google-site-verification|og:locale)"[^>]*>/g,
     "",
   );
+  if (norm === "index.html") {
+    if (!html.includes("</head>"))
+      throw Error("Missing </head> in root index.html");
+    html = html.replace("</head>", () => rootLanguageRedirectTag + "</head>");
+  }
   html = html.replace(
     "</body>",
     '<script type="module" src="/language.js"></script></body>',

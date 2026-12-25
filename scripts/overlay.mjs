@@ -336,6 +336,7 @@ if (!readFileSync(layout, "utf8").includes(".fmhy-language{"))
     layout,
     `
 <style>
+.VPNavBarTranslations,.VPNavScreenTranslations,.VPNavBarExtra .translations{display:none!important}
 .fmhy-language{position:relative;display:inline-flex;align-items:center;justify-content:center;width:32px;height:36px;flex-shrink:0;margin-left:6px;color:var(--vp-c-text-1)}
 .fmhy-language select{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;font-size:16px}
 .fmhy-language:focus-within{outline:2px solid var(--vp-c-brand-1);border-radius:4px}

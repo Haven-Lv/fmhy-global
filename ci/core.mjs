@@ -1,6 +1,15 @@
 import { existsSync, readFileSync, readdirSync, lstatSync } from "node:fs";
 
 export const locales = ["zh", "ja", "ko", "es", "fr", "de"];
+export const languageStorageKey = "fmhy-global-language";
+
+export function buildRootLanguageRedirectScript() {
+  const supported = JSON.stringify(locales);
+  const key = JSON.stringify(languageStorageKey);
+  return `(()=>{try{var p=location.pathname;if(p!=="/"&&p!=="/index.html")return;if(/bot|crawler|spider|slurp|bingpreview|duckduckbot|baiduspider|yandex|headless|lighthouse|pagespeed/i.test(navigator.userAgent||""))return;var s=${supported},v=null;try{v=localStorage.getItem(${key})}catch(e){}if(v==="en")return;var t=v&&s.indexOf(v)!==-1?v:null;if(!t){var l=Array.isArray(navigator.languages)&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<l.length;i++){var b=String(l[i]||"").toLowerCase().split(/[-_]/)[0];if(b==="en")return;if(s.indexOf(b)!==-1){t=b;break}}}if(t)location.replace("/"+t+"/"+location.search+location.hash)}catch(e){}})();`;
+}
+
+export const rootLanguageRedirectTag = `<script data-fmhy-auto-lang>${buildRootLanguageRedirectScript()}</script>`;
 export const siteHost = (
   process.env.SITE_HOST || "https://fmhy-global.pages.dev"
 ).replace(/\/+$/, "");
@@ -306,12 +315,19 @@ export function assertSite(dir) {
     for (const lang of ["en", ...locales])
       if (!html.includes('value="' + lang + '"'))
         throw Error("Missing " + lang);
+    const hasAutoLang = html.includes("data-fmhy-auto-lang");
+    if (f === "index.html" && !hasAutoLang)
+      throw Error("Missing root auto-language redirect script in " + f);
+    if (f !== "index.html" && hasAutoLang)
+      throw Error("Unexpected auto-language redirect script in " + f);
   }
   for (const lang of locales) {
     for (const page of ["index.html", "ai.html"]) {
       const p = dir + "/" + lang + "/" + page;
       if (!existsSync(p)) throw Error("Missing localized page: " + lang + "/" + page);
       const html = readFileSync(p, "utf8");
+      if (html.includes("data-fmhy-auto-lang"))
+        throw Error("Unexpected auto-language redirect script in " + lang + "/" + page);
       if (
         !html.includes(`lang="${localeMeta[lang].lang}"`) ||
         !html.includes('rel="alternate" hreflang="x-default"') ||

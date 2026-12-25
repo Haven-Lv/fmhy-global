@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
+import vm from "node:vm";
 import { parse, cats } from "./catalog.js";
 import {
   batches,
@@ -12,6 +13,8 @@ import {
   localeMeta,
   loadLocales,
   applyLocales,
+  languageStorageKey,
+  buildRootLanguageRedirectScript,
 } from "../ci/core.mjs";
 import { dispatch } from "../ci/dispatch.mjs";
 import {
@@ -128,6 +131,64 @@ test("localizeMarkdown preserves links, anchors, icons and platform tags", () =>
   );
   assert.equal(slugifyHeading("Audio Tools"), "audio-tools");
 });
+test("root auto-language redirect handles browser preference, saved choice, subpaths and bots", () => {
+  const script = buildRootLanguageRedirectScript();
+  const run = ({
+    pathname = "/",
+    search = "",
+    hash = "",
+    languages = [],
+    language = "",
+    userAgent = "Mozilla/5.0",
+    saved = null,
+    throwStorage = false,
+  } = {}) => {
+    let redirected = null;
+    const context = {
+      location: {
+        pathname,
+        search,
+        hash,
+        replace(url) {
+          redirected = url;
+        },
+      },
+      navigator: { languages, language, userAgent },
+      localStorage: {
+        getItem(k) {
+          if (throwStorage) throw new Error("blocked");
+          return k === languageStorageKey ? saved : null;
+        },
+      },
+    };
+    vm.runInNewContext(script, context);
+    return redirected;
+  };
+
+  assert.equal(
+    run({ languages: ["zh-CN", "en-US"], search: "?ref=gh", hash: "#top" }),
+    "/zh/?ref=gh#top",
+  );
+  assert.equal(run({ pathname: "/index.html", languages: ["ja-JP"] }), "/ja/");
+  assert.equal(run({ languages: ["en-US", "zh-CN"] }), null);
+  assert.equal(run({ languages: ["ru-RU", "fr-CA"] }), "/fr/");
+  assert.equal(run({ languages: ["ru-RU"] }), null);
+  assert.equal(run({ languages: ["zh-CN"], saved: "en" }), null);
+  assert.equal(run({ languages: ["zh-CN"], saved: "ko" }), "/ko/");
+  assert.equal(run({ languages: ["de-DE"], saved: "invalid" }), "/de/");
+  assert.equal(
+    run({ languages: ["es-ES"], throwStorage: true }),
+    "/es/",
+  );
+  assert.equal(run({ pathname: "/ai", languages: ["zh-CN"] }), null);
+  assert.equal(
+    run({
+      languages: ["zh-CN"],
+      userAgent: "Mozilla/5.0 (compatible; Googlebot/2.1)",
+    }),
+    null,
+  );
+});
 test(
   "build delivers translation inputs and only static assets",
   { skip: !process.env.CHECK_BUILD },
@@ -145,6 +206,8 @@ test(
     const html = (path) => readFileSync("release/" + path + ".html", "utf8");
     const home = html("index");
     assert.match(home, /class="VPHero /);
+    assert(home.includes("data-fmhy-auto-lang"));
+    assert(!html("ai").includes("data-fmhy-auto-lang"));
     assert.equal((home.match(/\bVPFeature\b/g) || []).length, 13);
     assert(home.includes('href="https://github.com/fmhy/edit"'));
     const githubIcons = home.match(/<a [^>]*aria-label="github"[^>]*>/gi) || [];
