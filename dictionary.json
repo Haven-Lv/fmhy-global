@@ -139214,5 +139214,45 @@
   "58b5c1ea",
   "58b5c1ea",
   "58b5c1ea"
+ ],
+ "Ace Music V1 / No Sign-Up": [
+  "Ace Music V1 / 无需注册",
+  "Ace Music V1 / サインアップ不要",
+  "Ace Music V1 / 회원가입 불필요",
+  "Ace Music V1 / Sin registro",
+  "Ace Music V1 / Sans inscription",
+  "Ace Music V1 / Keine Anmeldung erforderlich"
+ ],
+ "720p / Ad-Toggle": [
+  "720p / 广告开关",
+  "720p / 広告切り替え",
+  "720p / 광고 토글",
+  "720p / Alternar anuncios",
+  "720p / Basculer les publicités",
+  "720p / Werbe-Umschaltung"
+ ],
+ "Satellite / TV / Forum / Sign-Up Required": [
+  "卫星 / 电视 / 论坛 / 需要注册",
+  "衛星 / TV / フォーラム / サインアップが必要",
+  "위성 / TV / 포럼 / 회원가입 필요",
+  "Satélite / TV / Foro / Registro requerido",
+  "Satellite / TV / Forum / Inscription requise",
+  "Satellit / TV / Forum / Anmeldung erforderlich"
+ ],
+ "10GB / $6 Per Month": [
+  "10GB / 每月 $6",
+  "10GB / 月額 $6",
+  "10GB / 월 $6",
+  "10GB / $6 al mes",
+  "10 Go / 6 $ par mois",
+  "10 GB / 6 $ pro Monat"
+ ],
+ "10GB / ~$6 Per Month": [
+  "10GB / 约每月 $6",
+  "10GB / 月額 約$6",
+  "10GB / 월 약 $6",
+  "10GB / ~$6 al mes",
+  "10 Go / ~6 $ par mois",
+  "10 GB / ~$6 pro Monat"
  ]
 }
