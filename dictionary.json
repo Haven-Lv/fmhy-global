@@ -139342,5 +139342,325 @@
   "OtakuDesu",
   "OtakuDesu",
   "OtakuDesu"
+ ],
+ "Instant / Slides / Google Login or Phone # Required": [
+  "即时 / 幻灯片 / 需要 Google 登录或电话号码",
+  "インスタント / スライド / Googleログインまたは電話番号が必要",
+  "즉시 / 슬라이드 / Google 로그인 또는 전화번호 필요",
+  "Instant / Diapositivas / Se requiere inicio de sesión de Google o número de teléfono",
+  "Instantané / Diapositives / Connexion Google ou numéro de téléphone requis",
+  "Sofort / Slides / Google-Login oder Telefonnummer erforderlich"
+ ],
+ "LongCat 2.6 Flash / Sign-Up / Unlimited": [
+  "LongCat 2.6 Flash / 注册 / 无限制",
+  "LongCat 2.6 Flash / サインアップ / 無制限",
+  "LongCat 2.6 Flash / 회원가입 / 무제한",
+  "LongCat 2.6 Flash / Registro / Ilimitado",
+  "LongCat 2.6 Flash / Inscription / Illimité",
+  "LongCat 2.6 Flash / Registrierung / Unbegrenzt"
+ ],
+ "Solar Pro 4 / Solar Mini 4.5 / No Sign-Up / Unlimited": [
+  "Solar Pro 4 / Solar Mini 4.5 / 无需注册 / 无限制",
+  "Solar Pro 4 / Solar Mini 4.5 / サインアップ不要 / 無制限",
+  "Solar Pro 4 / Solar Mini 4.5 / 회원가입 불필요 / 무제한",
+  "Solar Pro 4 / Solar Mini 4.5 / Sin registro / Ilimitado",
+  "Solar Pro 4 / Solar Mini 4.5 / Sans inscription / Illimité",
+  "Solar Pro 4 / Solar Mini 4.5 / Keine Registrierung / Unbegrenzt"
+ ],
+ "Multiple Models /Namazu (No Sign-Up) and Fugu Max 2.0 (Sign-Up)": [
+  "多种模型 / Namazu (无需注册) 和 Fugu Max 2.0 (需注册)",
+  "複数モデル / Namazu (サインアップ不要) および Fugu Max 2.0 (サインアップが必要)",
+  "다양한 모델 / Namazu (회원가입 불필요) 및 Fugu Max 2.0 (회원가입 필요)",
+  "Múltiples modelos / Namazu (Sin registro) y Fugu Max 2.0 (Con registro)",
+  "Plusieurs modèles / Namazu (Sans inscription) et Fugu Max 2.0 (Avec inscription)",
+  "Mehrere Modelle / Namazu (Keine Registrierung) und Fugu Max 2.0 (Registrierung erforderlich)"
+ ],
+ "Muse Video / Meta Sign-Up": [
+  "Muse Video / Meta 注册",
+  "Muse Video / Metaサインアップ",
+  "Muse Video / Meta 회원가입",
+  "Muse Video / Registro de Meta",
+  "Muse Video / Inscription Meta",
+  "Muse Video / Meta-Registrierung"
+ ],
+ "Muse Image / Generating + Editing / Meta Sign-Up / Unlimited": [
+  "Muse Image / 生成 + 编辑 / Meta 注册 / 无限制",
+  "Muse Image / 生成 + 編集 / Metaサインアップ / 無制限",
+  "Muse Image / 생성 + 편집 / Meta 회원가입 / 무제한",
+  "Muse Image / Generación + Edición / Registro de Meta / Ilimitado",
+  "Muse Image / Génération + Édition / Inscription Meta / Illimité",
+  "Muse Image / Generierung + Bearbeitung / Meta-Registrierung / Unbegrenzt"
+ ],
+ "MAI-Image-2.6-Flash / Editing + Generating / Sign-Up / Unlimited": [
+  "MAI-Image-2.6-Flash / 编辑 + 生成 / 注册 / 无限制",
+  "MAI-Image-2.6-Flash / 編集 + 生成 / サインアップ / 無制限",
+  "MAI-Image-2.6-Flash / 편집 + 생성 / 회원가입 / 무제한",
+  "MAI-Image-2.6-Flash / Edición + Generación / Registro / Ilimitado",
+  "MAI-Image-2.6-Flash / Édition + Génération / Inscription / Illimité",
+  "MAI-Image-2.6-Flash / Bearbeitung + Generierung / Registrierung / Unbegrenzt"
+ ],
+ "Qwen-Image 3.0 / Generating + Editing / Sign-Up": [
+  "Qwen-Image 3.0 / 生成 + 编辑 / 注册",
+  "Qwen-Image 3.0 / 生成 + 編集 / サインアップ",
+  "Qwen-Image 3.0 / 생성 + 편집 / 회원가입",
+  "Qwen-Image 3.0 / Generación + Edición / Registro",
+  "Qwen-Image 3.0 / Génération + Édition / Inscription",
+  "Qwen-Image 3.0 / Generierung + Bearbeitung / Registrierung"
+ ],
+ "Family Trees of Royalty, Historical Dynasties, and Mythological Figures": [
+  "皇室、历史王朝与神话人物的家族谱系",
+  "王族、歴史的な王朝、および神話上の人物の家系図",
+  "왕실, 역사적 왕조 및 신화적 인물의 가계도",
+  "Árboles genealógicos de la realeza, dinastías históricas y figuras mitológicas",
+  "Arbres généalogiques de la royauté, des dynasties historiques et des figures mythologiques",
+  "Stammbäume von Adelshäusern, historischen Dynastien und mythologischen Figuren"
+ ],
+ "Learn to Avoid Wrongly Failing Polygraph": [
+  "学习如何避免测谎仪误判",
+  "ポリグラフ（嘘発見器）の誤判定を避ける方法を学ぶ",
+  "거짓말 탐지기 오판을 피하는 법 배우기",
+  "Aprende a evitar fallos incorrectos en el polígrafo",
+  "Apprendre à éviter les échecs erronés au polygraphe",
+  "Lernen, wie man Fehlurteile beim Lügendetektortest vermeidet"
+ ],
+ "Dev Focused Git Repos": [
+  "面向开发者的 Git 仓库",
+  "開発者向け Git リポジトリ",
+  "개발자 중심 Git 저장소",
+  "Repos de Git enfocados en el desarrollo",
+  "Dépôts Git axés sur le développement",
+  "Entwicklerorientierte Git-Repos"
+ ],
+ "Dual Audio / External Subtitles / Pop up + Redirect Free": [
+  "双语音频 / 外挂字幕 / 无弹窗 + 无重定向",
+  "デュアルオーディオ / 外部字幕 / ポップアップ + リダイレクトなし",
+  "이중 오디오 / 외부 자막 / 팝업 + 리다이렉트 없음",
+  "Audio dual / Subtítulos externos / Sin ventanas emergentes + Sin redirecciones",
+  "Double audio / Sous-titres externes / Sans pop-up + Sans redirection",
+  "Dualer Audio / Externe Untertitel / Keine Pop-ups + Keine Weiterleitungen"
+ ],
+ "8 Sources": [
+  "8 个来源",
+  "8 つのソース",
+  "8개 소스",
+  "8 fuentes",
+  "8 sources",
+  "8 Quellen"
+ ],
+ "Retro Wrestling": [
+  "复古摔跤",
+  "レトロ・レスリング",
+  "레트로 레슬링",
+  "Lucha libre retro",
+  "Catch rétro",
+  "Retro-Wrestling"
+ ],
+ "Bypass YouTubes Interruptions / Delay": [
+  "绕过 YouTube 中断 / 延迟",
+  "YouTube の中断 / 遅延を回避",
+  "YouTube 중단 / 지연 우회",
+  "Evitar interrupciones / retrasos de YouTube",
+  "Contourner les interruptions / délais de YouTube",
+  "YouTube-Unterbrechungen / Verzögerungen umgehen"
+ ],
+ "Clears App Revoke + Certificate Validity Databases / iOS 26.x and earlier": [
+  "清除 App 吊销 + 证书有效性数据库 / iOS 26.x 及更早版本",
+  "App の失効 + 証明書の有効性データベースをクリア / iOS 26.x 以前",
+  "앱 취소 + 인증서 유효성 데이터베이스 삭제 / iOS 26.x 및 이전 버전",
+  "Borra la revocación de aplicaciones + bases de datos de validez de certificados / iOS 26.x y anteriores",
+  "Efface la révocation d'app + les bases de données de validité des certificats / iOS 26.x et versions antérieures",
+  "Löscht App-Widerrufe + Zertifikatsgültigkeits-Datenbanken / iOS 26.x und früher"
+ ],
+ "Run Adobe & Other Popular Windows Apps on Linux": [
+  "在 Linux 上运行 Adobe 及其他流行的 Windows 应用",
+  "Linux で Adobe やその他の人気 Windows アプリを実行する",
+  "Linux에서 Adobe 및 기타 인기 Windows 앱 실행하기",
+  "Ejecuta Adobe y otras aplicaciones populares de Windows en Linux",
+  "Exécutez Adobe et d'autres applications Windows populaires sur Linux",
+  "Adobe und andere beliebte Windows-Apps unter Linux ausführen"
+ ],
+ "40MB / 1 Week": [
+  "40MB / 1 周",
+  "40MB / 1 週間",
+  "40MB / 1주일",
+  "40MB / 1 semana",
+  "40 Mo / 1 semaine",
+  "40 MB / 1 Woche"
+ ],
+ "Blur Faces / Scrub Metadata": [
+  "模糊面部 / 清除元数据",
+  "顔をぼかす / メタデータを削除する",
+  "模糊面部 / 清除元数据",
+  "Desenfocar rostros / Eliminar metadatos",
+  "Flouter les visages / Effacer les métadonnées",
+  "Gesichter unkenntlich machen / Metadaten löschen"
+ ],
+ "Blur Faces in Videos": [
+  "在视频中模糊面部",
+  "動画内の顔をぼかす",
+  "视频中模糊面部",
+  "Desenfocar rostros en videos",
+  "Flouter les visages dans les vidéos",
+  "Gesichter in Videos unkenntlich machen"
+ ],
+ "January Updates 🎇": [
+  "一月更新 🎇",
+  "1月のアップデート 🎇",
+  "1월 업데이트 🎇",
+  "Actualizaciones de enero 🎇",
+  "Mises à jour de janvier 🎇",
+  "Januar-Updates 🎇"
+ ],
+ "Shelter": [
+  "Shelter",
+  "Shelter",
+  "Shelter",
+  "Shelter",
+  "Shelter",
+  "Shelter"
+ ],
+ "Chatwave": [
+  "Chatwave",
+  "Chatwave",
+  "Chatwave",
+  "Chatwave",
+  "Chatwave",
+  "Chatwave"
+ ],
+ "GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / Discord": [
+  "GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / Discord",
+  "GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / Discord",
+  "GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / Discord",
+  "GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / Discord",
+  "GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / Discord",
+  "GPT-6.3 Astra/ Claude Opus 5.5 / Gemini 4 Neon / Discord"
+ ],
+ "Inception": [
+  "始源",
+  "インセプション",
+  "인셉션",
+  "Inception",
+  "Inception",
+  "Inception"
+ ],
+ "Lufi": [
+  "Lufi",
+  "Lufi",
+  "Lufi",
+  "Lufi",
+  "Lufi",
+  "Lufi"
+ ],
+ "BRIA RMBG 3.0": [
+  "BRIA RMBG 3.0",
+  "BRIA RMBG 3.0",
+  "BRIA RMBG 3.0",
+  "BRIA RMBG 3.0",
+  "BRIA RMBG 3.0",
+  "BRIA RMBG 3.0"
+ ],
+ "THVL": [
+  "THVL",
+  "THVL",
+  "THVL",
+  "THVL",
+  "THVL",
+  "THVL"
+ ],
+ "January 2027 updates • Jan 1": [
+  "2027年1月更新 • 1月1日",
+  "2027年1月のアップデート • 1月1日",
+  "2027년 1월 업데이트 • 1월 1일",
+  "Actualizaciones de enero de 2027 • 1 de enero",
+  "Mises à jour de janvier 2027 • 1er janv.",
+  "Januar 2027 Updates • 1. Jan."
+ ],
+ "Added both a": [
+  "在网站中添加了",
+  "サイトに",
+  "사이트에",
+  "Se agregaron tanto un",
+  "Ajouté à la fois un",
+  "Sowohl ein ... hinzugefügt"
+ ],
+ "inspired theme and also": [
+  "启发主题以及",
+  "インスパイアされたテーマと",
+  "영감을 주는 테마와",
+  "tema inspirado como también",
+  "thème inspiré et aussi",
+  "inspiriertes Thema als auch"
+ ],
+ "dark + light) to the site. TY to @anarchydr for NFO + @znarfm for Dracula.": [
+  "（深色 + 浅色）到网站。感谢 @anarchydr 提供 NFO，感谢 @znarfm 提供 Dracula。",
+  "（ダーク + ライト）をサイトに追加。NFOは @anarchydr、Draculaは @znarfm に感謝。",
+  "(다크 + 라이트)를 사이트에 추가했습니다. NFO는 @anarchydr, Dracula는 @znarfm에게 감사드립니다.",
+  "(oscuro + claro) al sitio. Gracias a @anarchydr por el NFO + a @znarfm por Dracula.",
+  "(sombre + clair) au site. Merci à @anarchydr pour le NFO + à @znarfm pour Dracula.",
+  "(dunkel + hell) zur Website hinzugefügt. Danke an @anarchydr für NFO + @znarfm für Dracula."
+ ],
+ "in Manuals, has thousands of guides, covers most electronics / appliances.": [
+  "在手册中，拥有数千份指南，涵盖大多数电子产品/家用电器。",
+  "マニュアルにおいて、数千のガイドがあり、ほとんどの電子機器/家電をカバーしています。",
+  "매뉴얼에서, 수천 개의 가이드를 보유하며 대부분의 전자 제품/가전제품을 다룹니다.",
+  "en Manuales, tiene miles de guías, cubre la mayoría de los aparatos electrónicos / electrodomésticos.",
+  "dans les Manuels, possède des milliers de guides, couvre la plupart des appareils électroniques / électroménagers.",
+  "in Handbüchern, hat tausende von Anleitungen, deckt die meisten Elektronikgeräte / Haushaltsgeräte ab."
+ ],
+ "in YouTube Players, desktop app with adblock, sponsorblock, yt-dlp, AI content blocking, good customization, RSS, and more.": [
+  "在 YouTube 播放器中，桌面应用带有广告拦截、SponsorBlock、yt-dlp、AI 内容拦截、良好的自定义、RSS 等功能。",
+  "YouTubeプレーヤーにおいて、広告ブロック、SponsorBlock、yt-dlp、AIコンテンツブロック、優れたカスタマイズ、RSSなどを備えたデスクトップアプリ。",
+  "YouTube 플레이어에서, 광고 차단, SponsorBlock, yt-dlp, AI 콘텐츠 차단, 우수한 커스터마이징, RSS 등을 갖춘 데스크톱 앱.",
+  "en YouTube Players, aplicación de escritorio con bloqueador de anuncios, SponsorBlock, yt-dlp, bloqueo de contenido por IA, buena personalización, RSS y más.",
+  "dans les YouTube Players, application de bureau avec bloqueur de publicités, SponsorBlock, yt-dlp, blocage de contenu par IA, bonne personnalisation, RSS, et plus encore.",
+  "in YouTube-Playern, Desktop-App mit Adblock, SponsorBlock, yt-dlp, KI-Inhaltsblockierung, guter Anpassungsmöglichkeiten, RSS und mehr."
+ ],
+ "in News Aggregators, brings together thousands of community-curated news sources, timelines, context, and more.": [
+  "在新闻聚合器中，汇集了数千个社区策划的新闻源、时间线、背景信息等。",
+  "ニュースアグリゲーターにおいて、数千のコミュニティキュレーションによるニュースソース、タイムライン、コンテキストなどを集約しています。",
+  "뉴스 애그리게이터에서, 수천 개의 커뮤니티 큐레이션 뉴스 소스, 타임라인, 컨텍스트 등을 통합합니다.",
+  "en Agregadores de noticias, reúne miles de fuentes de noticias seleccionadas por la comunidad, líneas de tiempo, contexto y más.",
+  "dans les Agrégateurs de nouvelles, rassemble des milliers de sources d'actualités organisées par la communauté, des chronologies, du contexte, et plus encore.",
+  "in News-Aggregatoren, führt tausende von von der Community kuratierte Nachrichtenquellen, Zeitachsen, Kontexte und mehr zusammen."
+ ],
+ "in Android App Patchers & Modifiers, easy to use ReVanced alt with in-app downloads, auto-patch updates, and more.": [
+  "在 Android 应用补丁与修改器中，易于使用的 ReVanced 替代品，具有应用内下载、自动补丁更新等功能。",
+  "Androidアプリパッチャー＆モディファイアーにおいて、アプリ内ダウンロード、自動パッチ更新などを備えた、使いやすいReVancedの代替品。",
+  "Android 앱 패처 및 수정 도구에서, 인앱 다운로드, 자동 패치 업데이트 등을 갖춘 사용하기 쉬운 ReVanced 대안.",
+  "en Parcheadores y Modificadores de APK de Android, alternativa fácil de usar a ReVanced con descargas dentro de la aplicación, actualizaciones de parche automático y más.",
+  "dans les Patchers et Modificateurs d'applications Android, alternative facile à utiliser à ReVanced avec téléchargements intégrés, mises à jour de patch automatique, et plus encore.",
+  "in Android App Patchers & Modifiers, leicht zu bedienende ReVanced-Alternative mit In-App-Downloads, automatischen Patch-Updates und mehr."
+ ],
+ "in Live Sports, all have fast streams, nice UIs, have gotten gotten positive attention.": [
+  "在体育直播中，都有快速的流媒体、精美的 UI，并获得了积极的关注。",
+  "ライブスポーツにおいて、すべて高速なストリームと優れたUIを備えており、好意的な注目を集めています。",
+  "라이브 스포츠에서, 모두 빠른 스트림과 멋진 UI를 갖추고 있으며 긍정적인 관심을 받고 있습니다.",
+  "en Deportes en vivo, todos tienen transmisiones rápidas, interfaces de usuario agradables y han recibido atención positiva.",
+  "dans le Sport en direct, tous ont des flux rapides, de belles interfaces utilisateur et ont reçu une attention positive.",
+  "in Live-Sport, alle haben schnelle Streams, schöne UIs und haben positive Aufmerksamkeit erhalten."
+ ],
+ "in Modded APKs, huge library, fast hosts, seems to be well liked.": [
+  "在 Modded APK 中，拥有庞大的库、快速的主机，似乎很受欢迎。",
+  "Modded APKにおいて、巨大なライブラリと高速なホストを備え、人気があるようです。",
+  "Modded APK에서, 방대한 라이브러리와 빠른 호스트를 보유하고 있으며 인기가 많은 것으로 보입니다.",
+  "en APKs Modificadas, enorme biblioteca, hosts rápidos, parece ser muy apreciado.",
+  "dans les APK Modifiés, énorme bibliothèque, hôtes rapides, semble être très apprécié.",
+  "in Modded APKs, riesige Bibliothek, schnelle Hosts, scheint gut anzukommen."
+ ],
+ "in Video Download, yt-dlp wrapper with with a nice UI.": [
+  "在视频下载中，带有精美 UI 的 yt-dlp 封装工具。",
+  "ビデオダウンロードにおいて、優れたUIを備えたyt-dlpラッパー。",
+  "비디오 다운로드에서, 멋진 UI를 갖춘 yt-dlp 래퍼.",
+  "en Descarga de video, wrapper de yt-dlp con una interfaz de usuario agradable.",
+  "dans le Téléchargement vidéo, wrapper yt-dlp avec une belle interface utilisateur.",
+  "in Video-Download, yt-dlp-Wrapper mit einer schönen UI."
+ ],
+ "in Audio Ripping Sites, gives FLAC / Atmos / 360RA / OPUS.": [
+  "在音频抓取网站中，提供 FLAC / Atmos / 360RA / OPUS。",
+  "オーディオリッピングサイトにおいて、FLAC / Atmos / 360RA / OPUSを提供しています。",
+  "오디오 리핑 사이트에서, FLAC / Atmos / 360RA / OPUS를 제공합니다.",
+  "en Sitios de extracción de audio, ofrece FLAC / Atmos / 360RA / OPUS.",
+  "dans les Sites de rip audio, propose du FLAC / Atmos / 360RA / OPUS.",
+  "in Audio-Ripping-Seiten, bietet FLAC / Atmos / 360RA / OPUS."
  ]
 }
